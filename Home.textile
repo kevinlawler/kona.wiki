@@ -1,1 +1,16 @@
 Wiki editors would be welcome. Please message Kevin for access.
+
+//Verbs +-*%|&^!<>=~@?_,#$.:
+//VERB1 flip,negate,first,reciprocal,reverse,where,shape,enumerate,grade_up,grade_down,group,not_attribute,atom,range,floor_verb,enlist,count,format,dot_monadic,colon_monadic
+//VERB2 plus,minus,times,divide,max_or,min_and,power,rotate_mod,less,more,equals,match,at,what,drop_cut,join,take_reshape,dollar,dot,colon_dyadic
+//0VERB1 _0m,_1m,_2m,_3m,_4m,_5m,_6m
+//0VERB2 _0d,_1d,_2d,_3d,_4d,_5d,_6d 
+
+//Reserved verbs
+//R0    T a d f h i k m n p s t u v w
+//R1    acos asin atan cos cosh exp floor log sin sinh sqr sqrt tan tanh abs bd ci db dj exit getenv gtime host ic inv jd lt ltime size 
+//R2    bin binl di dot draw dv dvl in lin lsq mul setenv sm ss sv vs
+//R3    ssr
+
+//               /   \    '      /:       \:       ':
+V adverbs[] = {over,scan,each,eachright,eachleft,eachpair};
