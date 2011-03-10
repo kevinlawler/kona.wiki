@@ -1,8 +1,30 @@
 Wiki editors are welcome. Any logged in GitHub user can edit.
 
-//Verbs +-*%|&^!<>=~@?_,#$.:
-//VERB1 flip,negate,first,reciprocal,reverse,where,shape,enumerate,grade_up,grade_down,group,not_attribute,atom,range,floor_verb,enlist,count,format,dot_monadic,colon_monadic
-//VERB2 plus,minus,times,divide,max_or,min_and,power,rotate_mod,less,more,equals,match,at,what,drop_cut,join,take_reshape,dollar,dot,colon_dyadic
+h2. Verbs
+
+table{border:1px solid black}.
+|_.Verb  |_.Monadic      |_. Dyadic     |
+| +      | flip          | plus         |
+| -      | negate        | minus        |
+| *      | first         | times        |
+| %      | reciprocal    | divide       |
+| &#124; | reverse       | max/OR       |
+| &amp;  | where         | min/AND      |
+| ^      | shape         | power        |
+| !      | enumerate     | rotate/mod   |
+| <      | grade up      | less         |
+| >      | grade down    | more         |
+| =      | group         | equals       |
+| ~      | not/attribute | match        |
+| @      | atom          | at           |
+| ?      | range         | what         |
+| _      | floor/verb    | drop/cut     |
+| ,      | enlist        | join         |
+| #      | count         | take/reshape |
+| $      | format        | dollar       |
+| .      | dot/monadic   | dot          |
+| :      | colon/monadic | colon/dyadic |
+
 //0VERB1 0m,1m,2m,3m,4m,5m,6m
 //0VERB2 0d,1d,2d,3d,4d,5d,6d 
 
