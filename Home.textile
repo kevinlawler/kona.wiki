@@ -1,4 +1,4 @@
-Wiki editors are welcome. Anyone GitHub user can edit.
+Wiki editors are welcome. Any logged in GitHub user can edit.
 
 //Verbs +-*%|&^!<>=~@?_,#$.:
 //VERB1 flip,negate,first,reciprocal,reverse,where,shape,enumerate,grade_up,grade_down,group,not_attribute,atom,range,floor_verb,enlist,count,format,dot_monadic,colon_monadic
