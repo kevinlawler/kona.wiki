@@ -3,7 +3,7 @@ Wiki editors are welcome. Any logged in GitHub user can edit.
 h2. Verbs
 
 table{border:1px solid black}.
-|_.Verb  |_.Monadic      |_. Dyadic     |
+|_=.Verb |_=.Monadic     |_=. Dyadic    |
 | +      | flip          | plus         |
 | -      | negate        | minus        |
 | *      | first         | times        |
@@ -25,14 +25,110 @@ table{border:1px solid black}.
 | .      | dot/monadic   | dot          |
 | :      | colon/monadic | colon/dyadic |
 
-//0VERB1 0m,1m,2m,3m,4m,5m,6m
-//0VERB2 0d,1d,2d,3d,4d,5d,6d 
+h2. Adverbs
 
-//Reserved verbs
-//R0    T a d f h i k m n p s t u v w
-//R1    acos asin atan cos cosh exp floor log sin sinh sqr sqrt tan tanh abs bd ci db dj exit getenv gtime host ic inv jd lt ltime size 
-//R2    bin binl di dot draw dv dvl in lin lsq mul setenv sm ss sv vs
-//R3    ssr
+table{border:1px solid black}.
+|_=.Adverb |_=.Definition |
+| /        | over         |
+| \        | scan         |
+| '        | each         |
+| /:       | each right   |
+| \:       | each left    |
+| ':       | each pair    |
 
-//               /   \    '      /:       \:       ':
-V adverbs[] = {over,scan,each,eachright,eachleft,eachpair};
+h2. Input/Output Verbs
+
+table{border:1px solid black}.
+|_=.Verb |_=.Monadic                           |_=.Dyadic              |
+| 0:     | read text file                      | write text file       |
+| 1:     | read binary file (mmapped)          | write binary file     |
+| 2:     | read binary file (copied to memory) | dll function call     |
+| 3:     | open handle/close handle            | asynchronous send     |
+| 4:     | type of data                        | synchronous send      |
+| 5:     | printed representation              | append to binary file |
+| 6:     | read raw byte string                | write raw byte string |
+
+h2. Reserved Words
+
+All reserved words start with a leading underscore(_)
+
+h3. Constants
+
+table{border:1px solid black; text-align: center}.
+|_.Name |_.Definition |
+| T     |             |
+| a     |             |
+| d     |             |
+| f     |             |
+| h     |             |
+| i     |             |
+| k     |             |
+| m     |             |
+| n     |             |
+| p     |             |
+| s     |             |
+| t     |             |
+| u     |             |
+| v     |             |
+| w     |             |
+
+h3. Monadic Verbs
+
+table{border:1px solid black}.
+|_.Name  |_.Definition |
+| acos   |             |
+| asin   |             |
+| atan   |             |
+| cos    |             |
+| cosh   |             |
+| exp    |             |
+| floor  |             |
+| log    |             |
+| sin    |             |
+| sinh   |             |
+| sqr    |             |
+| sqrt   |             |
+| tan    |             |
+| tanh   |             |
+| abs    |             |
+| bd     |             |
+| ci     |             |
+| db     |             |
+| dj     |             |
+| exit   |             |
+| getenv |             |
+| gtime  |             |
+| host   |             |
+| ic     |             |
+| inv    |             |
+| jd     |             |
+| lt     |             |
+| ltime  |             |
+| size   |             |
+
+h3. Dyadic Verbs
+
+table{border:1px solid black}.
+|_.Name  |_.Definition |
+| bin    |             |
+| binl   |             |
+| di     |             |
+| dot    |             |
+| draw   |             |
+| dv     |             |
+| dvl    |             |
+| in     |             |
+| lin    |             |
+| lsq    |             |
+| mul    |             |
+| setenv |             |
+| sm     |             |
+| ss     |             |
+| sv     |             |
+| vs     |             |
+
+h3. Triadic Verbs
+
+table{border:1px solid black}.
+|_.Name  |_.Definition |
+| ssr    |             |
