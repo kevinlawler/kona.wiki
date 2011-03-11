@@ -1,5 +1,7 @@
 Wiki editors are welcome. Any logged in GitHub user can edit.
 
+If you want to contribute but need help choosing something to work on you can "message Kevin":https://github.com/inbox/new/kevinlawler 
+
 h2. Verbs
 
 table{border:1px solid black}.
