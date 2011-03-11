@@ -48,6 +48,15 @@ table{border:1px solid black}.
 | 5:     | printed representation              | append to binary file |
 | 6:     | read raw byte string                | write raw byte string |
 
+h2. Control Flow
+
+table{border:1px solid black}.
+|_=.Name |_=.Use                                                          |_=.Example                              |
+| :      | :[\(cond_1;ret_1;cond_2;ret_2;\ldots;cond_n;ret_n;ret_{else}\)]| @not_x:  :[0=x;1;0]@                   |
+| if     | if[\(cond;exp_1;exp_2;\ldots;exp_n\) ]                         | @if[n!2; n:1+3*n; `0:"n was odd\n"]@     |
+| while  | while[\(cond; exp_1; exp_2;\ldots;exp_n \) ]                   | @while[~a!2; a %: 2; `0:"dividing\n"]@|
+| do     | do[\(n;exp_1;exp_2;\ldots;exp_m\)]                             | @do[4; `0:"******\n"]@    |
+
 h2. Reserved Words
 
 All reserved words start with a leading underscore(_)
