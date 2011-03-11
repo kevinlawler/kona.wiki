@@ -56,79 +56,79 @@ h3. Constants
 
 table{border:1px solid black; text-align: center}.
 |_.Name |_.Definition |
-| T     |             |
-| a     |             |
-| d     |             |
-| f     |             |
-| h     |             |
-| i     |             |
-| k     |             |
-| m     |             |
-| n     |             |
-| p     |             |
-| s     |             |
-| t     |             |
-| u     |             |
-| v     |             |
-| w     |             |
+|_T     |             |
+|_a     |             |
+|_d     |             |
+|_f     |             |
+|_h     |             |
+|_i     |             |
+|_k     |             |
+|_m     |             |
+|_n     |             |
+|_p     |             |
+|_s     |             |
+|_t     |             |
+|_u     |             |
+|_v     |             |
+|_w     |             |
 
 h3. Monadic Verbs
 
 table{border:1px solid black}.
 |_.Name  |_.Definition |
-| acos   |             |
-| asin   |             |
-| atan   |             |
-| cos    |             |
-| cosh   |             |
-| exp    |             |
-| floor  |             |
-| log    |             |
-| sin    |             |
-| sinh   |             |
-| sqr    |             |
-| sqrt   |             |
-| tan    |             |
-| tanh   |             |
-| abs    |             |
-| bd     |             |
-| ci     |             |
-| db     |             |
-| dj     |             |
-| exit   |             |
-| getenv |             |
-| gtime  |             |
-| host   |             |
-| ic     |             |
-| inv    |             |
-| jd     |             |
-| lt     |             |
-| ltime  |             |
-| size   |             |
+|_acos   |             |
+|_asin   |             |
+|_atan   |             |
+|_cos    |             |
+|_cosh   |             |
+|_exp    |             |
+|_floor  |             |
+|_log    |             |
+|_sin    |             |
+|_sinh   |             |
+|_sqr    |             |
+|_sqrt   |             |
+|_tan    |             |
+|_tanh   |             |
+|_abs    |             |
+|_bd     |             |
+|_ci     |             |
+|_db     |             |
+|_dj     |             |
+|_exit   |             |
+|_getenv |             |
+|_gtime  |             |
+|_host   |             |
+|_ic     |             |
+|_inv    |             |
+|_jd     |             |
+|_lt     |             |
+|_ltime  |             |
+|_size   |             |
 
 h3. Dyadic Verbs
 
 table{border:1px solid black}.
 |_.Name  |_.Definition |
-| bin    |             |
-| binl   |             |
-| di     |             |
-| dot    |             |
-| draw   |             |
-| dv     |             |
-| dvl    |             |
-| in     |             |
-| lin    |             |
-| lsq    |             |
-| mul    |             |
-| setenv |             |
-| sm     |             |
-| ss     |             |
-| sv     |             |
-| vs     |             |
+|_bin    |             |
+|_binl   |             |
+|_di     |             |
+|_dot    |             |
+|_draw   |             |
+|_dv     |             |
+|_dvl    |             |
+|_in     |             |
+|_lin    |             |
+|_lsq    |             |
+|_mul    |             |
+|_setenv |             |
+|_sm     |             |
+|_ss     |             |
+|_sv     |             |
+|_vs     |             |
 
 h3. Triadic Verbs
 
 table{border:1px solid black}.
 |_.Name  |_.Definition |
-| ssr    |             |
+|_ssr    |             |
