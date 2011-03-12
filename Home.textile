@@ -20,7 +20,7 @@ table{border:1px solid black}.
 | ~      | not/attribute | match        |
 | @      | atom          | at           |
 | ?      | range         | what         |
-| _      | floor/verb    | drop/cut     |
+| _      | floor (tolerant)| drop/cut   |
 | ,      | enlist        | join         |
 | #      | count         | take/reshape |
 | $      | format        | dollar       |
@@ -93,7 +93,7 @@ table{border:1px solid black}.
 |_cos    | cosine                               |
 |_cosh   | hyperbolic cosine                    |
 |_exp    | exponential                          |
-|_floor  | largest previous integer             |
+|_floor  | largest previous integer (intolerant)|
 |_log    | natural logarithm                    |
 |_sin    | sine                                 |
 |_sinh   | hyperbolic sine                      |
