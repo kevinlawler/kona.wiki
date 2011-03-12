@@ -59,6 +59,14 @@ table{border:1px solid black}.
 | while  | while[\(cond; exp_1; exp_2;\ldots;exp_n \) ]                   | @while[~a!2; a %: 2; `0:"dividing\n"]@ |
 | do     | do[\(n;exp_1;exp_2;\ldots;exp_m\)]                             | @do[4; `0:"******\n"]@                 |
 
+h2. Commands
+
+table{border:1px solid black}.
+|_=.Command |_=.Definition          |
+| \p [n]    | [set] print precision |
+| \r [seed] | [set] random seed     |
+|           |                       |
+
 h2. Reserved Words
 
 All reserved words start with a leading underscore(_)
