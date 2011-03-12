@@ -66,77 +66,77 @@ All reserved words start with a leading underscore(_)
 h3. Constants
 
 table{border:1px solid black; text-align: center}.
-|_.Name |_.Definition |
-|_T     |             |
-|_a     |             |
-|_d     |             |
-|_f     |             |
-|_h     |             |
-|_i     |             |
-|_k     |             |
-|_m     |             |
-|_n     |             |
-|_p     |             |
-|_s     |             |
-|_t     |             |
-|_u     |             |
-|_v     |             |
-|_w     |             |
+|_.Name |_.Definition                             |
+|_T     |                                         |
+|_a     |                                         |
+|_d     |                                         |
+|_f     | anonymous reference to current function |
+|_h     | host name                               |
+|_i     |                                         |
+|_k     |                                         |
+|_m     |                                         |
+|_n     |                                         |
+|_p     |                                         |
+|_s     |                                         |
+|_t     | current time (int)                      |
+|_u     |                                         |
+|_v     |                                         |
+|_w     |                                         |
 
 h3. Monadic Verbs
 
 table{border:1px solid black}.
-|_.Name  |_.Definition |
-|_acos   |             |
-|_asin   |             |
-|_atan   |             |
-|_cos    |             |
-|_cosh   |             |
-|_exp    |             |
-|_floor  |             |
-|_log    |             |
-|_sin    |             |
-|_sinh   |             |
-|_sqr    |             |
-|_sqrt   |             |
-|_tan    |             |
-|_tanh   |             |
-|_abs    |             |
-|_bd     |             |
-|_ci     |             |
-|_db     |             |
-|_dj     |             |
-|_exit   |             |
-|_getenv |             |
-|_gtime  |             |
-|_host   |             |
-|_ic     |             |
-|_inv    |             |
-|_jd     |             |
-|_lt     |             |
-|_ltime  |             |
-|_size   |             |
+|_.Name  |_.Definition                 |
+|_acos   |                             |
+|_asin   |                             |
+|_atan   |                             |
+|_cos    |                             |
+|_cosh   |                             |
+|_exp    |                             |
+|_floor  |                             |
+|_log    |                             |
+|_sin    |                             |
+|_sinh   |                             |
+|_sqr    |                             |
+|_sqrt   |                             |
+|_tan    |                             |
+|_tanh   |                             |
+|_abs    |                             |
+|_bd     |                             |
+|_ci     |                             |
+|_db     |                             |
+|_dj     |                             |
+|_exit   | exit with status x          |
+|_getenv | get an environment variable |
+|_gtime  |                             |
+|_host   | host name IP address (int)  |
+|_ic     |                             |
+|_inv    | inverse of a matrix         |
+|_jd     |                             |
+|_lt     |                             |
+|_ltime  |                             |
+|_size   | size of file (bytes)        |
 
 h3. Dyadic Verbs
 
 table{border:1px solid black}.
-|_.Name  |_.Definition |
-|_bin    |             |
-|_binl   |             |
-|_di     |             |
-|_dot    |             |
-|_draw   |             |
-|_dv     |             |
-|_dvl    |             |
-|_in     |             |
-|_lin    |             |
-|_lsq    |             |
-|_mul    |             |
-|_setenv |             |
-|_sm     |             |
-|_ss     |             |
-|_sv     |             |
-|_vs     |             |
+|_.Name  |_.Definition                          |
+|_bin    | index of element using binary search |
+|_binl   |                                      |
+|_di     | delete element at index              |
+|_dot    | dot product                          |
+|_draw   | draw x random numbers from 0 to y-1  |
+|_dv     |                                      |
+|_dvl    |                                      |
+|_in     | true if x is in y                    |
+|_lin    |                                      |
+|_lsq    | matrix division                      |
+|_mul    | matrix multiplication                |
+|_setenv | set environment variable             |
+|_sm     | string match                         |
+|_ss     | positions of substring y in string x |
+|_sv     | scalar from vector with base change  |
+|_vs     | vector from scalar with base change  |
 
 h3. Triadic Verbs
 
