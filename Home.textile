@@ -86,36 +86,36 @@ table{border:1px solid black; text-align: center}.
 h3. Monadic Verbs
 
 table{border:1px solid black}.
-|_.Name  |_.Definition                 |
-|_acos   |                             |
-|_asin   |                             |
-|_atan   |                             |
-|_cos    |                             |
-|_cosh   |                             |
-|_exp    |                             |
-|_floor  |                             |
-|_log    |                             |
-|_sin    |                             |
-|_sinh   |                             |
-|_sqr    |                             |
-|_sqrt   |                             |
-|_tan    |                             |
-|_tanh   |                             |
-|_abs    |                             |
-|_bd     |                             |
-|_ci     |                             |
-|_db     |                             |
-|_dj     |                             |
-|_exit   | exit with status x          |
-|_getenv | get an environment variable |
-|_gtime  |                             |
-|_host   | host name IP address (int)  |
-|_ic     |                             |
-|_inv    | inverse of a matrix         |
-|_jd     |                             |
-|_lt     |                             |
-|_ltime  |                             |
-|_size   | size of file (bytes)        |
+|_.Name  |_.Definition                          |
+|_acos   | inverse cosine                       |
+|_asin   | inverse sine                         |
+|_atan   | inverse tangent                      |
+|_cos    | cosine                               |
+|_cosh   | hyperbolic cosine                    |
+|_exp    | exponential                          |
+|_floor  | largest previous integer             |
+|_log    | natural logarithm                    |
+|_sin    | sine                                 |
+|_sinh   | hyperbolic sine                      |
+|_sqr    | square                               |
+|_sqrt   | square root                          |
+|_tan    | tangent                              |
+|_tanh   | hyperbolic tangent                   |
+|_abs    | absolute value                       |
+|_bd     | convert to binary representation     |
+|_ci     | decimal integer to octal             |
+|_db     | construct from binary representation |
+|_dj     |                                      |
+|_exit   | exit with status x                   |
+|_getenv | get an environment variable          |
+|_gtime  |                                      |
+|_host   | host name IP address (int)           |
+|_ic     | octal to decimal integer             |
+|_inv    | inverse of a matrix                  |
+|_jd     |                                      |
+|_lt     |                                      |
+|_ltime  |                                      |
+|_size   | size of file (bytes)                 |
 
 h3. Dyadic Verbs
 
