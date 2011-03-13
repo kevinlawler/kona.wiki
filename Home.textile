@@ -62,10 +62,11 @@ table{border:1px solid black}.
 h2. Commands
 
 table{border:1px solid black}.
-|_=.Command |_=.Definition          |
-| \p [n]    | [set] print precision |
-| \r [seed] | [set] random seed     |
-| \+        |                       |
+|_=.Command  |_=.Definition          |
+| \p [n]     | [set] print precision |
+| \r [seed]  | [set] random seed     |
+| \+         |                       |
+| \l [script]| load k script         |
 
 h2. Reserved Words
 
