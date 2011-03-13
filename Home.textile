@@ -1,6 +1,6 @@
 Wiki editors are welcome. Any logged in GitHub user can edit.
 
-There are plenty of things to work on. Check the "issue list":https://github.com/kevinlawler/kona/issues for some possibilities. If you want to contribute but still need more direction choosing something to work on you can "message Kevin":https://github.com/inbox/new/kevinlawler 
+If you want to contribute but need help choosing something to work on you can "message Kevin":https://github.com/inbox/new/kevinlawler. There is also the "issue list":https://github.com/kevinlawler/kona/issues which is full of things that need fixing.
 
 h2. Verbs
 
