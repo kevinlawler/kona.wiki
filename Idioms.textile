@@ -1,0 +1,8 @@
+
+h3. Triadic Verbs
+
+table{border:1px solid black}.
+|_.Idiom                 |_.Explanation |
+|   \[ |/0(0|+)/ \]      | "maximum subsequence sum":http://www.cs.bell-labs.com/cm/cs/pearls/maxsum.c |
+
+
