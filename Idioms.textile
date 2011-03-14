@@ -1,5 +1,4 @@
-
-h3. Triadic Verbs
+h2. Idioms
 
 table{border:1px solid black}.
 |_.Idiom                 |_.Explanation |
