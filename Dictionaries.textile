@@ -13,6 +13,19 @@ Dictionaries are K's version of keyed lists or hashtables. The keys are restrict
 </code>
 </pre> 
 
+Most of the standard methods for updating and indexing into data have working analogs for dictionaries.
+
+<pre>
+<code>
+      d[`a]: 4
+      d[`a]: 5
+      d[`b]: 6
+      d[`c]: 7
+      d[`c`b`a`c`b`a]
+    7 6 5 7 6 5    
+</code>
+</pre>
+
 Dictionaries can be created implicitly, as above, or they can be explicitly constructed using the monadic "." operator, Make/Unmake Dictionary. Make Dictionary takes as its argument a list of lists. The container list may be empty, or it may have many entries. The sublists must be of a certain type. Specifically, they must begin with a symbol and be either two or three elements in length. 
 
 <pre>
@@ -40,18 +53,7 @@ Some of the syntax surrounding dictionaries may at first be hard to decipher. We
 </code>
 </pre> 
 
-Most of the standard methods for updating and indexing into data have working analogs for dictionaries.
 
-<pre>
-<code>
-      d[`a]: 4
-      d[`a]: 5
-      d[`b]: 6
-      d[`c]: 7
-      d[`c`b`a`c`b`a]
-    7 6 5 7 6 5    
-</code>
-</pre>
 
 
 Dictionaries form the basis for 
