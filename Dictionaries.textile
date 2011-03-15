@@ -70,7 +70,7 @@ The K-Tree is a dictionary. The K-Tree stores all the variables that are accessi
 </code>
 </pre>
 
-
+This expression shows two dictionaries. The first is the root dictionary ".". The second is the dictionary ".k", which is the directory execution starts in. 
 
 Function-local variables are also stored internally using dictionaries. 
 
