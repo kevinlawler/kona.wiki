@@ -73,7 +73,7 @@ The K-Tree is a dictionary. The K-Tree stores all the variables that are accessi
 </code>
 </pre>
 
-This expression shows two nested dictionaries. The first is the root dictionary ".". The second is the dictionary ".k", which is the directory execution starts in. Let's build our own dictionary to see how nesting works.
+This expression shows two nested dictionaries. The first is the root dictionary ".". The second is the dictionary ".k", which is the directory execution starts in. Let's build our own dictionary first to get a better sense of how nesting works.
 
 <pre>
 <code>
@@ -92,7 +92,31 @@ This expression shows two nested dictionaries. The first is the root dictionary 
 </code>
 </pre>
 
+This method of iterated indexing is related to how dot-delimited symbols point to variables on the K-Tree. For example:
+
+<pre>
+<code>
+      d: _n
+      d[`s]:22
+      d
+    .,(`s;22;)
+      d.s
+    22
+      .`d    /evaluate the symbol `d
+    .,(`s;22;)
+      .`d.s    /evaluate the symbol `d.s
+    22
+      .`.k.d.s    /absolute path
+    22
+
+      _d    /check our path
+    `.k
+
+</code>
+</pre> 
  
+Absolute references begin with a dot, relative references don't. This ties into the empty symbol being the root node. You can also think of absolute paths as beginning with the empty symbol, with the rest of the directory names appended in a dot delimited fashion.  
+
 
 Function-local variables are also stored internally using dictionaries. 
 
