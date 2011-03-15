@@ -70,7 +70,7 @@ The K-Tree is a dictionary. The K-Tree stores all the variables that are accessi
 </code>
 </pre>
 
-This expression shows two nested dictionaries. The first is the root dictionary ".". The second is the dictionary ".k", which is the directory execution starts in. We should build a different dictionary to see how nesting works.
+This expression shows two nested dictionaries. The first is the root dictionary ".". The second is the dictionary ".k", which is the directory execution starts in. Let's build our own dictionary to see how nesting works.
 
 <pre>
 <code>
