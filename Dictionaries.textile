@@ -55,7 +55,7 @@ Some of the syntax surrounding dictionaries may at first be hard to decipher. We
 
 The comma indicates that what follows is a one element list. So the parenthetical expression is the sublist of a container list that isn't truly visible. The comma, indicating the enlist verb, stands in for it.
 
-The K-Tree, which stores the variables, is a dictionary. Function-local variables are stored internally using dictionaries. 
+The K-Tree is a dictionary. The K-Tree stores all the variables that are accessible to K. Function-local variables are also stored internally using dictionaries. 
 
 A dictionary is the type 5 datatype.
 
