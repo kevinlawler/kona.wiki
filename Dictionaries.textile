@@ -82,6 +82,8 @@ This expression shows two nested dictionaries. The first is the root dictionary 
     .,(`e
        .,(`f;10;)
        )
+      d[`e]
+    .,(`f;10;)  
 </code>
 </pre>
 
