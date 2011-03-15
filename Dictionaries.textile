@@ -40,7 +40,19 @@ Some of the syntax surrounding dictionaries may at first be hard to decipher. We
 </code>
 </pre> 
 
- 
+Most of the standard methods for updating and indexing into data have working analogs for dictionaries.
+
+<pre>
+<code>
+      d[`a]: 4
+      d[`a]: 5
+      d[`b]: 6
+      d[`c]: 7
+      d[`c`b`a`c`b`a]
+    7 6 5 7 6 5    
+</code>
+</pre>
+
 
 Dictionaries form the basis for 
 
