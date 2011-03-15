@@ -53,7 +53,7 @@ Some of the syntax surrounding dictionaries may at first be hard to decipher. We
 </code>
 </pre> 
 
-The comma indicates that what follows is a one element list. So the parenthetical expression is the sublist of a container list that isn't truly visible. The comma, representing the enlist verb, stands in for it.
+The comma indicates that what follows is a one element list. So the parenthetical expression is the sublist of a container list that isn't truly visible. The comma, indicating the enlist verb, stands in for it.
 
 The K-Tree, which stores the variables, is a dictionary. Function-local variables are stored internally using dictionaries. 
 
