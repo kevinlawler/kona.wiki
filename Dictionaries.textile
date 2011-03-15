@@ -76,13 +76,15 @@ This expression shows two nested dictionaries. The first is the root dictionary 
 <code>
       e[`f]:10
       d[`e]:e
-      d[`e][`f]
+      d[`e][`f]    /multi-dimensional indexing works
     10
-      d
+
+      d    /show d
     .,(`e
        .,(`f;10;)
        )
-      d[`e]
+
+      d[`e]    /show the value of d at `e
     .,(`f;10;)  
 </code>
 </pre>
