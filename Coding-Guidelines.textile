@@ -18,7 +18,7 @@ A return value of @0@ indicates an error. The name of the error is set in the @e
 
 h3. Reference Counting
 
-When a K object is created it has reference count 1. The number of references must be tracked. When a reference disappears, @cd()@ must be called on the object. When a reference is added after creation, @ci()@ must be called on the object. When @cd()@ reduces the reference count to zero, the memory used by the object is returned to the K memory pool (or unmapped). The K execution loop handles reference counting for values returned from verbs. In general, if you create a K object that isn't part of the return value of a verb, you will have to @cd()@ that value at some point. It is rare to call ci(). The initial reference count is sufficient when building nested K objects.
+When a K object is created it has reference count 1. The number of references must be tracked. When a reference disappears, @cd()@ must be called on the object. When a reference is added after creation, @ci()@ must be called on the object. When @cd()@ reduces the reference count to zero, the memory used by the object is returned to the K memory pool (or unmapped). The K execution loop handles reference counting for values returned from verbs. In general, if you create a K object that isn't part of the return value of a verb, you will have to @cd()@ that value at some point. It is rare to call @ci()@. The initial reference count is sufficient when building nested K objects.
 
 h3. Out of Memory Errors
 
