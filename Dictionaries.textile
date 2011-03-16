@@ -34,8 +34,7 @@ You can extract the values or the keys from a dictionary in the following manner
 <pre>
 <code>
       d[`i]:23
-      d[`j]:45
-      d[`k]:67
+      d: @[d;`j `k;:;45 67]
       !d    
     `i `j `k
       d[]
