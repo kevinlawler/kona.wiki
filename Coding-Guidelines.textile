@@ -1,0 +1,7 @@
+h2. Coding Guidelines
+
+h3. Indentation, bracketing, and other questions of syntax formatting...
+
+The existing code has a certain style. Submissions should make a good attempt at fitting in. Avoid formatting discussions whenever possible.
+
+h3. "This C is written in a very unusual style"
