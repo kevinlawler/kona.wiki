@@ -29,6 +29,20 @@ Most of the standard methods for updating and indexing into data have working an
 </code>
 </pre>
 
+You can extract the values or the keys from a dictionary in the following manner.
+
+<pre>
+<code>
+      d[`i]:23
+      d[`j]:45
+      d[`k]:67
+      !d    /todo - implement Enumerate Dictionary
+    `i `j `k
+      d[]
+    23 45 67
+</code>
+</pre>
+
 Dictionaries can be created implicitly, as above, or they can be explicitly constructed using the monadic "." operator, Make/Unmake Dictionary. Make Dictionary takes as its argument a list of lists. The container list may be empty, or it may have many entries. The sublists must be of a certain type. Specifically, they must begin with a symbol and be either two or three elements in length. 
 
 <pre>
