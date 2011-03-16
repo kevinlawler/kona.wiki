@@ -4,4 +4,6 @@ h3. Indentation, bracketing, and other questions of syntax formatting...
 
 The existing code has a certain style. Submissions should make a good attempt at fitting in. Avoid formatting discussions whenever possible.
 
-h3. "This C is written in a very unusual style"
+h3. "This is a very unusual style of C"
+
+This style of coding is an accepted practice within the APL community. The unusual appearance is a side effect of writing C as concisely as possible. There are great benefits to writing code as concisely as possible. Someone familiar with the style can read and comprehend the code much faster than typical verbose programming. It also creates a discipline that reduces bugs. Some of the downsides of the style are inaccessibility and a steep learning curve. 
