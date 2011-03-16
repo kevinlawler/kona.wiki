@@ -2,7 +2,7 @@ h2. Coding Guidelines
 
 h3. Indentation, bracketing, and other questions of syntax formatting...
 
-The existing code has a certain style. Submissions should make a good attempt at fitting in. Avoid formatting discussions whenever possible.
+The existing code has a certain style. Submissions should make a good attempt at fitting in. Avoid formatting discussions.
 
 h3. "This is a very unusual style of C"
 
