@@ -9,3 +9,15 @@ h3. "This is a very unusual style of C"
 The unusual appearance is a side effect of writing C as concisely as possible. There are great benefits to writing code as concisely as possible. Someone familiar with the style can read and comprehend the code much faster than they would be able to with traditional code. It also creates a discipline that reduces bugs. Some of the downsides of the style are inaccessibility and a steep learning curve. 
 
 h3. Error Handling
+
+A return value of @0@ indicates an error. The name of the error is set in the @errmsg@ string using the @kerr@ function. Zero values should bubble up through functions. The special macros @U()@ and @P()@ exist to check that an object was allocated correctly or that a given condition was met. The @M()@ macro can ensure consistency when allocating multiple objects.
+
+h3. Reference Counting
+
+When a K object is created it has reference count 1. The number of references is managed manually by the program. When a reference disappears, @cd()@ must be called on the object. When a reference is created, @ci()@ must be called on the object. When @cd()@ reduces the reference count to zero, the memory used by the object is returned to the K memory pool (or unmapped). The K execution loop manages references somewhat. In general, if you create a K object that isn't part of the return value of a verb, you will have to @cd()@ that value at some point.
+
+h3. Out of Memory Errors
+
+Running out of memory poses a special problem.
+
+The @M()@ macro can help with this. Other languages use different solutions for handling this problem, perhaps another solution would work better here.
