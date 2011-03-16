@@ -36,7 +36,7 @@ You can extract the values or the keys from a dictionary in the following manner
       d[`i]:23
       d[`j]:45
       d[`k]:67
-      !d    /todo - implement Enumerate Dictionary
+      !d    
     `i `j `k
       d[]
     23 45 67
