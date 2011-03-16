@@ -24,6 +24,4 @@ When a K object is created it has reference count 1. The number of references mu
 
 h3. Out of Memory Errors
 
-Running out of memory poses a special problem.
-
-The @M()@ macro can help with this. Other languages use different solutions for handling this problem, perhaps another solution would work better here.
+Running out of memory poses a special problem. The @M()@ macro exists to ensure all objects were allocated successfully before proceeding with the computation. @M()@ handles decrementing the count on existing allocated objects if any of the objects failed to allocate. Otherwise, out of memory errors should be treated as regular errors and bubbled up.
