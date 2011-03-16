@@ -8,6 +8,10 @@ h3. "This is a very unusual style of C"
 
 The unusual appearance is a side effect of writing C as concisely as possible. There are great benefits to writing code as concisely as possible. Someone familiar with the style can read and comprehend the code much faster than they would be able to with traditional code. It also creates a discipline that reduces bugs. Some of the downsides of the style are inaccessibility and a steep learning curve. 
 
+h3. Tests
+
+The project has a pretty good test suite. There are several hundred tests and they automatically detect memory leaks. Build the tests into the binary by defining @NDEBUG@. This can be done from the command line using @cc -DNDEBUG@. You can also produce the test binary using @make test@. It is not difficult to get your editor to run the test suite and drop into the interpreter with a single button press. Contributors are expected to run and pass the tests before submitting. Additional tests are always appreciated. See @tests.c@ for more. 
+
 h3. Error Handling
 
 A return value of @0@ indicates an error. The name of the error is set in the @errmsg@ string using the @kerr@ function. Zero values should bubble up through functions. The special macros @U()@ and @P()@ exist to check that an object was allocated correctly or that a given condition was met. The @M()@ macro can ensure consistency when allocating multiple objects.
