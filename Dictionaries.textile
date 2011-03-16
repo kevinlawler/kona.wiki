@@ -128,7 +128,7 @@ This method of iterated indexing is related to how dot-delimited symbols point t
 </code>
 </pre> 
  
-Absolute references begin with a dot, relative references don't. This ties into the empty symbol being the root node. You can also think of absolute paths as beginning with the empty symbol, with the rest of the directory names appended in a dot delimited fashion.  
+Absolute references begin with a dot, relative references don't. This ties into the empty symbol being the root node. You can think of absolute paths as beginning with the empty symbol, with the rest of the directory names appended in a dot delimited fashion.  
 
 
 Function-local variables are also stored internally using dictionaries. 
