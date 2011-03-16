@@ -42,7 +42,7 @@ You can extract the values or the keys from a dictionary in the following manner
 </code>
 </pre>
 
-Dictionaries can be created implicitly, as above, or they can be explicitly constructed using the monadic "." operator, Make/Unmake Dictionary. Make Dictionary takes as its argument a list of lists. The container list may be empty, or it may have many entries. The sublists must be of a certain type. Specifically, they must begin with a symbol and be either two or three elements in length. 
+Dictionaries can be created implicitly, as above, or they can be explicitly constructed using the monadic "." operator, Make/Unmake Dictionary. Make Dictionary takes as its argument a list of lists. The container list may be empty, or it may have many entries. The sublists must be of a certain type. Specifically, they must begin with a symbol and be either two or three elements in length. The third element is for attributes. If the third element exists, it can be null, or it can be a dictionary. Attribute dictionaries store special data about entries. Attribute functionality is not yet well implemented. When monadic "." is applied to a dictionary it is "Unmake Dictionary." Unmake Dictionary turns dictionaries back into lists of the special type.
 
 <pre>
 <code>
