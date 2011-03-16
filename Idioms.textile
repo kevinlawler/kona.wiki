@@ -4,4 +4,4 @@ h2. Idioms
 <code>|/0(0|+)\</code> "maximum subsequence sum":http://www.cs.bell-labs.com/cm/cs/pearls/maxsum.c
 <code>{(x(|+\)\1 1)[;1]}</code> Fibonacci   
 <code>{x{x,+/-2#x\}/!2}</code>  Fibonacci   
-<code>`Mon`Tues`Wed`Thur`Fri`Sat`Sun @ (_ _t%86400)!7</code> Day of the Week
+<code>`Mon`Tue`Wed`Thu`Fri`Sat`Sun@(_ _t%86400)!7</code> Day of the Week
