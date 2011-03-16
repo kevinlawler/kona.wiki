@@ -16,7 +16,7 @@ h3. Error Handling
 
 A return value of @0@ indicates an error. The name of the error is set in the @errmsg@ string using the @kerr@ function. Zero values should bubble up through functions. The special macros @U()@ and @P()@ exist to check that an object was allocated correctly or that a given condition was met. The @M()@ macro can ensure consistency when allocating multiple objects.
 
-When a error is encountered midway through the construction of an object, you must back out of the construction and deallocated (@cd()@) the work in progress before bubbling up. This complicates the way code is written. It may not be the correct way to do things. Other languages have techniques for minimizing this effect. Suggestions for improvement are welcome. We may change how this works in the future.
+When a error is encountered midway through the construction of an object, you must back out of the construction and deallocate the work in progress using @cd()@ before bubbling up. This complicates the way code is written. It may not be the correct way to do things. Other languages have techniques for minimizing this effect. Suggestions for improvement are welcome. We may change how this works in the future.
 
 h3. Reference Counting
 
