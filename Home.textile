@@ -91,7 +91,7 @@ table{border:1px solid black; text-align: center}.
 |_.Name |_.Definition                             |
 |_T     |                                         |
 |_a     |                                         |
-|_d     |                                         |
+|_d     | K-Tree path / current working dictionary|
 |_f     | anonymous reference to current function |
 |_h     | host name                               |
 |_i     |                                         |
