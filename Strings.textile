@@ -15,6 +15,10 @@ A character atom is a single character (@"c"@). A character vector is a list of 
 `f`g`h`cde   /symbol vector 
 </code>
 </pre>
+
+h3. Escape characters
+
+K supports a few comman escape characters (@"\\"@, @"\""@, ...). ASCII values may be entered directly using octal codes. For exame, to create a character atom consisting of a horizontal tab, you can use @"\t"@, or use @"\011"@.
     
 h3. Complicated Symbols
 
