@@ -9,6 +9,7 @@ A character atom is a single character (@"c"@). A character vector is a list of 
 "c"          /character
 "cde"        /character vector
 ,"c"         /character vector with one element
+""           /character vector of length zero
 `c           /symbol
 `cde         /also a symbol 
 `f`g`h`cde   /symbol vector 
