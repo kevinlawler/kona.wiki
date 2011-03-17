@@ -5,6 +5,7 @@ If you want to contribute but need help choosing something to work on you can "m
 Project Coding Guidelines: [[Coding Guidelines]]
 List of idioms: [[Idioms]]
 Dictionaries: [[Dictionaries]]
+Strings: [[Strings]]
 
 
 h2. Helpful Commands
