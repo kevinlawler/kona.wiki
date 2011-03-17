@@ -16,7 +16,23 @@ A character atom is a single character (@"c"@). A character vector is a list of 
 </code>
 </pre>
     
-h3. Escaping
+h3. Complicated Symbols
 
+The backtick syntax limits what characters can be a part of a symbol name. For instance, it makes it impossible to include a backtick in a symbol name, since the parser already expects that to indicate the start another symbol. For this reason there is an alternate symbol syntax. This syntax is used for entering and displaying symbols with unusual characters. The syntax consists of a quoted string following the backtick. 
+
+<pre>
+<code>
+  `"a"
+`a
+  `"ab`cd"
+`"ab`cd"
+  `"127.0.0.1"
+`"127.0.0.1"
+  `"abc\0def"    /anything after the null is ignored
+`abc
+</code>
+</pre>
+ 
 h3. Interning
 
+Symbols are stored internally using string interning. This means that a symbol is never represented by the character data comprising its name, but by an identifier shared throughout the entire K process. All instances of a symbol use the same identifier. The identifiers live for the life of the process.
