@@ -2,7 +2,7 @@ h2. Strings
 
 h3. Characters, Character Vectors, and Symbols
 
-A character atom is a single character (@"c"@). A character vector is a list of zero or more characters (@"cde"@). Symbols are different from both. The count of a symbol atom is always one, but a symbol may consist of more than one character (@`sym@). Symbols are similar to null-terminated C strings, and character vectors are similar to char arrays, with an associated length. For this reason the null char may not be part of a symbol name, but both characters and character vectors may contain nulls.
+A character atom is a single character (@"c"@). A character vector is a list of zero or more characters (@"cde"@). Symbols are different from both. The count of a symbol atom is always one, but a symbol may consist of more than one character (@`sym@). Symbols are similar to null-terminated C strings, and character vectors are similar to char arrays, with an associated length. The null char may not be part of a symbol name, but both characters and character vectors may contain nulls.
 
 <pre>
 <code>
