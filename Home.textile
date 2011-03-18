@@ -165,5 +165,5 @@ table{border:1px solid black}.
 h3. Triadic Verbs
 
 table{border:1px solid black}.
-|_.Name  |_.Definition |
-|_ssr    |             |
+|_.Name  |_.Definition             |
+|_ssr    | string search & replace |
