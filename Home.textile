@@ -146,14 +146,14 @@ h3. Dyadic Verbs
 table{border:1px solid black}.
 |_.Name  |_.Definition                          |
 |_bin    | index of element using binary search |
-|_binl   |                                      |
+|_binl   | search for several elements          |
 |_di     | delete element at index              |
 |_dot    | dot product                          |
 |_draw   | draw x random numbers from 0 to y-1  |
-|_dv     |                                      |
-|_dvl    |                                      |
+|_dv     | delete value                         |
+|_dvl    | delete several values                |
 |_in     | true if x is in y                    |
-|_lin    |                                      |
+|_lin    | _in for several values               |
 |_lsq    | matrix division                      |
 |_mul    | matrix multiplication                |
 |_setenv | set environment variable             |
