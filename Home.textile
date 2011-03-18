@@ -99,7 +99,7 @@ table{border:1px solid black; text-align: center}.
 |_i     |                                         |
 |_k     |                                         |
 |_m     |                                         |
-|_n     |                                         |
+|_n     | nil                                     |
 |_p     |                                         |
 |_s     |                                         |
 |_t     | current time (int)                      |
