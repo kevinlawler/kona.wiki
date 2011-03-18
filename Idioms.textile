@@ -5,3 +5,4 @@ h2. Idioms
 <code>{(x(|+\)\1 1)[;1]}</code> Fibonacci   
 <code>{x{x,+/-2#x\}/!2}</code>  Fibonacci   
 <code>`Mon`Tue`Wed`Thu`Fri`Sat`Sun@(_ _t%86400)!7</code> Day of the Week
+<code>n _draw -n</code> random permutation of 0 through n
