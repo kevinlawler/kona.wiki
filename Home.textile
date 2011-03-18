@@ -136,7 +136,7 @@ table{border:1px solid black}.
 |_host   | host name IP address (int)           |
 |_ic     | octal to decimal integer             |
 |_inv    | inverse of a matrix                  |
-|_jd     | Julian day count from date _jd 20110315 |
+|_jd     | Julian day count from date @_jd 20110315@ |
 |_lt     |                                      |
 |_ltime  |                                      |
 |_size   | size of file (bytes)                 |
