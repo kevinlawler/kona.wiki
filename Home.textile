@@ -132,7 +132,7 @@ table{border:1px solid black}.
 |_dj     | date from Julian day count           |
 |_exit   | exit with status x                   |
 |_getenv | get an environment variable          |
-|_gtime  | in UTC: YYYMMDD,HHMMSS  (@_gtime _t@)|
+|_gtime  | in UTC, ints: YYYMMDD,HHMMSS  (@_gtime _t@)|
 |_host   | host name IP address (int)           |
 |_ic     | octal to decimal integer             |
 |_inv    | inverse of a matrix                  |
