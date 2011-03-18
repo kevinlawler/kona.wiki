@@ -129,14 +129,14 @@ table{border:1px solid black}.
 |_bd     | convert to binary representation     |
 |_ci     | decimal integer to octal             |
 |_db     | construct from binary representation |
-|_dj     |                                      |
+|_dj     | date from Julian day count           |
 |_exit   | exit with status x                   |
 |_getenv | get an environment variable          |
 |_gtime  |                                      |
 |_host   | host name IP address (int)           |
 |_ic     | octal to decimal integer             |
 |_inv    | inverse of a matrix                  |
-|_jd     |                                      |
+|_jd     | Julian day count from date _jd 20110315 |
 |_lt     |                                      |
 |_ltime  |                                      |
 |_size   | size of file (bytes)                 |
