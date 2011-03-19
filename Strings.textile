@@ -18,11 +18,11 @@ A character atom is a single character (@"c"@). A character vector is a list of 
 
 h3. Escape characters
 
-K supports a few common escape characters (@"\\"@, @"\""@, ...). ASCII values may be entered directly using octal codes. For exame, to create a character atom consisting of a horizontal tab, you can use @"\t"@, or use @"\011"@.
+K supports a few common escape characters (@"\\"@, @"\""@, ...). ASCII values may be entered directly using octal codes. For example, to create a character atom consisting of a horizontal tab, you can use @"\t"@, or use @"\011"@.
     
 h3. Complicated Symbols
 
-The backtick syntax limits what characters can be a part of a symbol name. For instance, it makes it impossible to include a backtick in a symbol name, since the parser already expects that to indicate the start another symbol. For this reason there is an alternate symbol syntax. This syntax is used for entering and displaying symbols with unusual characters. The syntax consists of a quoted string following the backtick. 
+The backtick syntax limits what characters can be a part of a symbol name. For instance, it makes it impossible to include a backtick in a symbol name, since the parser already expects that to indicate the start another symbol. For this reason there is an alternate symbol syntax. This syntax is used for entering and displaying symbols with unusual characters. The syntax consists of a backtick followed by a quoted string. 
 
 <pre>
 <code>
@@ -39,4 +39,4 @@ The backtick syntax limits what characters can be a part of a symbol name. For i
  
 h3. Interning
 
-Symbols are stored internally using string interning. This means that a symbol is never represented by the character data comprising its name, but by an identifier shared throughout the entire K process. All instances of a symbol use the same identifier. The identifiers last for the life of the process.
+Symbols are stored internally using string interning, like symbols in Lisp or atoms in Prolog/Erlang. This means that a symbol is never represented by the character data comprising its name, but rather by an identifier shared throughout the entire K process. All instances of a symbol use the same identifier, and ymbol comparison is O(1). The identifiers last for the life of the process.
