@@ -39,4 +39,4 @@ The backtick syntax limits what characters can be a part of a symbol name. For i
  
 h3. Interning
 
-Symbols are stored internally using string interning, like symbols in Lisp or atoms in Prolog/Erlang. This means that a symbol is never represented by the character data comprising its name, but rather by an identifier shared throughout the entire K process. All instances of a symbol use the same identifier, and ymbol comparison is O(1). The identifiers last for the life of the process.
+Symbols are stored internally using string interning, like symbols in Lisp or atoms in Prolog/Erlang. This means that a symbol is never represented by the character data comprising its name, but rather by an identifier shared throughout the entire K process. All instances of a symbol use the same identifier, and symbol comparison is O(1). The identifiers last for the life of the process.
