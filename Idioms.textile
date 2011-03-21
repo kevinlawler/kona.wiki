@@ -7,3 +7,8 @@ h2. Idioms
 <code>`Mon`Tue`Wed`Thu`Fri`Sat`Sun@(_ _t%86400)!7</code> Day of the Week
 <code>n _draw -n</code> random permutation of 0 through n
 <code>2_&{&/x!'2_!x}'!:</code> primes to n, exclusive
+<code>{&~x!'!1+x} </code> positive divisors of n, inclusive
+<code> {x{+':0,x,0}\1} </code> Pascal's triangle with n+1 rows
+<code>{(+/~x!'4 100 400)!2}</code> is x a leap year?
+<code>{{x@<x}x{,/(1!)\'x,'#*x}/,!0}</code> permutations on n elements
+<code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code> combinations, k out of n elements
