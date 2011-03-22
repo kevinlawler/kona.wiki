@@ -115,6 +115,7 @@ table{border:1px solid black}.
 |_acos   | inverse cosine                       |
 |_asin   | inverse sine                         |
 |_atan   | inverse tangent                      |
+|_ceil   | ceiling (intolerant)                 |
 |_cos    | cosine                               |
 |_cosh   | hyperbolic cosine                    |
 |_exp    | exponential                          |
