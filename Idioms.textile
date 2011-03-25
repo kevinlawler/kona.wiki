@@ -14,5 +14,5 @@ h2. Idioms
 <code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code> combinations, k out of n elements
 <code>x@<x</code> sort list
 <code>x@>x</code> sort list descending
-<code>x[<x]</code sort list
+<code>x[<x]</code> sort list
 <code>{x@<x}</code> sort list function
