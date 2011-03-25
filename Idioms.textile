@@ -1,18 +1,80 @@
 h2. Idioms
 
-<code>*/1+!:</code>  factorial
-<code>|/0(0|+)\</code> "maximum subsequence sum":http://www.cs.bell-labs.com/cm/cs/pearls/maxsum.c
-<code>{(x(|+\)\1 1)[;1]}</code> Fibonacci   
-<code>{x{x,+/-2#x}/!2}</code>  Fibonacci   
-<code>`Mon`Tue`Wed`Thu`Fri`Sat`Sun@(_ _t%86400)!7</code> Day of the Week
-<code>n _draw -n</code> random permutation of 0 through n
-<code>2_&{&/x!'2_!x}'!:</code> primes to n, exclusive
-<code>{&~x!'!1+x} </code> positive divisors of n, inclusive
-<code> {x{+':0,x,0}\1} </code> Pascal's triangle with n+1 rows
-<code>{(+/~x!'4 100 400)!2}</code> is x a leap year?
-<code>{{x@<x}x{,/(1!)\'x,'#*x}/,!0}</code> permutations on n elements
-<code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code> combinations, k out of n elements
-<code>x@<x</code> sort list
-<code>x@>x</code> sort list descending
-<code>x[<x]</code> sort list
-<code>{x@<x}</code> sort list function
+h3. +Numerical+
+
+<table>
+  <tr>
+    <td>Factorial</td>
+    <td><code>*/1+!:</code></td>
+  </tr>
+  <tr>
+    <td>Fibonacci</td>
+    <td><code>{(x(|+\)\1 1)[;1]}</code></td>
+  </tr>
+  <tr>
+    <td>Fibonacci</td>
+    <td><code>{x{x,+/-2#x}/!2}</code></td>
+  </tr>
+  <tr>
+    <td>"Maximum subsequence sum":http://www.cs.bell-labs.com/cm/cs/pearls/maxsum.c</td>
+    <td><code>|/0(0|+)\</code></td>
+  </tr>
+  <tr>
+    <td>Random permutation of 0 through n</td>
+    <td><code>n _draw -n</code></td>
+  </tr>
+  <tr>
+    <td>Primes to n, exclusive</td>
+    <td><code>2_&{&/x!'2_!x}'!:</code></td>
+  </tr>
+  <tr>
+    <td>Positive divisors of n, inclusive</td>
+    <td><code>{&~x!'!1+x}</code></td>
+  </tr>
+  <tr>
+    <td>Pascal's triangle with n+1 rows</td>
+    <td><code>{x{+':0,x,0}\1}</code></td>
+  </tr>
+  <tr>
+    <td>Permutations on n elements</td>
+    <td><code>{{x@<x}x{,/(1!)\'x,'#*x}/,!0}</code></td>
+  </tr>
+  <tr>
+    <td>Combinations, k out of n elements</td>
+    <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
+  </tr>
+</table>
+
+h3. +Dates+
+
+<table>
+  <tr>
+    <td>Is x a leap year?</td>
+    <td><code>{(+/~x!'4 100 400)!2}</code></td>
+  </tr>
+  <tr>
+    <td>Day of the Week</td>
+    <td><code>`Mon`Tue`Wed`Thu`Fri`Sat`Sun@(_ _t%86400)!7</code></td>
+  </tr>
+</table>
+
+h3. +Sorting+
+
+<table>
+  <tr>
+    <td>Sort list</td>
+    <td><code>x@<x</code></td>
+  </tr>
+  <tr>
+    <td>Sort list</td>
+    <td><code>x[<x]</code></td>
+  </tr>
+  <tr>
+    <td>Sort list function</td>
+    <td><code>{x@<x}</code></td>
+  </tr>
+  <tr>
+    <td>Sort list descending</td>
+    <td><code>x@>x</code></td>
+  </tr>
+</table>
