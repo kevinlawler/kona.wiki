@@ -2,10 +2,12 @@ Wiki editors are welcome. Any logged in GitHub user can edit.
 
 If you want to contribute but need help choosing something to work on you can "message Kevin":https://github.com/inbox/new/kevinlawler. There is also the "issue list":https://github.com/kevinlawler/kona/issues which is full of things that need improvement.
 
-Project Coding Guidelines: [[Coding Guidelines]]
-List of idioms: [[Idioms]]
-Dictionaries: [[Dictionaries]]
-Strings: [[Strings]]
+h2. Pages
+
+| Project Coding Guidelines: | [[Coding Guidelines]] |
+| List of idioms:            | [[Idioms]]            |
+| Dictionaries:              | [[Dictionaries]]      |
+| Strings:                   | [[Strings]]           |
 
 
 h2. Helpful Commands
