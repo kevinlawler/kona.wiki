@@ -1,5 +1,7 @@
 h2. Project Euler Code Golf
 
+"Project Euler Problems":http://projecteuler.net/
+
 <table>
   <tr>
     <td>1</td>
