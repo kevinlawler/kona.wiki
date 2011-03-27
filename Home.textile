@@ -8,6 +8,7 @@ h2. Pages
 | List of idioms:            | [[Idioms]]            |
 | Dictionaries:              | [[Dictionaries]]      |
 | Strings:                   | [[Strings]]           |
+| Project Euler Code Golf:   | [[Project Euler Code Golf]]|
 
 
 h2. Helpful Commands
