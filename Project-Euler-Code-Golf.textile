@@ -1,0 +1,9 @@
+h2. Project Euler Code Golf
+
+<table>
+  <tr>
+    <td>1</td>
+    <td><code>+/&~&/(!1000)!/:3 5</code></td>
+    <td>Kevin</td>
+  </tr>
+</table>
