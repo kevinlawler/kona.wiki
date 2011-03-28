@@ -22,6 +22,11 @@ h2. Project Euler Code Golf
         </tr>
       </table>
     </td>
-    <td>?</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><code>|/d@&{&/x!'2_!x}'d:{&~x!'!__sqrt x}6008514751435</code></td>
+    <td></td>
   </tr>
 </table>
