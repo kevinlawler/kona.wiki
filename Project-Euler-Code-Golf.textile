@@ -22,12 +22,12 @@ h2. Project Euler Code Golf
         </tr>
       </table>
     </td>
-    <td></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>3</td>
     <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!__sqrt x})600851475143</td>
-    <td></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>4</td>
@@ -36,7 +36,7 @@ h2. Project Euler Code Golf
       Faster:<br />
       <code>|/b@&{x~|x}'$b:?,/a*/:a:100+!900</code>
     </td>
-    <td></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>5</td>
@@ -44,11 +44,11 @@ h2. Project Euler Code Golf
       Euclid's algorithm:<br />
       <code>_{x*y%{:[~y;x;_f[y;x!y]]}[x;y]}/1+!20</code>
     </td>
-    <td></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>6</td>
     <td><code>_(_sqr+/a)-+/a*a:1+!100</code></td>
-    <td></td>
+    <td>isawdrones</td>
   </tr>
 </table>
