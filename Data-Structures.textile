@@ -22,7 +22,7 @@ enum TYPE_SEVEN_MEMBERS {CONTEXT,CODE,LOCALS,PARAMS,CONJ,TYPE_SEVEN_SIZE};
 table{border:1px solid black}.
 |_=.Name  |_=.Type               | _=.Explanation                       |
 | CONTEXT | interned string (sp) | Where verb was created on K-Tree  |
-| CODE    | (see CODE table)     | Various executable data           |
+| CODE    | (see subtype table)     | Various executable data           |
 | LOCALS  | dictionary           | References for function constants, 1 in (1+/) |
 | PARAMS  | dictionary           | Track a b c in {[a;b;c] ...}      |
 | CONJ    | type-7 or type-0 with allowed nulls | Attached values for projections, 2 in +[2;] |
@@ -30,13 +30,13 @@ table{border:1px solid black}.
 
 
 table{border:1px solid black}.
-|_=.n |_=.Subtype              |
-| 0   | unexecuted types, wd() |
-| 1   | verb/derived verb  1+\    |
-| 2   | dynamically loaded   function |
-| 3   | brace function {x}     |
-| 4   | :[]                    |
-| 5   |  if[]                  |
-| 6   |  while[]               |
-| 7   |  do[]                   |
+|_=.n |_=.Subtype                      | _=.CODE type          |
+| 0   | unexecuted types, wd()         |      -4               |
+| 1   | verb/derived verb  1+\         |      -4               |
+| 2   | dynamically loaded   function  |    -4 (always size 3) |
+| 3   | brace function {x}             |      -3               |
+| 4   | :[]                            |      -4               |
+| 5   |  if[]                          |      -4               |
+| 6   |  while[]                       |      -4               |
+| 7   |  do[]                          |      -4               |
 
