@@ -9,7 +9,7 @@ typedef struct k0{I c,t,n;struct k0*k[1];}*K; //main K object
 **n** is the number of elements stored
 **k** is the array. It is initially typed for pointers to other K objects but accessors will cast it as an array of the proper type.
 
-Each K objects is allocate as a single contiguous strip of memory. The array being at the end of the struct lets you index into arrays of arbitrary size and type. You can ignore the starting size of the array and index into the memory as far as necessary, relying on the product of **n** and the size of the type to indicate the bound. K objects of type 3 and -3 have a terminating null byte after the **n**-th byte. 
+Each K object is allocated as a single contiguous block of memory. K pointers point to arbitrarily sized blocks of memory and not fixed sized chunks as the struct might otherwise suggest. The array being positioned at the end of the struct lets you index into arrays of arbitrary size and type. You can ignore the starting size of the array and index into the memory as far as necessary, relying on the product of **n** and the size of the type to indicate the bound. K objects of type 3 and -3 have a terminating null byte after the **n**-th byte. 
 
 h3. Type 7
 
