@@ -18,7 +18,7 @@ Verbs, functions, and other executable forms of data are stored with type 7. All
 table{border:1px solid black}.
 |_=.n |_=.Subtype              |
 | 0   | unexecuted types, wd() |
-| 1   | verb/derived verb + or 1+/    |
+| 1   | verb/derived verb  1+\    |
 | 2   | dynamically loaded   function |
 | 3   | brace function {x}     |
 | 4   | :[]                    |
