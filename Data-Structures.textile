@@ -13,11 +13,21 @@ Each K objects is allocate as a single contiguous strip of memory. The array bei
 
 h3. Type 7
 
-Verbs, functions, and other executable forms of data are stored with type 7. All type 7's have the same fixed size, TYPE_SEVEN_SIZE. The **n** field is instead used to store the subtype.
+Verbs, functions, and other executable forms of data are stored with type 7. All type 7's have the same fixed size, TYPE_SEVEN_SIZE. The **n** field is instead used to store the subtype. The type 7 array is a series of void pointers to the following elements. 
 
 ```c
 enum TYPE_SEVEN_MEMBERS {CONTEXT,CODE,LOCALS,PARAMS,CONJ,TYPE_SEVEN_SIZE};
 ```
+
+table{border:1px solid black}.
+|_=.Name  |_=.Type               | _=.Explanation                       |
+| CONTEXT | interned string (sp) | Where verb was created on K-Tree  |
+| CODE    | (see CODE table)     | Various executable data           |
+| LOCALS  | dictionary           | References for function constants, 1 in (1+/) |
+| PARAMS  | dictionary           | Track a b c in {[a;b;c] ...}      |
+| CONJ    | type-7 or type-0 with allowed nulls | Attached values for projections, 2 in +[2;] |
+
+
 
 table{border:1px solid black}.
 |_=.n |_=.Subtype              |
