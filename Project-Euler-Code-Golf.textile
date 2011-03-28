@@ -10,7 +10,18 @@ h2. Project Euler Code Golf
   </tr>
   <tr>
     <td>2</td>
-    <td><code>?</code></td>
+    <td>
+      <table>
+        <tr>
+          <td>Known bound:</td>
+          <td><code>+/{x@&~x!2}{x{x,+/-2#x}/!2}32</code></td>
+        </tr>
+        <tr>
+          <td>Unknown bound(b f/ x):</td>
+          <td><code>+/{x@&~x!2}(4e6>+/-2#){x,+/-2#x}/1</code></td>
+        </tr>
+      </table>
+    </td>
     <td>?</td>
   </tr>
 </table>
