@@ -15,6 +15,10 @@ h3. Type 7
 
 Verbs, functions, and other executable forms of data are stored with type 7. All type 7's have the same fixed size, TYPE_SEVEN_SIZE. The **n** field is instead used to store the subtype.
 
+```c
+enum TYPE_SEVEN_MEMBERS {CONTEXT,CODE,LOCALS,PARAMS,CONJ,TYPE_SEVEN_SIZE};
+```
+
 table{border:1px solid black}.
 |_=.n |_=.Subtype              |
 | 0   | unexecuted types, wd() |
@@ -25,3 +29,4 @@ table{border:1px solid black}.
 | 5   |  if[]                  |
 | 6   |  while[]               |
 | 7   |  do[]                   |
+
