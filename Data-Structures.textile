@@ -24,7 +24,7 @@ table{border:1px solid black}.
 | CONTEXT | interned string (sp) | Where verb was created on K-Tree  |
 | CODE    | (see subtype table)     | Various executable data           |
 | LOCALS  | dictionary           | References for function constants, 1 in (1+/) |
-| PARAMS  | dictionary           | Track a b c in {[a;b;c] ...}      |
+| PARAMS  | dictionary           | Track a b c in {[a;b] c:a+b}      |
 | CONJ    | type-7 or type-0 with allowed nulls | Attached values for projections, 2 in +[2;] |
 
 
