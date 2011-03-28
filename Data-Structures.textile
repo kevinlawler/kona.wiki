@@ -30,7 +30,7 @@ table{border:1px solid black}.
 
 
 table{border:1px solid black}.
-|_=.n |_=.Subtype                      | _=.CODE type          |
+|_=.n |_=.Subtype                      |_=.CODE type          |
 | 0   | unexecuted types, wd()         |      -4               |
 | 1   | verb/derived verb  1+\         |      -4               |
 | 2   | dynamically loaded   function  |    -4 (always size 3) |
