@@ -9,7 +9,7 @@ h2. Pages
 | List of idioms:            | [[Idioms]]            |
 | Dictionaries:              | [[Dictionaries]]      |
 | Strings:                   | [[Strings]]           |
-| Data Structures:           | [[Data Structures]]   |
+| Data and Execution:        | [[Data and Execution]]|
 
 
 h2. Helpful Commands
