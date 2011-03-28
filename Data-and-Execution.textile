@@ -4,7 +4,7 @@ h2. Data
 typedef struct k0{I c,t,n;struct k0*k[1];}*K; //main K object
 ```
 
-**c** is the reference count, the number of references pointing to the object.
+**c** is the reference count, the number of references pointing to the object. Initialized to 1.
 **t** is the type of data stored, in [-4,7]
 **n** is the number of elements stored
 **k** is the array. It is initially typed for pointers to other K objects but accessors will cast it as an array of the proper type.
