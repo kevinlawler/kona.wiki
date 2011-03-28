@@ -1,4 +1,4 @@
-h2. Data Structures
+h2. Data
 
 ```c
 typedef struct k0{I c,t,n;struct k0*k[1];}*K; //main K object
