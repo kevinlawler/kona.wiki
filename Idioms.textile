@@ -20,7 +20,7 @@ h3. +Numerical+
     <td><code>|/0(0|+)\</code></td>
   </tr>
   <tr>
-    <td>Random permutation of 0 through n</td>
+    <td>Random permutation of 0,...,n-1</td>
     <td><code>n _draw -n</code></td>
   </tr>
   <tr>
