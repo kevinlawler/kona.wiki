@@ -11,3 +11,4 @@ typedef struct k0{I c,t,n;struct k0*k[1];}*K; //main K object
 
 Each K objects is allocated as a single contiguous strip of memory. The array being at the end of the struct lets you index into arrays of arbitrary size and type. You can ignore the starting size of the array and index into the memory as far as necessary, relying on the product of **n** and the size of the type to indicate the bound. K objects of type 3 and -3 have a terminating null byte after the **n**-th byte. 
 
+h3. Type 7
