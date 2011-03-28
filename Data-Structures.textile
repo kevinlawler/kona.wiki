@@ -20,7 +20,7 @@ enum TYPE_SEVEN_MEMBERS {CONTEXT,CODE,LOCALS,PARAMS,CONJ,TYPE_SEVEN_SIZE};
 ```
 
 table{border:1px solid black}.
-|_=.Name  |_=.Type               | _=.Explanation                       |
+|_=.Name  |_=.Type               |_=.Explanation                       |
 | CONTEXT | interned string (sp) | Where verb was created on K-Tree  |
 | CODE    | (see subtype table)     | Various executable data           |
 | LOCALS  | dictionary           | References for function constants, 1 in (1+/) |
