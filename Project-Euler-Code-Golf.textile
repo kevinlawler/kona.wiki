@@ -33,9 +33,17 @@ h2. Project Euler Code Golf
     <td>4</td>
     <td>
       <code>|/m@&{x~|x}'$b:,/a*/:a:!1000</code><br />
-      Faster:
+      Faster:<br />
       <code>|/b@&{x~|x}'$b:?,/a*/:a:100+!900</code>
     </td>
     <td></td>
+  </tr>
+    <td>5</td>
+    <td>
+      Euclid's algorithm:<br />
+      <code>_{x*y%{:[~y;x;_f[y;x!y]]}[x;y]}/1+!20</code>
+    </td>
+    <td></td>
+  <tr>
   </tr>
 </table>
