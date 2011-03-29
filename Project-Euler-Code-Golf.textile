@@ -1,6 +1,7 @@
 h2. Project Euler Code Golf
 
 "Project Euler Problems":http://projecteuler.net/
+Shortest solution wins
 
 <table>
   <tr>
