@@ -52,4 +52,24 @@ Shortest solution wins
     <td><code>_(_sqr+/a)-+/a*a:1+!100</code></td>
     <td>isawdrones</td>
   </tr>
+  <tr>
+    <td>7</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
 </table>
