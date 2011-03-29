@@ -27,7 +27,7 @@ Shortest solution wins
   </tr>
   <tr>
     <td>3</td>
-    <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!__sqrt x})600851475143</td>
+    <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!1+__sqrt x})600851475143</td>
     <td>isawdrones</td>
   </tr>
   <tr>
