@@ -59,8 +59,8 @@ Shortest solution wins
   </tr>
   <tr>
     <td>8</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>|/*/'{x@(!5)+/:!-4+#x}0$',/0:`</code></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>9</td>
