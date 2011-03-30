@@ -39,14 +39,20 @@ table{border:1px solid black}.
 | >      | grade down    | more         |
 | =      | group         | equals       |
 | ~      | not/attribute | match        |
-| @      | atom          | at           |
+| @      | atom          | at index     |
 | ?      | range         | function inverse/find/draw/deal/sample|
 | _      | floor (tolerant)| drop/cut   |
 | ,      | enlist        | join         |
 | #      | count         | take/reshape |
 | $      | format        | dollar       |
-| .      | dot/monadic   | dot          |
+| .      | dot/monadic   | dot index    |
 | :      | colon/monadic | colon/dyadic |
+
+table{border:1px solid black}.
+|_=.Verb |_=.Triadic     |_=.Tetradic      |
+| ?      |  invert-guess |                 |
+| @      |  amend/trap   |   amend         |
+| .      |  amend/trap   |   amend         |
 
 h2. Adverbs
 
