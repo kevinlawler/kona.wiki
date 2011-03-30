@@ -10,7 +10,7 @@ so (!1000)!/:3 5 is two lists, each of 0,...,999 mod 3, and each of 0,...,999 mo
 
 & is min (sometimes---dyadic) and &/ is min over
 
-so &/ ... is 0 if either of x % 3 or x%5 was 0 (the min of two lists is the min of each of their items. this property holds for most verbs. it also works recursively)
+so &/ ... is 0 if either of x mod 3 or x mod 5 was 0 (the min of two lists is the min of each of their items. this property holds for most verbs. it also works recursively)
 
 ~ is not, so all those zeroes we found become 1, everything else becomes 0
 
