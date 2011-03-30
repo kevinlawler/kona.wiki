@@ -6,6 +6,7 @@ If you want to contribute but need help choosing something to work on you can "m
 
 h2. Pages
 
+| Tutorial                   | [[Tutorial]]          |
 | Project Euler Code Golf:   | [[Project Euler Code Golf]]|
 | Project Coding Guidelines: | [[Coding Guidelines]] |
 | List of idioms:            | [[Idioms]]            |
