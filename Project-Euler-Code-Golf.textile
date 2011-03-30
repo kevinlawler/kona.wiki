@@ -64,8 +64,11 @@ Shortest solution wins
   </tr>
   <tr>
     <td>9</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+      Brute force:<br />
+      <code>*/_*c@&1000=+/'c:b,'(_sqrt+/)'b*b:,/a,/:\:a:!500</code>
+    </td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>10</td>
