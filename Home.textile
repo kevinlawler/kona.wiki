@@ -130,6 +130,7 @@ table{border:1px solid black}.
 |_asin   | inverse sine                              |
 |_atan   | inverse tangent                           |
 |_ceil   | ceiling (intolerant)                      |
+|_ceiling| ceiling (tolerant)                        |
 |_cos    | cosine                                    |
 |_cosh   | hyperbolic cosine                         |
 |_exp    | exponential                               |
