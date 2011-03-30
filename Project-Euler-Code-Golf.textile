@@ -6,7 +6,7 @@ Shortest solution wins
 <table>
   <tr>
     <td>1</td>
-    <td><code>+/&~&/(!1000)!/:3 5</code></td>
+    <td><code>+/&~&/(!1000)!/:3 5</code> (Explanation: [[PE1 Explained]]) </td>
     <td>Kevin</td>
   </tr>
   <tr>
