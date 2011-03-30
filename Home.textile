@@ -143,7 +143,7 @@ table{border:1px solid black}.
 |_getenv | get an environment variable               |
 |_gtime  | in UTC, ints: YYYMMDD,HHMMSS  (@_gtime _t@)|
 |_host   | host name IP address (int)                |
-|_ic     | int-of-char (octal to int)                |
+|_ic     | int-of-char                               |
 |_inv    | inverse of a matrix                       |
 |_jd     | Julian day count from date @_jd 20110315@ |
 |_lt     | convert output of _t to local time        |
