@@ -1,6 +1,6 @@
 h2. Tutorial
 
-h4. dyadic +
-h4. monadic +
-h4. over +/
-h4. scan +\
+h3. dyadic +
+h3. monadic +
+h3. over +/
+h3. scan +\
