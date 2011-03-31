@@ -13,7 +13,7 @@ If the list is empty a fill item of the type is returned.
 
   es:{x#!*/x}                 / enumerate by shape
   sf:1_^:                     / shape of first
-  cf:cf:{:[1<#^x;*sf x;1]}    / count of first
+  cf:{:[1<#^x;*sf x;1]}    / count of first
 
   a:es 4 5
 (0 1 2 3 4
