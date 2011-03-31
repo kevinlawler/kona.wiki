@@ -32,11 +32,11 @@ table{border:1px solid black}.
 | *      | [[first|First (*)]]   | times        |
 | %      | reciprocal    | divide       |
 | &#124; | reverse       | max/OR       |
-| &amp;  | where         | min/AND      |
+| &amp;  | [[where|Where (&amp;)]]      | min/AND      |
 | ^      | shape         | power        |
-| !      | enumerate     | rotate/mod   |
-| <      | grade up      | less         |
-| >      | grade down    | more         |
+| !      | [[enumerate|Enumerate (!)]]  | rotate/mod   |
+| <      | [[grade up|Grade Up (&lt;)]] | less         |
+| >      | [[grade down|Grade Down (&gt;)]] | more     |
 | =      | group         | equals       |
 | ~      | not/attribute | match        |
 | @      | atom          | at index     |
