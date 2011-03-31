@@ -75,4 +75,29 @@ Shortest solution wins
     <td><code>?</code></td>
     <td>?</td>
   </tr>
+  <tr>
+    <td>11</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>15</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
 </table>
