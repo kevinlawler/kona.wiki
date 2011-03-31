@@ -9,9 +9,9 @@ Some examples may make this clearer:
 0 0 0 0 0 1 1 1 1 2 2 2 3 3 4
   &0 0 1 0 0 1 1 0    / where are the 1s?
 2 5 6
-  (!10)!2             / which numbers are even?
+  (!10)!2             / 0 to 9 modulus 2
 0 1 0 1 0 1 0 1 0 1
-  &0=(!10)!2          / filter even numbers
+  &0=(!10)!2          / where are the 1s in 0 to 9 modulus 2: filter even numbers
 0 2 4 6 8
   sparse:{((#x)#0 1)[&x]}  / index repeating 0 1 by (where x)
 {((#x)#0 1)[&x]}
