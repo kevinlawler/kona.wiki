@@ -29,7 +29,7 @@ table{border:1px solid black}.
 |_=.Verb |_=.Monadic     |_=. Dyadic    |
 | +      | [[flip|Flip (+)]] | plus         |
 | -      | [[negate|Negate (-)]] | minus        |
-| *      | first         | times        |
+| *      | [[first|First (*)]]   | times        |
 | %      | reciprocal    | divide       |
 | &#124; | reverse       | max/OR       |
 | &amp;  | where         | min/AND      |
