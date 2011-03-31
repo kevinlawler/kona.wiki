@@ -89,8 +89,13 @@ Shortest solution wins
   </tr>
   <tr>
     <td>13</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+      <code>
+      \p 0 <br />
+      10#($+/0.0$'0:`)_dv"."
+      </code>
+    </td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>14</td>
