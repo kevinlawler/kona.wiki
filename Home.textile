@@ -31,19 +31,19 @@ table{border:1px solid black}.
 | -      | [[negate|Negate (-)]] | minus        |
 | *      | [[first|First (*)]]   | times        |
 | %      | reciprocal    | divide       |
-| &#124; | reverse       | [[max/OR|max_or]]       |
-| &amp;  | [[where]]      | [[min/AND|min_and]]      |
+| &#124; | reverse       | [[max_or]]       |
+| &amp;  | [[where]]      | [[min_and]]      |
 | ^      | shape         | power        |
-| !      | [[enumerate|Enumerate]]  | [[rotate/mod|rotate_mod]]   |
+| !      | [[enumerate|Enumerate]]  | [[rotate_mod]]   |
 | <      | [[grade up|Grade up]] | less_than         |
 | >      | [[grade down|Grade down]] | greater_than     |
 | =      | [[group]]     | equals       |
 | ~      | [[not/attribute|not_attribute]] | match        |
 | @      | atom          | [[at index]]     |
 | ?      | [[range]]     | function inverse/find/draw/deal/sample|
-| _      | floor (tolerant)| [[drop/cut|drop_cut]]   |
+| _      | floor (tolerant)| [[drop_cut]]   |
 | ,      | enlist        | join         |
-| #      | count         | [[take/reshape|take_reshape]] |
+| #      | count         | [[take_reshape]] |
 | $      | format        | [[dollar]]   |
 | .      | dot/monadic   | dot index    |
 | :      | colon/monadic | colon/dyadic |
