@@ -30,13 +30,54 @@ table{border:1px solid black}.
 
 
 table{border:1px solid black}.
-|_=.n |_=.Subtype                      |_=.CODE type          |
-| 0   | unexecuted types, wd()         |      -4               |
+|_=.n |_=.Subtype                      |_=.CODE type           |
+| 0   | unexecuted types, wd(), 1+1    |      -4               |
 | 1   | verb/derived verb  1+\         |      -4               |
-| 2   | dynamically loaded   function  |    -4 (always size 3) |
+| 2   | dynamically loaded function    |    -4 (always size 3) |
 | 3   | brace function {x}             |      -3               |
 | 4   | :[]                            |      -4               |
 | 5   |  if[]                          |      -4               |
 | 6   |  while[]                       |      -4               |
 | 7   |  do[]                          |      -4               |
 
+h2. Execution
+
+You read K left-to-right, but K executes right-to-left. K executes strictly right to left. It does not obey the common "order of operations":http://en.wikipedia.org/wiki/Order_of_operations rule.
+
+```
+    2*3+4   /14 not 10
+```
+
+More precisely, K executes "left-of-right," meaning that operations can be though of as functions composed in the following way. If x is data, and g and f are functions, then "gfx" is interpreted g(f(x)).
+
+```
+    -|!4
+```
+This expression is read "negate reverse til four." It is evaluated in the following fashion: generate a  vector containing the integers zero through four (!), reverse the vector (|), then negate that (-). 
+
+You'll notice that we have used two types of verbs so far: verbs which take one argument (monadic), and verbs which take two arguments (dyadic). The + and the * in the first example were instances of dyadic verbs. The -, |, and ! in the second example were instances of monadic verbs.
+
+Whether a verb is dyadic or monadic is context dependent, and usually determined at parse time. The operators do different things depending on whether they are called in a monadic or dyadic fashion. The * symbol, for instance, means 'times' when used in a dyadic fashion. When used in a monadic fashion it means 'first.'
+
+```
+    2*7      /times, dyadic
+  14
+ 
+    *8 9 10   /first, monadic
+  8
+```
+
+You can force a verb to be monadic by adding a colon after it.
+
+```
+    5 6 7*0 1 2      /times
+  0 6 14
+
+    5 6 7 *:0 1 2    /first, which yields zero, then 5 6 7 is indexed into with 0, which yields 5
+  5
+```
+
+The addition of adverbs complicates the execution process.
+
+At the core of K is the ex() function which executes the objects returned by the parser wd(). It has two fundamental behaviors. Both are recursive. They correspond to whether the encountered operations are dyadic or monadic in nature. When a dyadic operation is encountered, wait with the left argument and the operation itself, and build the right argument by applying ex() to the remainder of the sequence to the right of the operation. When a monadic operation is encountered, wait with that operation, and then apply to the result of applying ex() to the sequence to the right of that operation. These two basic behaviors are modified to account for adverbs when adverbs are present.
+  
