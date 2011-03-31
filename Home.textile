@@ -34,9 +34,9 @@ table{border:1px solid black}.
 | &#124; | reverse       | max/OR       |
 | &amp;  | [[where]]      | min/AND      |
 | ^      | shape         | power        |
-| !      | [[enumerate]]  | rotate/mod   |
-| <      | [[grade up]] | less         |
-| >      | [[grade down]] | more     |
+| !      | [[enumerate|Enumerate]]  | rotate/mod   |
+| <      | [[grade up|Grade up]] | less         |
+| >      | [[grade down|Grade down]] | more     |
 | =      | group         | equals       |
 | ~      | not/attribute | match        |
 | @      | atom          | at index     |
