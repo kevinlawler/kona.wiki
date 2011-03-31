@@ -28,7 +28,7 @@ h2. Verbs
 table{border:1px solid black}.
 |_=.Verb |_=.Monadic     |_=. Dyadic    |
 | +      | [[flip|Flip (+)]] | plus         |
-| -      | negate        | minus        |
+| -      | [[negate|Negate (-)]] | minus        |
 | *      | first         | times        |
 | %      | reciprocal    | divide       |
 | &#124; | reverse       | max/OR       |
