@@ -1,0 +1,19 @@
+<code>-x</code> is the negative of x. Equivalent to <code>0-x</code>.
+
+Care must be taken to avoid confusion between the two expressions <code>-2</code> and <code>- 2</code>. They both produce the same result but there is a difference in their meaning, the former is the representation of a negative number with the <code>-</code> being an indivisible part of the number whereas the latter is the application of the function negate to the integer <code>2</code>.
+
+Negate is self-inverse: <code>x ~ --x</code>
+
+<pre>
+  -1 2 3
+-1 2 3
+
+  - 1 2 3
+-1 -2 -3
+
+  -:1 -2.4 3.2
+-1 2.4 -3.2
+
+  a ~ --a:-3 4 -5
+1
+</pre>
