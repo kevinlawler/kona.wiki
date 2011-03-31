@@ -35,7 +35,7 @@
  "vc")
 </pre>
 
-<code>!x x:dict</code> enumerates the _key_ in a dictionary.
+<code>!x x:dict</code> enumerates the _key_ in a [[dictionary|dictionaries]].
 
 <pre>
   d:.()
