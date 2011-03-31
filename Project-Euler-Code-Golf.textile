@@ -1,7 +1,9 @@
 h2. Project Euler Code Golf
 
 "Project Euler Problems":http://projecteuler.net/
-Shortest solution wins
+Rule I.   If the problem is unsolved and you solve it, you go on the board
+Rule II.  If you create a solution shorter than what's on the board, you take that place on the board
+Rule III. If you implement an agreed-upon change to the language, you get credit for all shortened solutions    
 
 <table>
   <tr>
