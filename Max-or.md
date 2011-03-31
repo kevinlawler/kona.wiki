@@ -1,4 +1,4 @@
-<code>max/OR</code>: Get maxmimum value of two values. For 1s and 0s, this has the same meaning as OR.
+<code>a|b</code>: Get maximum of two numeric values. For 1s and 0s, this has the same logical meaning as OR.
 
 <pre>
   1|3    / max of 1 and 3
