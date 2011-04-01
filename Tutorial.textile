@@ -1,5 +1,13 @@
 h2. Tutorial
 
+h3. Major Concepts in K:
+
+* Operations such as addition can be sensibly defined for a variety of arguments: scalars, lists, matrices, combinations thereof. Define operations in this way. The expression 1+1 works, so does 1+1 2 3, and 1 2 + 1 2, and (1 2;3 4) + (5 6; 7 8), ...
+* Computation can be reduced to combinations of a small set of mathematical primitives. These combinations are often more natural than traditional ways of programming. 
+* Memory is cheap and underutilized. The linear space algorithm is fine until proven otherwise. Imperative programming implicitly optimizes for space, which is often premature.     
+* Ideas expressed as dense code are easier to understand and debug. It is harder to discover an idea scattered in pieces across several files.
+
+
 h3. dyadic +
 
 conformable lists
