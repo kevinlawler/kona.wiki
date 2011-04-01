@@ -6,7 +6,7 @@ h3. Major Concepts in K:
 * Computation can be reduced to combinations of a small set of mathematical primitives. These combinations are often more natural than traditional ways of programming. 
 * Memory is cheap and underutilized. The linear space algorithm is fine until proven otherwise. Imperative programming implicitly optimizes for space, which is usually premature.     
 * Ideas expressed as dense code are easier to understand and debug. It is harder to internalize an idea scattered in pieces across several files.
-* The closer you are to the bare metal of the machine, the faster your programs run. Cut abstractions.
+* The closer you are to the bare metal of the machine, the faster your programs run. Wrap data as little as possible. Cut abstractions.
 
 
 h3. dyadic +
