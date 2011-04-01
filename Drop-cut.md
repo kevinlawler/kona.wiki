@@ -1,4 +1,4 @@
-<code>a_b</code> - drop/cut
+<code>a _ b</code> - drop/cut
 
 For a sorted list of indexes `a` and list of values `b`, cut b into sublists from each index to the next index - 1; for the last, include the remainder of the list. When `a` is only one value, this has the effect of dropping the first `a[0]` values. One _negative_ value drops from the end; more than one negative value is an error.
 
