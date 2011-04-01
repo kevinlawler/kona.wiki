@@ -5,6 +5,8 @@
 3
   4|1
 4
+  1 0 0 1 | 0 1 1 0
+1 1 1 1
   |/!10  / max of 0..9
 9
   |/0 0 1 0 0 1 0    / max of values; also, are any non-0 (false)
