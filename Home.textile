@@ -27,9 +27,9 @@ h2. Verbs
 
 table{border:1px solid black}.
 |_=.Verb |_=.Monadic     |_=. Dyadic    |
-| +      | [[flip|Flip (+)]] | plus         |
-| -      | [[negate|Negate (-)]] | minus        |
-| *      | [[first|First (*)]]   | times        |
+| +      | [[flip|Flip]] | plus         |
+| -      | [[negate|Negate]] | minus        |
+| *      | [[first|First]] | times        |
 | %      | reciprocal    | divide       |
 | &#124; | reverse       | [[max_or]]       |
 | &amp;  | [[where]]      | [[min_and]]      |
@@ -42,8 +42,8 @@ table{border:1px solid black}.
 | @      | atom          | [[at index]]     |
 | ?      | [[range]]     | function inverse/find/draw/deal/sample|
 | _      | floor (tolerant)| [[drop_cut]]   |
-| ,      | enlist        | join         |
-| #      | [[count|Count (#)]] | [[take_reshape]] |
+| ,      | [[enlist|Enlist]] | join         |
+| #      | [[count|Count]] | [[take_reshape]] |
 | $      | format        | [[dollar]]   |
 | .      | dot/monadic   | dot index    |
 | :      | colon/monadic | colon/dyadic |
