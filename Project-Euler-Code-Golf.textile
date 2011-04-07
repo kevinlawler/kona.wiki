@@ -109,4 +109,39 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
     <td><code>{x{+':0,x,0}/1}[40]@20</code></td>
     <td>isawdrones</td>
   </tr>
+  <tr>
+    <td>16</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>19</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>20</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>21</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td>22</td>
+    <td><code>?</code></td>
+    <td>?</td>
+  </tr>
 </table>
