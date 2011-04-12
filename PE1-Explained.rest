@@ -1,4 +1,6 @@
-+/&~&/(!1000)!/:3 5
++/&~&/(!1e3)!/:3 5
+
+1e3 is an abbreviation for 1000.0
 
 (!1000) - create a list of integers 0, 1, 2, 3, ... 999
 
