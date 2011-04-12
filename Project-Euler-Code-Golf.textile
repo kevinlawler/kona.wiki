@@ -8,7 +8,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
 <table>
   <tr>
     <td>1</td>
-    <td><code>+/&~&/(!1000)!/:3 5</code> (Explanation: [[PE1 Explained]]) </td>
+    <td><code>+/&~&/(!1e3)!/:3 5</code> (Explanation: [[PE1 Explained]]) </td>
     <td>Kevin</td>
   </tr>
   <tr>
