@@ -10,7 +10,7 @@ The unusual appearance is a side effect of writing C as concisely as possible. T
 
 h3. Tests
 
-The project has good test coverage. There are several hundred tests and they automatically detect memory leaks. Build the tests into the binary by defining @NDEBUG@. This can be done from the command line using @cc -DNDEBUG@. You can also produce the test binary using @make test@. It is not difficult to get your editor to run the test suite and drop into the interpreter with a single button press. Contributors are expected to run and pass the tests before submitting. Additional tests are always appreciated. See @tests.c@ for more. 
+The project has good test coverage. There are several hundred tests and they automatically detect memory leaks. Build the tests into the binary by defining @DEBUG@. This can be done from the command line using @cc -DDEBUG@. You can also produce the test binary using @make test@. It is not difficult to get your editor to run the test suite and drop into the interpreter with a single button press. Contributors are expected to run and pass the tests before submitting. Additional tests are always appreciated. See @tests.c@ for more. 
 
 h3. Error Handling
 
