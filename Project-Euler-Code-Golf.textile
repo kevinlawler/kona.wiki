@@ -136,8 +136,8 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>21</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>f:{a@&~x!/:a:1_!1+.5*x};+/&{(~&/x=b)&x~*|b:2{+/f x}\x}'!1e4</code></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>22</td>
