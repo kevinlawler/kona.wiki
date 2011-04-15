@@ -141,7 +141,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>22</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>+/s*1+!#s:+/'-64+_ic m@<(-|/#:'m)$'m:.:'1_'(0,1_&","=n)_ n:",",,/0:`names.txt</code></td>
+    <td>isawdrones</td>
   </tr>
 </table>
