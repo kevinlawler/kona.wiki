@@ -96,6 +96,7 @@ table{border:1px solid black}.
 | \r [seed]  | [set] random seed        |
 | \+         | print operator reference |
 | \l [script]| load k script            |
+| \s [script]| step k script            |
 | \t [code]  | time execution (in ms)   |
 
 h2. Reserved Words
