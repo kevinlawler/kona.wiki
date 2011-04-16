@@ -76,8 +76,8 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>10</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>p:{2_&{:[x@y;x&@[1,-1_ z#(1_ y#1),0;y;:;1];x]}/[x#1;2_! __ceil _sqrt x;x]};+/p@_2e6</code></td>
+    <td>Kevin</td>
   </tr>
   <tr>
     <td>11</td>
