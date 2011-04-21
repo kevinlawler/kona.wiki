@@ -37,7 +37,7 @@ table{border:1px solid black}.
 | !      | [[enumerate|Enumerate]]  | [[rotate_mod]]   |
 | <      | [[grade up|Grade up]] | less_than         |
 | >      | [[grade down|Grade down]] | greater_than     |
-| =      | [[group]]     | equals       |
+| =      | [[group]]     | [[equals]]       |
 | ~      | [[not/attribute|not_attribute]] | [[match]]        |
 | @      | atom          | [[at index]]     |
 | ?      | [[range]]     | function inverse/find/draw/deal/sample|
