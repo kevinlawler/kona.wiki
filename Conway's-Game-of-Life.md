@@ -2,7 +2,7 @@ An implementation of [[Conway's Game of Life|http://en.wikipedia.org/wiki/Conway
 This uses the same approach as the [[APL version|http://www.youtube.com/watch?v=a9xAKttWgP4]].
 
 <pre>
-/ Run: disp brd
+/ To run type:  disp brd
 
 amd: {.[x;(_((^x)-^y)%2)+!:'^y;:;y]}    / Amend and center
 pnt: {|/y=\:x#!*/x}                     / Generate pentominoes
