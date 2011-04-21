@@ -104,7 +104,7 @@ You can see, vectors may be (and must be sometimes) parenthesied. Why error occu
 This is like hometask, just to ensure you understand K language. Use only learned operations!
 
 * +, -, *, % - arithmetics 
-* ! - enumerate
+* [[Enumerate|! - enumerate]
 * | - reverse
 * ~ - invert
 * - - negate
