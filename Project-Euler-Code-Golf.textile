@@ -176,8 +176,8 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>29</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>#a@*:'=a:,/p^/:p:2+!99</code></td>
+    <td>silentbicycle</td>
   </tr>
   <tr>
     <td>30</td>
