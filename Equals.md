@@ -1,4 +1,4 @@
-<code>x=y</code>: Are the elements equal? It is type-insensitive and uses tolerant floating-point comparisons. Equals returns a conforming list, or an atom, in the case of atom comparisons. Compare "[[Match]]" 
+<code>x=y</code>: Are the elements equal? It is type-insensitive and uses tolerant floating-point comparisons. Equals returns an atom or a conforming list. Compare "[[Match]]" 
 
 <pre>
 <code>
