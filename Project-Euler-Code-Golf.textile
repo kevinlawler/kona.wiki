@@ -201,8 +201,8 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>34</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>+/3_&{x=+/{*/1+!x}'(10_vs x)}'!50000</code></td>
+    <td>hakank</td>
   </tr>
   <tr>
     <td>35</td>
