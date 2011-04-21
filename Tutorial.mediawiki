@@ -1,0 +1,119 @@
+Quick and very basic tour to Kona.
+
+=== 1. Vector ===
+Write some numbers in row and you create a vector
+   14 5 6
+ 14 5 6
+
+You can create a vector with "comma" operator
+   2, 3, 4
+ 2 3 4
+
+One number vector is made like this
+   ,2
+ ,2
+=== 2. Vector generation ===
+You can create a vector like 0 1 2 3 4 ... with exclamation mark
+   !10
+ 0 1 2 3 4 5 6 7 8 9
+
+Random vector. Creates n numbers &lt; m
+   4 _draw 10
+ 7 2 9 0
+=== 3. Vector modification ===
+Let's examine the control flow in K. Program is interpreted row by row, right to left. That means, order of operators counts!
+   2+2*2
+ 6
+   2*2+2
+ 8
+
+It is very easy to reverse a vector:
+   |!10
+ 9 8 7 6 5 4 3 2 1 0
+
+As you see first command was !10 and it created 10 integers. Then it was reversed by vertical line. There are a lot of one-symbol vector modification commands, but I'll show you only the simplest ones.
+
+Invert sign:
+   -!10
+ 0 -1 -2 -3 -4 -5 -6 -7 -8 -9
+
+Invert logically:
+   randomNumbers: 10 _draw 2
+ 1 1 0 1 1 1 0 0 0 1
+   ~ randomNumbers
+ 0 0 1 0 0 0 1 1 1 0
+
+Logic is really simple - >0 True, 0 False.
+=== 4. Arithmetics ===
+
+   2 + 2
+ 4
+   3 * 3
+ 9
+   9 % 4 / huh, that's division!
+ 2.25
+   1 - 3
+ -2
+
+Spaces are not necessary. Also you can change priority by parenthesis:
+   2*2+2
+ 8
+   (2*2)+2
+ 6
+=== 5. Vector arithmetics ===
+Four basic arithmetic operations work also with vectors. Let's examine all possible combinations:
+
+# singleone  - singleone
+# singleone  - vector (kona allows also vector - singleone)
+# vector - vector (length must be the same!!!)
+
+==== SingleOne - Vector examples ====
+
+   -5 - 1 2 3 4 5
+ -6 -7 -8 -9 -10
+   10 * !10	/ multiply each element by 10
+ 0 10 20 30 40 50 60 70 80 90
+   10 * |!10	/ multiply each element of reversed vector by 10
+ 90 80 70 60 50 40 30 20 10 0
+   10 * ~|!10	/ multiply each element of negated reversed vector by 10
+ 0 0 0 0 0 0 0 0 0 10
+   10 * ~(-5 + |!10) / and so on...
+ 0 0 0 0 10 0 0 0 0 0
+
+==== Vector-Vector examples ====
+
+   1 2 3 + 3 2 0
+ 4 4 3
+   1 2 3 + !3
+ 1 3 5
+   !3 + !3
+ domain error
+   (!3) + !3
+ 0 2 4
+
+You can see, vectors may be (and must be sometimes) parenthesied. Why error occured? Remember, [[Data-and-Execution|right to left]]:
+   !3			/ generate a list
+ 0 1 2
+   3 + 0 1 2		/ simple addition
+ 3 4 5
+   ! 3 4 5		/ but we cannot enumerate by given vector!
+ domain error
+
+=== Summary ===
+
+This is like hometask, just to ensure you understand K language. Use only learned operations!
+
+* +, -, *, % - arithmetics 
+* ! - enumerate
+* | - reverse
+* ~ - invert
+* - - negate
+* _draw - randomizer
+
+# Clear (make zero) first, third, fifth and 7-th numbers of arithmetic progression (size 10) with use of logic mask.
+# Create arithmetic progression with start number -5 and step 4.
+# Add arithmetic progression with it's reversed version. You've got series of same numbers. Can you use that method to create a vector of 21 sevens? You can do the same using one of special cases of _draw randomizer, can you? :)
+# a bit more complex...
+## create vector (named 'myRandom') of random NOT-zero integers (ten is enough)
+## clear (make zero) third element of vector "myRandom"
+## write 100000 on that cleared place
