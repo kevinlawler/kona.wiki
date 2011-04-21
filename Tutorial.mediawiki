@@ -38,7 +38,7 @@ Invert sign:
  0 -1 -2 -3 -4 -5 -6 -7 -8 -9
 
 Invert logically:
-   randomNumbers: 10 _draw 2
+   randomNumbers: 10 ? 2
  1 1 0 1 1 1 0 0 0 1
    ~ randomNumbers
  0 0 1 0 0 0 1 1 1 0
