@@ -29,7 +29,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>3</td>
-    <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!1+__sqrt x})600851475143</td>
+    <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!1+_sqrt x})600851475143</td>
     <td>isawdrones</td>
   </tr>
   <tr>
@@ -176,12 +176,12 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>29</td>
-    <td><code>#a@*:'=a:,/p^/:p:2+!99</code></td>
+    <td><code>#?,/p^/:p:2+!99</code></td>
     <td>silentbicycle</td>
   </tr>
   <tr>
     <td>30</td>
-    <td><code>+/2_&{x=+/(0$ + ,$x)^'5}'!(7*9^5)</code></td>
+    <td><code>+/2_&{x=+/(0$'$x)^5}'!7*9^5</code></td>
     <td>hakank</td>
   </tr>
   <tr>
@@ -201,7 +201,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>34</td>
-    <td><code>+/3_&{x=+/{*/1+!x}'(10_vs x)}'!50000</code></td>
+    <td><code>+/2_&{x=+/{*/1+!x}'0$'$x}'!50000</code></td>
     <td>hakank</td>
   </tr>
   <tr>
