@@ -18,7 +18,7 @@ You can create a vector like 0 1 2 3 4 ... with exclamation mark
  0 1 2 3 4 5 6 7 8 9
 
 Random vector. Creates n numbers &lt; m
-   4 _draw 10
+   4 ? 10
  7 2 9 0
 === 3. Vector modification ===
 Let's examine the control flow in K. Program is interpreted row by row, right to left. That means, order of operators counts!
@@ -108,11 +108,11 @@ This is like hometask, just to ensure you understand K language. Use only learne
 * | - reverse
 * ~ - invert
 * [[Negate|- - negate]]
-* _draw - randomizer
+* ? or _draw - randomizer
 
 # Clear (make zero) first, third, fifth and 7-th numbers of arithmetic progression (size 10) with use of logic mask.
 # Create arithmetic progression with start number -5 and step 4.
-# Add arithmetic progression with it's reversed version. You've got series of same numbers. Can you use that method to create a vector of 21 sevens? You can do the same using one of special cases of _draw randomizer, can you? :)
+# Add arithmetic progression with it's reversed version. You've got series of same numbers. Can you use that method to create a vector of 21 sevens? You can do the same using one of special cases of the ? or _draw randomizer, can you? :)
 # a bit more complex...
 ## create vector (named 'myRandom') of random NOT-zero integers (ten is enough)
 ## clear (make zero) third element of vector "myRandom"
