@@ -14,7 +14,7 @@ brd:  amd[5 7#0;fpt]                    / Board with fpt centered
 brd2: amd[20 20#0;fpt]                  / Larger board with fpt
 brd3: amd[20 20#0;gld]                  / Glider centered
 
-life: {a:3 4=\:+/+/-1 0 1!/:\:/:-1 0 1!\:x; (*a)|x&a@1}
+life: {|/(1;x)&3 4=\:+/,/2{-1 0 1!'\:x}/x}
 
 disp: {`0:'".#"[life\ x],'"\n";}        / Display with chars until fixed point
 </pre>
