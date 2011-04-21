@@ -1,4 +1,4 @@
-<code>x~y</code>: Do the arguments match exactly? This returns a single value. Compare "Equals" 
+<code>x~y</code>: Do the arguments match exactly? This returns a single value. Compare "[[Equals]]" 
 
 <pre>
 <code>
