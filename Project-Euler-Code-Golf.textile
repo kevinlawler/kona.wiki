@@ -111,8 +111,13 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>15</td>
-    <td><code>{x{+':0,x,0}/1}[40]@20</code></td>
-    <td>isawdrones</td>
+    <td>
+      <table>
+        <tr><td><code>{x{+':0,x,0}/1}[40]@20</code></td></tr>
+        <tr><td><code>_*/(-2+4*x)%x:1+!20</code> - implementing formulae \(C_{2n}^n\)</td></tr>
+      </table>
+    </td>
+    <td>isawdrones<br />danbst</td>
   </tr>
   <tr>
     <td>16</td>
