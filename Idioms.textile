@@ -102,4 +102,20 @@ h3. +Unsorted+
     <td>Is x a permutation vector?</td>
     <td><code>x~<<x</code></td>
   </tr>
+  <tr>
+    <td>Overlapping infixes</td>
+    <td><code>{x@(!y)+/:!(1-y)+#x}</code></td>
+  </tr>
+  <tr>
+    <td>Non-overlapping infixes</td>
+    <td><code>{(y*!_ceil(#x)%y)_ x}</code></td>
+  </tr>
+  <tr>
+    <td>Main diagonal</td>
+    <td><code>{x ./:n,'n:!#x}</code></td>
+  </tr>
+  <tr>
+    <td>Secondary diagonals</td>
+    <td><code>{x ./:/:f@-1_1_=+/'f:,/n,/:\:n:!#x}</code></td>
+  </tr>
 </table>
