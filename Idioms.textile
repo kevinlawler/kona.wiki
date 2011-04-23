@@ -1,6 +1,6 @@
 h2. Idioms
 
-Anyone may add idioms as they see fit. An idiom is a useful snippet of K, usually good on more than one occasion, and representative of an ideal way to solve a problem.
+Anyone may add idioms to the list.
 
 h3. +Numerical+
 
