@@ -1,5 +1,7 @@
 h2. Idioms
 
+Anyone may add idioms as they see fit.
+
 h3. +Numerical+
 
 <table>
