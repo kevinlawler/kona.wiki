@@ -46,7 +46,47 @@ An example 4 by 4 grid is used to demonstrate the calculations. Zero indicates a
   </tr>
 </table>
 
-The grid is rotated by one in each horizontal direction:
+
+Shifting (done with [rotating](rotate_mod)) the grid by one place in each vertical direction and summing the resulting arrays gives the vertical neighbour count of each cell:
+
+<pre>vert: 1 -1!\:grid</pre>
+<table>
+  <tr>
+    <th>Up</th>
+    <th>Down</th>
+  </tr>
+  <tr>
+    <td>
+      <pre>
+0 1 1 0
+0 0 1 0
+0 0 0 0
+0 0 0 0</pre>
+    </td>
+    <td>
+      <pre>
+0 0 0 0
+0 0 0 0
+0 1 1 0
+0 0 1 0</pre>
+    </td>
+  </tr>
+</table>
+
+<pre>vcount: +/vert</pre>
+<table>
+  <tr>
+    <td>
+<pre>
+0 1 1 0
+0 0 1 0
+0 1 1 0
+0 0 1 0</pre>
+    </td>
+  </tr>
+</table>
+
+The grid is then rotated by one in each horizontal direction:
 
 <pre>horiz: 1 -1!'\:grid</pre>
 <table>
@@ -83,45 +123,6 @@ The result of summing the horizontally rotated grids is the horizontal neighbour
 1 1 1 1
 0 1 0 1
 0 0 0 0</pre>
-    </td>
-  </tr>
-</table>
-
-Rotating the grid by one place in each vertical direction and summing the resulting arrays gives the vertical neighbour count of each cell:
-
-<pre>vert: 1 -1!'\:grid</pre>
-<table>
-  <tr>
-    <th>Up</th>
-    <th>Down</th>
-  </tr>
-  <tr>
-    <td>
-      <pre>
-0 1 1 0
-0 0 1 0
-0 0 0 0
-0 0 0 0</pre>
-    </td>
-    <td>
-      <pre>
-0 0 0 0
-0 0 0 0
-0 1 1 0
-0 0 1 0</pre>
-    </td>
-  </tr>
-</table>
-
-<pre>vcount: +/vert</pre>
-<table>
-  <tr>
-    <td>
-<pre>
-0 1 1 0
-0 0 1 0
-0 1 1 0
-0 0 1 0</pre>
     </td>
   </tr>
 </table>
