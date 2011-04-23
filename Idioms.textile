@@ -124,4 +124,16 @@ h3. +Unsorted+
     <td>Secondary diagonals</td>
     <td><code>{x ./:/:f@-1_1_=+/'f:,/n,/:\:n:!#x}</code></td>
   </tr>
+  <tr>
+    <td>Frequency table (sorted)</td>
+    <td><code>{t[<t:(s:?x),'#:'=x]}</code></td>
+  </tr>
+  <tr>
+    <td>Reduced digit sum</td>
+    <td><code>{*|{x>9}{+/10_vs x}/:\x}</code></td>
+  </tr>
+  <tr>
+    <td>Collatz sequence</td>
+    <td><code>{_{x>1}{:[0=x!2;x%2;1+x*3]}/:\x}</code></td>
+  </tr>
 </table>
