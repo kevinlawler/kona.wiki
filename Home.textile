@@ -25,6 +25,9 @@ h2. Pages
 | Data and Execution:        | [[Data and Execution]]|
 | Conway's Game of Life      | [[Conway's Game of Life]]|
 
+h2. Links
+
+"Whitney on K":http://archive.vector.org.uk/art10010830
 
 h2. Helpful Commands
 
