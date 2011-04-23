@@ -16,6 +16,10 @@ h3. +Numerical+
     <td><code>{x{x,+/-2#x}/!2}</code></td>
   </tr>
   <tr>
+    <td>Recursive Fibonacci</td>
+    <td><code>{:[x<2;1;_f[x-1]+_f[x-2]]}</code></td>
+  </tr>
+  <tr>
     <td>"Maximum subsequence sum":http://www.cs.bell-labs.com/cm/cs/pearls/maxsum.c</td>
     <td><code>|/0(0|+)\</code></td>
   </tr>
