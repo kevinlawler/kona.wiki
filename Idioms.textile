@@ -59,6 +59,14 @@ h3. +Numerical+
     <td>Combinations, k out of n elements</td>
     <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
   </tr>
+  <tr>
+    <td>Reduced digit sum</td>
+    <td><code>(+/0$'$:)/</code></td>
+  </tr>
+  <tr>
+    <td>Collatz sequence</td>
+    <td><code>(1<){:[x!2;1+3*x;_ x%2]}\</code></td>
+  </tr>
 </table>
 
 h3. +Dates+
@@ -102,9 +110,8 @@ h3. +Sorting+
   </tr>
   <tr>
     <td>Quicksort</td>
-    <td><code>{f:*x;:[0=#x;x;,/(_f x@&x<f;x@&x=f;_f x@&x>f)]}</code></td>
+    <td><code>{f:*x@1?#x;:[0=#x;x;,/(_f x@&x<f;x@&x=f;_f x@&x>f)]}</code></td>
   </tr>
-
 </table>
 
 h3. +Unsorted+
@@ -132,14 +139,6 @@ h3. +Unsorted+
   </tr>
   <tr>
     <td>Frequency table (sorted)</td>
-    <td><code>{t[<t:(s:?x),'#:'=x]}</code></td>
-  </tr>
-  <tr>
-    <td>Reduced digit sum</td>
-    <td><code>{*|{x>9}{+/10_vs x}/:\x}</code></td>
-  </tr>
-  <tr>
-    <td>Collatz sequence</td>
-    <td><code>{_{x>1}{:[0=x!2;x%2;1+x*3]}/:\x}</code></td>
+    <td><code>{b<@b:(x@*:'a),'#:'a:=x}</code></td>
   </tr>
 </table>
