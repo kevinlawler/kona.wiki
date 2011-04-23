@@ -93,6 +93,12 @@ h3. +Sorting+
     <td>Unique</td>
     <td><code>{x[*:'=x]}</code></td>
   </tr>
+
+  <tr>
+    <td>Quicksort</td>
+    <td><code>{f:*x;:[0=#x;x;,/(_f x@&x<f;x@&x=f;_f x@&x>f)]}</code></td>
+  </tr>
+
 </table>
 
 h3. +Unsorted+
