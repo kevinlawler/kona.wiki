@@ -123,7 +123,7 @@ h3. +Unsorted+
   </tr>
   <tr>
     <td>Overlapping infixes</td>
-    <td><code>{x@(!y)+/:!(1-y)+#x}</code></td>
+    <td><code>{:[y>#x;,x;x@(!y)+/:!(1-y)+#x]}</code></td>
   </tr>
   <tr>
     <td>Non-overlapping infixes</td>
@@ -139,6 +139,6 @@ h3. +Unsorted+
   </tr>
   <tr>
     <td>Frequency table (sorted)</td>
-    <td><code>{b<@b:(x@*:'a),'#:'a:=x}</code></td>
+    <td><code>{b@<b:(x@*:'a),'#:'a:=x}</code></td>
   </tr>
 </table>
