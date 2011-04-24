@@ -2,7 +2,7 @@ An implementation of [[Conway's Game of Life|http://en.wikipedia.org/wiki/Conway
 This uses the same approach as the [[APL version|http://www.youtube.com/watch?v=a9xAKttWgP4]].
 
 <pre>
-/ To run type:  disp brd
+/ To run type:  dfix brd
 
 amd: {.[x;(_((^x)-^y)%2)+!:'^y;:;y]}    / Amend and center
 pnt: {|/y=\:x#!*/x}                     / Generate pentominoes
@@ -47,7 +47,7 @@ An example 4 by 4 grid is used to demonstrate the calculations. Zero indicates a
 </table>
 
 
-Shifting (done with [rotating](rotate_mod)) the grid by one place in each vertical direction and summing the resulting arrays gives the vertical neighbour count of each cell:
+[Rotating](rotate_mod) the grid by one place in each vertical direction and summing the resulting arrays gives the vertical neighbour count of each cell:
 
 <pre>vert: 1 -1!\:grid</pre>
 <table>
