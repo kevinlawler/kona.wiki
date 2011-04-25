@@ -106,8 +106,17 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>14</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+<pre>a?|/a:{C:-1 1,(x-2)#0
+  do[x+i:0
+    if[~C@i
+      b:&x>j:((i-1)<)clz\i
+      C[j@b]:C[*|j]+(|!#j)@b]
+    i+:1]
+  C}@_1e6</pre>
+[[Source|http://jsoftware.com/jwiki/Essays/Collatz%20Conjecture#SequenceLengths]]
+    </td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>15</td>
