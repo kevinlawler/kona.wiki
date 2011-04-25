@@ -50,6 +50,10 @@ h3. +Numerical+
     <td><code>{&~x!'!1+x}</code></td>
   </tr>
   <tr>
+    <td>Positive divisors of n, inclusive (faster)</td>
+    <td><code>{d:&~x!/:!1+_sqrt*x;d,_ x%|d}</code></td>
+  </tr>
+  <tr>
     <td>Pascal's triangle with n+1 rows</td>
     <td><code>{x{+':0,x,0}\1}</code></td>
   </tr>
@@ -68,6 +72,14 @@ h3. +Numerical+
   <tr>
     <td>Collatz sequence</td>
     <td><code>(1<){:[x!2;1+3*x;_ x%2]}\</code></td>
+  </tr>
+  <tr>
+    <td>Identity matrix</td>
+    <td>
+       <code>{a=/:a:!x}</code><br />
+       <code>{(x,x)#1,x#0}</code><br />
+       <code>{(-!x)!\:1,(x-1)#0}</code>
+    </td>
   </tr>
 </table>
 
