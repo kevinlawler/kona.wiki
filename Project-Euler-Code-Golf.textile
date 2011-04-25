@@ -107,14 +107,15 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   <tr>
     <td>14</td>
     <td>
-<pre>a?|/a:{C:-1 1,(x-2)#0
+<pre>clz:{:[x!2;1+3*x;_ x%2]}
+a?|/a:{C:-1 1,(x-2)#0
   do[x+i:0
     if[~C@i
       b:&x>j:((i-1)<)clz\i
       C[j@b]:C[*|j]+(|!#j)@b]
     i+:1]
   C}@_1e6</pre>
-[[Source|http://jsoftware.com/jwiki/Essays/Collatz%20Conjecture#SequenceLengths]]
+    [[Source|http://jsoftware.com/jwiki/Essays/Collatz%20Conjecture#SequenceLengths]]
     </td>
     <td>isawdrones</td>
   </tr>
@@ -155,7 +156,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>21</td>
-    <td><code>f:{d:&~x!/:!1+_sqrt x;d,_1_ x%d};+/&{(~&/x=b)&x~*|b:2{+/f x}\x}'!1e4</code></td>
+    <td><code>f:{d:&~x!'!1+_sqrt x;d,_1_ x%d};+/&{(~&/x=b)&x~*|b:2{+/f x}\x}'!1e4</code></td>
     <td>isawdrones</td>
   </tr>
   <tr>
