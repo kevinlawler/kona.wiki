@@ -161,8 +161,8 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>24</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>({:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}10)[_1e6-1]</code></td>
+    <td>hakank</td>
   </tr>
   <tr>
     <td>25</td>
