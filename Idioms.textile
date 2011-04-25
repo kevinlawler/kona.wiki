@@ -46,6 +46,22 @@ h3. +Numerical+
     <td><code>{:[x<4;,2;r,1_&~|/x#'~!:'r: _f[_ _ceil _sqrt x]]}</code></td>
   </tr>
   <tr>
+    <td>Is n a prime?</td>
+    <td><code>{(x>1)&(&/x!'2_!x)}</code></td>
+  </tr>
+  <tr>
+    <td>Next prime</td>
+    <td><code>{:[{(x>1)&(&/x!'2_!x)}[x+1];x+1;_f[x+1]]}</code></td>
+  </tr>
+  <tr>
+    <td>First n primes</td>
+    <td><code>{(x-1){:[{(x>1)&(&/x!'2_!x)}[x+1];x+1;_f[x+1]]}\2}</code></td>
+  </tr>
+  <tr>
+    <td>n'th prime</td>
+    <td><code>{*|(x-1){:[{(x>1)&(&/x!'2_!x)}[x+1];x+1;_f[x+1]]}\2}</code></td>
+  </tr>
+  <tr>
     <td>Positive divisors of n, inclusive</td>
     <td><code>{&~x!'!1+x}</code></td>
   </tr>
