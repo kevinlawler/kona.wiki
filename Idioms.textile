@@ -97,6 +97,15 @@ h3. +Numerical+
        <code>{(-!x)!\:1,(x-1)#0}</code>
     </td>
   </tr>
+  <tr>
+    <td>GCD</td>
+    <td><code>{:[~x;y;_f[y;x!y]]}</code></td>
+  </tr>
+  <tr>
+    <td>LCM</td>
+    <td><code>{_ x*y%{:[~y;x;_f[y;x!y]]}[x;y]}</code></td>
+  </tr>
+
 </table>
 
 h3. +Dates+
@@ -170,5 +179,9 @@ h3. +Unsorted+
   <tr>
     <td>Frequency table (sorted)</td>
     <td><code>{b@<b:(x@*:'a),'#:'a:=x}</code></td>
+  </tr>
+  <tr>
+    <td>Power set</td>
+    <td><code>{x@&:'+2_vs!_2^#x}</code></td>
   </tr>
 </table>
