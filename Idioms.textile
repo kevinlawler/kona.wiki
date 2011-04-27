@@ -105,7 +105,34 @@ h3. +Numerical+
     <td>LCM</td>
     <td><code>{_ x*y%{:[~y;x;_f[y;x!y]]}[x;y]}</code></td>
   </tr>
-
+  <tr>
+    <td>Arithmetic mean</td>
+    <td><code>am: {(+/x)%#x}</code></td>
+  </tr>
+  <tr>
+    <td>Harmonic mean</td>
+    <td><code>%am@%:</code></td>
+  </tr>
+  <tr>
+    <td>Geometric mean</td>
+    <td><code>{(*/x)^%#x}</code></td>
+  </tr>
+  <tr>
+    <td>Median</td>
+    <td><code>{(x@<x)@_(#x)%2}</code></td>
+  </tr>
+  <tr>
+    <td>Sample variance</td>
+    <td><code>sv: {+/(_sqr x-am x)%#x}</code></td>
+  </tr>
+  <tr>
+    <td>Standard deviation</td>
+    <td><code>{_sqrt sv x}</code></td>
+  </tr>
+  <tr>
+    <td>Magnitude</td>
+    <td><code>{_sqrt+/_sqr x}</code></td>
+  </tr>
 </table>
 
 h3. +Dates+
