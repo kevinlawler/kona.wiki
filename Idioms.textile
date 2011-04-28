@@ -211,4 +211,8 @@ h3. +Unsorted+
     <td>Power set</td>
     <td><code>{x@&:'+2_vs!_2^#x}</code></td>
   </tr>
+  <tr>
+    <td>Anagrams</td>
+    <td><code>{x g@&1<#:'g:={x@<x}'x}</code></td>
+  </tr>
 </table>
