@@ -139,12 +139,12 @@ means create new list with 3 elements, but <br/>if could not, return 0
   <tr>
     <td><code>diff(x,y)</code></td>
     <td><code>(((V*)(x)) - (V*)(y))</code></td>
-    <td>Difference between pointers x and y</td>
+    <td>Difference between pointers <code>x</code> and <code>y</code></td>
   </tr>
   <tr>
     <td><code>in(x,y)</code></td>
     <td><code>(diff(x,y) &lt; AE(y) && diff(x,y)>=0)</code></td>
-    <td>Check if pointer x is inside the range of y</td>
+    <td>Check if pointer <code>x</code> is inside the range of <code>y</code></td>
   </tr>
 
 </table>
@@ -263,6 +263,52 @@ kK(z)[2]=_n();
   </tr>
 </table>
 
+An object's type <code>t</code> is an integer in the interval <code>[-4,7]</code>. A negative integer indicates that the object is an array of the corresponding type, the object will have more than one element of the type.
+
+<table>
+  <tr>
+    <th>Type</th>
+    <th>Integer</th>
+    <th>Array</th>
+  </tr>
+  <tr>
+    <td>List</td>
+    <td>0</td>
+  <tr>
+  <tr>
+    <td>Integer</td>
+    <td>1</td>
+    <td>-1</td>
+  <tr>
+  <tr>
+    <td>Float</td>
+    <td>2</td>
+    <td>-2</td>
+  <tr>
+  <tr>
+    <td>Char</td>
+    <td>3</td>
+    <td>-3</td>
+  <tr>
+  <tr>
+    <td>Symbol</td>
+    <td>4</td>
+    <td>-4</td>
+  <tr>
+  <tr>
+    <td>Dictionary</td>
+    <td>5</td>
+  <tr>
+  <tr>
+    <td>Null</td>
+    <td>6</td>
+  <tr>
+  <tr>
+    <td>Function(type 7)</td>
+    <td>7</td>
+  <tr>
+</table>
+
 Refer to [[Data and Execution|Data-and-Execution]] for a more detailed explanation of K objects.
 
 <h3>Accessors</h3>
@@ -360,5 +406,9 @@ Refer to [[Data and Execution|Data-and-Execution]] for a more detailed explanati
   <tr>
     <td><code>K Kn()</code></td>
     <td>Null object</td>
+  </tr>
+  <tr>
+    <td><code>K Kv()</code></td>
+    <td>Function(type 7) object</td>
   </tr>
 </table>
