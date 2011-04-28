@@ -215,4 +215,8 @@ h3. +Unsorted+
     <td>"Anagrams":https://gist.github.com/946920</td>
     <td><code>{x g@&1<#:'g:={x@<x}'x}</code></td>
   </tr>
+  <tr>
+    <td>Quine</td>
+    <td><code>5:</code><br/>Long version<br/><code>~:!:@:#:$:%:^:&:*:::::::/:-:+:/:\:|:?:""<:>:({})=:.:,:5:</code></td>
+  </tr>
 </table>
