@@ -212,7 +212,7 @@ h3. +Unsorted+
     <td><code>{x@&:'+2_vs!_2^#x}</code></td>
   </tr>
   <tr>
-    <td>Anagrams</td>
+    <td>"Anagrams":https://gist.github.com/946920</td>
     <td><code>{x g@&1<#:'g:={x@<x}'x}</code></td>
   </tr>
 </table>
