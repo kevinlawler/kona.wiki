@@ -412,3 +412,18 @@ Refer to [[Data and Execution|Data-and-Execution]] for a more detailed explanati
     <td>Function(type 7) object</td>
   </tr>
 </table>
+
+<h2>Sample Code</h2>
+
+Defining a simple function to calculate the average of an integer array.
+
+<pre>
+K average(K x)
+{
+  I sum=0; K z;
+  P(1!=ABS(xt),DOE);        // Check if object is of type integer, return a domain error if it isn't
+  DO(xn, sum+=kI(x)[i]);    // Sum the elements of the array
+  U(z=Kf(sum/(F)xn));       // Generate a float object with a single element equal to the average
+  R z;                      // Return the average
+}
+</pre>
