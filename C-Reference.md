@@ -343,7 +343,7 @@ Refer to [[Data and Execution|Data-and-Execution]] for a more detailed explanati
   </tr>
   <tr>
     <td><code>K Kf(F x)</code></td>
-    <td>K object of type <code>I</code> with an element <code>x</code></td>
+    <td>K object of type <code>F</code> with an element <code>x</code></td>
   </tr>
   <tr>
     <td><code>K Kc(C x)</code></td>
