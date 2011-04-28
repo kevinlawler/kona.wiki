@@ -33,6 +33,7 @@ h2. Links
 "K by example":http://vrabi.web.elte.hu/k/
 "K as a Prototyping Language":http://www.cs.nyu.edu/courses/fall02/G22.3033-007/kintro.html
 "A Shallow Introduction to the K Programming Language":http://www.kuro5hin.org/story/2002/11/14/22741/791
+"K on Rosetta Code":http://rosettacode.org/wiki/Category:K
 
 h2. Helpful Commands
 
