@@ -1,5 +1,3 @@
-
-
 <h2>Typedefs</h2>
 
 <table>
@@ -123,7 +121,10 @@
   <tr>
     <td><code>U(x)</code></td>
     <td><code>P(!(x),0)</code></td>
-    <td>If <code>x</code> is false return <code>0</code></td>
+    <td>If <code>x</code> is false return <code>0</code><br/>Example usage:<br />
+<code>K z=newK(0,3); U(z)</code><br/>
+means create new list with 3 elements, but <br/>if could not, return 0
+</td>
   </tr>
   <tr>
     <td><code>GC</code></td>
