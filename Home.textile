@@ -23,6 +23,7 @@ h2. Pages
 | Dictionaries:              | [[Dictionaries]]      |
 | Strings:                   | [[Strings]]           |
 | Data and Execution:        | [[Data and Execution]]|
+| C Reference                | [[C Reference]]       |
 | Conway's Game of Life      | [[Conway's Game of Life]]|
 
 h2. Links
