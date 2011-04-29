@@ -268,7 +268,7 @@ An object's type <code>t</code> is an integer in the interval <code>[-4,7]</code
 <table>
   <tr>
     <th>Type</th>
-    <th>Integer</th>
+    <th>Scalar</th>
     <th>Array</th>
   </tr>
   <tr>
