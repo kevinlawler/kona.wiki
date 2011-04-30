@@ -223,4 +223,9 @@ h3. +Unsorted+
     <td>Rot 13</td>
     <td><code>{r:(13!a:_ci(_ic"a")+!26);,/a[&:'(r='/:x)]}</code></td>
   </tr>
+  <tr>
+    <td>8-queens</td>
+    <td><code>perm:{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
+         <code>p@&{a:{(#x)=#?x};n:#x;a[x[i]+(i:!n)]&a[x[i]-(i:!n)]}'(p:perm 8)</code></td>
+  </tr>
 </table>
