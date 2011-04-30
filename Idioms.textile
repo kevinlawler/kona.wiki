@@ -228,7 +228,7 @@ h3. +Unsorted+
     <td><code>perm:{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
          <code>p@&{a:{(#x)=#?x};i:!#x;a[x[i]+i]&a[x[i]-i]}'(p:perm 8)</code><br />
          Variant: <br />
-         <code>p@&{a:{(#x)=#?x};&/a'(x[i]+i;x[i]-i:!#x)}'(p:perm 8)</code><br />
+         <code>p@&{&/{(#x)=#?x}'(x[i]+i;x[i]-i:!#x)}'(p:perm 8)</code><br />
          <br />         
    </td>
   </tr>
