@@ -226,6 +226,6 @@ h3. +Unsorted+
   <tr>
     <td>8-queens</td>
     <td><code>perm:{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
-         <code>p@&{a:{(#x)=#?x};n:#x;a[x[i]+(i:!n)]&a[x[i]-(i:!n)]}'(p:perm 8)</code></td>
+         <code>p@&{a:{(#x)=#?x};i:!#x;a[x[i]+i]&a[x[i]-i]}'(p:perm 8)</code></td>
   </tr>
 </table>
