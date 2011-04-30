@@ -221,7 +221,7 @@ h3. +Unsorted+
   </tr>
   <tr>
     <td>Rot 13</td>
-    <td><code>{r:(13!a:_ci(_ic"a")+!26);,/a[&:'(r='/:x)]}</code></td>
+    <td><code>{a:+65 97+\:2 13#!26;_ci@[!256;a;:;|a]_ic x}</code></td>
   </tr>
   <tr>
     <td>8-queens</td>
