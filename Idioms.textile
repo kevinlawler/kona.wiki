@@ -219,4 +219,8 @@ h3. +Unsorted+
     <td>Quine</td>
     <td><code>5:</code><br/>Symetrical<br/><code>::5::</code></td>
   </tr>
+  <tr>
+    <td>Rot 13</td>
+    <td><code>{r:(13!a:_ci(_ic"a")+!26);,/a[&:'(r='/:x)]}</code></td>
+  </tr>
 </table>
