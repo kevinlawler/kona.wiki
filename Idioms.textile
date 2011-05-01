@@ -82,6 +82,10 @@ h3. +Numerical+
     <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
   </tr>
   <tr>
+    <td>Permutation cycles</td>
+    <td><code>{{={x[y]@<x[y]}[x]'!#x}(x\'!#x)}</code></td>
+  </tr>
+  <tr>
     <td>Reduced digit sum</td>
     <td><code>(+/0$'$:)/</code></td>
   </tr>
