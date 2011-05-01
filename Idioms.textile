@@ -75,7 +75,7 @@ h3. +Numerical+
   </tr>
   <tr>
     <td>Permutations on n elements</td>
-    <td><code>{{x@<x}x{,/(1!)\'x,'#*x}/,!0}</code></td>
+    <td><code>{{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code></td>
   </tr>
   <tr>
     <td>Combinations, k out of n elements</td>
