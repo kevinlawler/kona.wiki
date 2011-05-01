@@ -75,7 +75,11 @@ h3. +Numerical+
   </tr>
   <tr>
     <td>Permutations on n elements</td>
-    <td><code>{{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code></td>
+    <td>
+      <code>perm: {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
+      <code>perm2: {{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code><br />
+      <code>perm3: {{{<:<:y,x}/|x}'+(a-!a:#b)_vs!*/1+b:!x}</code>
+    </td>
   </tr>
   <tr>
     <td>Combinations, k out of n elements</td>
@@ -229,8 +233,7 @@ h3. +Unsorted+
   </tr>
   <tr>
     <td>8-queens</td>
-    <td><code>perm:{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
-         <code>p@&{a:{(#x)=#?x};i:!#x;a[x[i]+i]&a[x[i]-i]}'(p:perm 8)</code><br />
+    <td> <code>p@&{a:{(#x)=#?x};i:!#x;a[x[i]+i]&a[x[i]-i]}'(p:perm 8)</code><br />
          Variants: <br />
          <code>p@&{&/{(#x)=#?x}'(x[i]+i;x[i]-i:!#x)}'(p:perm 8)</code><br />
          <code>p@&{&/{(#x)=#?x}'(+;-).\:(x[i];i:!#x)}'(p:perm 8)</code><br />
