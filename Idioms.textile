@@ -74,6 +74,13 @@ h3. +Numerical+
     <td><code>{x{+':0,x,0}\1}</code></td>
   </tr>
   <tr>
+    <td>Binomial</td>
+    <td>
+       <code>{[n;k](pascal n)[n;k]}</code><br />
+       <code>{[n;k]i:!(k-1);_*/((n-i)%(i+1))}</code>
+    </td>
+  </tr>
+  <tr>
     <td>Nth permutation</td>
     <td><code>nperm: {{{<:<:y,x}/|x}'+({a-!a:#x}y)_vs(@x),:/x}</code></td>
   </tr>
