@@ -101,6 +101,10 @@ h3. +Numerical+
     <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
   </tr>
   <tr>
+    <td>Combinations, k out of n elements, unsorted, unoptimized</td>
+    <td><code>{&:'y(?,/(1!)\'1,')/,&x-y}</code></td>
+  </tr>
+  <tr>
     <td>Permutation cycles</td>
     <td><code>{{={x[y]@<x[y]}[x]'!#x}(x\'!#x)}</code></td>
   </tr>
