@@ -74,11 +74,15 @@ h3. +Numerical+
     <td><code>{x{+':0,x,0}\1}</code></td>
   </tr>
   <tr>
+    <td>Nth permutation</td>
+    <td><code>nperm: {{{<:<:y,x}/|x}'+:({a-!a:#x}y)_vs(1=#x),:/x}</code></td>
+  </tr>
+  <tr>
     <td>Permutations on n elements</td>
     <td>
       <code>perm: {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
       <code>perm2: {{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code><br />
-      <code>perm3: {{{<:<:y,x}/|x}'+(a-!a:#b)_vs!*/1+b:!x}</code>
+      <code>perm3: {nperm[!*/1+!x;!x]}</code>
     </td>
   </tr>
   <tr>
