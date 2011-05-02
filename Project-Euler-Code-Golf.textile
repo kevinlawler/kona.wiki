@@ -261,8 +261,10 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>42</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+        <code>m:.:'1_'(0,1+&","=n)_",",n:*:0:`words.txt</code><br />
+        <code>+/{a=_ a:_sqrt 1+8*x}'+/'-64+_ic m@<(-|/#:'m)$'m</code></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>43</td>
@@ -316,8 +318,8 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>53</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>+/~1e6>,/{x{+':0,x,0}\1.}100</code></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>54</td>
