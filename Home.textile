@@ -26,7 +26,7 @@ h2. Pages
 | C Reference                | [[C Reference]]       |
 | Conway's Game of Life      | [[Conway's Game of Life]]|
 | Memory Management          | "Memory Management":https://groups.google.com/d/topic/kona-dev/fs5GoSBtF3Y/discussion |
-
+| Amend                      |  [[Amend]]            |
 h2. Links
 
 "Whitney on K":http://archive.vector.org.uk/art10010830
@@ -70,10 +70,10 @@ table{border:1px solid black}.
 | :      | colon/monadic | colon/dyadic |
 
 table{border:1px solid black}.
-|_=.Verb |_=.Triadic     |_=.Tetradic      |
-| ?      |  invert-guess |                 |
-| @      |  amend/trap   |   amend         |
-| .      |  amend/trap   |   amend         |
+|_=.Verb |_=.Triadic         |_=.Tetradic       |
+| ?      |  invert-guess     |                  |
+| @      |  [[amend]]/trap   |   [[amend]]      |
+| .      |  [[amend]]/trap   |   [[amend]]      |
 
 h2. Adverbs
 
