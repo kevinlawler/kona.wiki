@@ -77,11 +77,11 @@ When Dot Amend receives the empty list for the index argument, the effect is to 
 ### Amend's Relation to Colon Assignment
 The correlations between colon assignment and Dot Amend are as follows:
 
-    a:1       is  .[`a;();:;1]
-    a+:1      is  .[`a;();+;1]
-    a-:       is  .[`a;();-:]
-    a[]:1     is  .[`a;_n;:;1]
-    a[0]:1    is  .[`a;0;:1]
-    a[0]+:1   is  .[`a;0;+;1]
+    a:1        is  .[`a;();:;1]
+    a+:1       is  .[`a;();+;1]
+    a-:        is  .[`a;();-:]
+    a[]:1      is  .[`a;_n;:;1]
+    a[0]:1     is  .[`a;0;:;1] or .[`a;,0;:;1]
+    a[0;1]+:2  is  .[`a;0 1;+;2]
  
 
