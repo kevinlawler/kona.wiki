@@ -2,4 +2,47 @@ The verbs `.` and `@` are used for Amend. These verbs are unusual in that while 
 
 Colon notation (`a:1`) also allows assignment, and bracket notation (`a[0]:1`) allows assignment to subelements. You may even interpose a verb, as in `a[0]+:2` or `a[0 1]+:2`. These methods involving `:` all reduce to corresponding uses of `.` or `@`. 
 
+### Tetradic Amend (At)
+
+      @[5 6 7;0 1;:;7 7]
+    7 7 7
+
+Tetradic Amend updates and then returns its first argument based on what is given in the remaining arguments. If the first argument is a symbol it is resolved to its corresponding entry on the K Tree before any changes occur, and then any changes occur in place. For more on how symbols are resolved to entries on the K Tree see the K Tree section in [[Dictionaries]].
+
+The second argument consists of integers or symbols corresponding to entries in the first argument. Integers correspond to indices in lists and symbols correspond to entries in dictionaries. The second argument may also be nil, in which case Tetradic Amend At operates on each value. 
+ 
+      @[5 6 7;_n;:;8]
+    8 8 8
+
+      d:.((`a;1);(`b;2))
+      @[d;`b;:;3]  /the returned dictionary has 3 at `b, but d is unmodified on the K Tree
+      @[`d;`b;:;3] /d is modified 
+
+In the case of Tetradic Amend, the third argument must be a dyadic verb (or other function with valence 2). When this is argument is the colon operator ":" assignment is performed. When the argument is some other dyadic operator modification occurs in place.
+
+      @[10 20;0;+;50]
+    60 20
+
+Indices may be repeated.
+
+      @[10 20;4#0;+;50]
+    210 20
+
+Tetradic Amend generalizes in the following way. If the expression is represented as @[x;i;f;y], then i represents a list of arbitrary shape. Arguments i and y must look similar in shape, specifically, they must be conformable. Amend will update x at each value of i using the value of y corresponding to the current position in i. So
+
+      @[20 30 40;(0;1 2;(0 1;0 0));-;(10;20 30;(40 50;60 70))]
+    -160 -40 -10
+
+### Triadic Amend (At)
+
+Triadic Amend At is much like Tetradic Amend At except that the third argument is monadic, and so there is no need for a fourth argument.
+
+      @[1 -1 1;_n;-:]   /monadic negate
+    -1 1 -1 
+ 
+When the third argument is colon, @ is not Amend but Error Trap.
+
+
+
+
 
