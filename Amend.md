@@ -35,7 +35,7 @@ Tetradic Amend generalizes in the following way. If the expression is represente
 
 The Tetradic verbs work fine with the general cases of the each, over, and scan adverbs.
 
-    @\[0 0;1;:;1+!4]
+      @\[0 0;1;:;1+!4]
     (0 0
      0 1
      0 2
