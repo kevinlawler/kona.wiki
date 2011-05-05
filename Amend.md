@@ -85,6 +85,7 @@ When Dot Amend receives the empty list for the index argument, the effect is to 
     "b"
 
 For an expression .[x;i;f;y], the effect of Dot Amend is to generate a set of target elements-at-depth in x using the cross-product of elements in i. 
+
       x:2 4 4#0 
       .[x;(0 1 1;0 1 2 3;0 1 2 2 2 2);+;1]
     ((1 1 4 0
