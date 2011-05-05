@@ -110,6 +110,8 @@ This functionality makes more sense if we think of it as being responsible for x
       0 0 0 0
       0 0 0 0))
 
+Lists of symbols work analogously for nested dictionaries. You can also mix integers and symbols to index into mixed lists and dictionaries.
+
 ### Triadic Amend (Dot)
 
 Analogous to Triadic Amend At. A third argument of ":" signifies Error Trap.
