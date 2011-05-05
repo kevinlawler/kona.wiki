@@ -73,7 +73,7 @@ When Dot Amend receives the empty list for the index argument, the effect is to 
       .["fox";();:;"b"]
     "b"
 
-The correlations between Dot Amend and colon assignment are as follows:
+The correlations between colon assignment and Dot Amend are as follows:
 
     a:1       is  .[a;();:;1]
     a+:1      is  .[a;();+;1]
