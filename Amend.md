@@ -109,6 +109,8 @@ We may also indicate the values of y.
       0 0 0 0
       0 0 0 0))
 
+### Triadic Amend (Dot)
 
+Analogous to Triadic Amend At. A third argument of ":" signifies Error Trap.
  
 
