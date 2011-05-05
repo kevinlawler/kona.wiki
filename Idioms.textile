@@ -105,7 +105,7 @@ h3. +Numerical+
     <td><code>{&:'y(?,/(1!)\'1,')/,&x-y}</code></td>
   </tr>
   <tr>
-    <td>All combinations of length x in base y</td>
+    <td>Enumerate all values of length x in base y</td>
     <td><code>{+(x#y)_vs !_ y^x}</code></td>
   </tr>
   <tr>
