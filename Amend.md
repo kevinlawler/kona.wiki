@@ -98,6 +98,7 @@ For an expression .[x;i;f;y], the effect of Dot Amend is to generate a set of ta
 
 This functionality makes more sense if we think of it as being responsible for x[a;b;c]+:1. We may also indicate the values of y. In this case, y will not have shape similar to i, instead the counts of elements of i will ultimately dictate how y is shaped. This is best illustrated with an example.
 
+
       .[x;(0 1 1;0 1;0 1 2 2);+;((1 1 1 1;2 2 2 2);(3 3 3 3;4 4 4 4);(5 5 5 5; 6 6 6 6))]
     ((1 1 2 0
       2 2 4 0
