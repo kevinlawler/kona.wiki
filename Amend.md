@@ -61,7 +61,7 @@ When the third argument is colon, @ is not Amend but Error Trap.
     (0 1
      2 4)
 
-Tetradic Amend Dot is a more powerful version of Tetradic Amend At. An At Amend @[a;b;c;d] can be simulated by the Dot Amend .[a;,b;c;d]. Dot Amend can also be referred to as Amend at Depth, or Cross-Sectional Amend. Tetradic Amend Dot is responsible for the parallels with colon/bracket assignment.  
+Tetradic Amend Dot is a more powerful version of Tetradic Amend At. An At Amend @[a;b;c;d] can be simulated by the Dot Amend .[a;,b;c;d] with the second argument enlisted. Dot Amend can also be referred to as Amend at Depth, or Cross-Sectional Amend. Tetradic Amend Dot is responsible for the parallels with colon/bracket assignment.  
 
       .[20 30 40;,(0;1 2;(0 1;0 0));-;(10;20 30;(40 50;60 70))] /same as above w/ enlisted 2nd arg
     -160 -40 10   /the same answer
