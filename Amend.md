@@ -28,6 +28,9 @@ Indices may be repeated.
       @[10 20;4#0;+;50]
     210 20
 
+      @[0 1 2;(_n;_n);+;2]
+    4 5 6
+
 Tetradic Amend generalizes in the following way. If the expression is represented as @[x;i;f;y], then i represents a list of arbitrary shape. Arguments i and y must look similar in shape, specifically, they must be conformable. Amend will update x at each value of i using the value of y corresponding to the current position in i. So
 
       @[20 30 40;(0;1 2;(0 1;0 0));-;(10;20 30;(40 50;60 70))]
@@ -52,6 +55,24 @@ Triadic Amend At is much like Tetradic Amend At except that the third argument i
 When the third argument is colon, @ is not Amend but Error Trap.
 
 
+### Tetradic Amend (Dot)
+
+      .[(0 1;2 3);1 1;:;4]
+    (0 1
+     2 4)
+
+Tetradic Amend Dot is a more powerful version of Tetradic Amend At. An At Amend @[a;b;c;d] can be simulated by the Dot Amend .[a;,b;c;d]. Dot Amend can also be referred to as Amend at Depth, or Cross-Sectional Amend. Tetradic Amend Dot is responsible for the parallels with colon/bracket assignment.  
+
+      .[20 30 40;,(0;1 2;(0 1;0 0));-;(10;20 30;(40 50;60 70))] /same as above w/ enlisted 2nd arg
+    -160 -40 10   /the same answer
+
+When Dot Amend receives the empty list for the index argument, the effect is to modify the entire first argument.
+
+      .["fox";0;:;"b"]
+    "box"
+      .["fox";();:;"b"]
+    "b"
 
 
+ 
 
