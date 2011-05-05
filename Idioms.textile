@@ -26,93 +26,13 @@ h3. +Numerical+
     <td><code>|/0(0|+)\</code></td>
   </tr>
   <tr>
-    <td>Random permutation of 0,...,n-1</td>
-    <td><code>-n?n</code></td>
-  </tr>
-  <tr>
-    <td>Random permutation of 0,...,n-1</td>
-    <td><code>n _draw -n</code></td>
-  </tr>
-  <tr>
-    <td>Primes to n, exclusive</td>
-    <td><code>2_&{&/x!'2_!x}'!:</code></td>
-  </tr>
-  <tr>
-    <td>Primes to n, sieve</td>
-    <td><code>{2_&{:[x@y;x&@[1,-1_ z#(1_ y#1),0;y;:;1];x]}/[x#1;2_!__ceil_sqrt x;x]}</code></td>
-  </tr>
-  <tr>
-    <td>Primes to n, sieve (Arthur 1)</td>
-    <td><code>{:[x<4;,2;r,1_&~|/x#'~!:'r: _f[_ _ceil _sqrt x]]}</code></td>
-  </tr>
-  <tr>
-    <td>Is n a prime?</td>
-    <td><code>{(x>1)&(&/x!'2_!x)}</code></td>
-  </tr>
-  <tr>
-    <td>Next prime</td>
-    <td><code>{:[{(x>1)&(&/x!'2_!x)}[x+1];x+1;_f[x+1]]}</code></td>
-  </tr>
-  <tr>
-    <td>First n primes</td>
-    <td><code>{(x-1){:[{(x>1)&(&/x!'2_!x)}[x+1];x+1;_f[x+1]]}\2}</code></td>
-  </tr>
-  <tr>
-    <td>n'th prime</td>
-    <td><code>{*|(x-1){:[{(x>1)&(&/x!'2_!x)}[x+1];x+1;_f[x+1]]}\2}</code></td>
-  </tr>
-  <tr>
     <td>Positive divisors of n, inclusive</td>
     <td><code>{&~x!'!1+x}</code></td>
   </tr>
   <tr>
     <td>Positive divisors of n, inclusive (faster)</td>
-    <td><code>{d:&~x!/:!1+_sqrt*x;d,_ x%|d}</code></td>
+    <td><code>{d:&~x!'!1+_sqrt x;d,_ x%|d}</code></td>
   </tr>
-  <tr>
-    <td>Pascal's triangle with n+1 rows</td>
-    <td><code>{x{+':0,x,0}\1}</code></td>
-  </tr>
-  <tr>
-    <td>Binomial</td>
-    <td>
-       <code>{[n;k](pascal n)[n;k]}</code><br />
-       <code>{[n;k]i:!(k-1);_*/((n-i)%(i+1))}</code>
-    </td>
-  </tr>
-  <tr>
-    <td>Nth permutation</td>
-    <td><code>nperm: {{{<:<:y,x}/|x}'+({a-!a:#x}y)_vs(@x),:/x}</code></td>
-  </tr>
-  <tr>
-    <td>Permutation index</td>
-    <td><code>{(a-!a:#x)_sv{+/x<*x}'(!#x)_\:x}</code></td>
-  </tr>
-  <tr>
-    <td>Permutations on n elements</td>
-    <td>
-      <code>perm: {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
-      <code>perm2: {{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code><br />
-      <code>perm3: {nperm[!*/1+!x;!x]}</code>
-    </td>
-  </tr>
-  <tr>
-    <td>Combinations, k out of n elements</td>
-    <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
-  </tr>
-  <tr>
-    <td>Combinations, k out of n elements, unsorted, unoptimized</td>
-    <td><code>{&:'y(?,/(1!)\'1,')/,&x-y}</code></td>
-  </tr>
-  <tr>
-    <td>Enumerate all values of length x in base y</td>
-    <td><code>{+(x#y)_vs !_ y^x}</code></td>
-  </tr>
-  <tr>
-    <td>Permutation cycles</td>
-    <td><code>{{={x[y]@<x[y]}[x]'!#x}(x\'!#x)}</code></td>
-  </tr>
-  <tr>
     <td>Reduced digit sum</td>
     <td><code>(+/0$'$:)/</code></td>
   </tr>
@@ -130,12 +50,135 @@ h3. +Numerical+
   </tr>
   <tr>
     <td>GCD</td>
-    <td><code>{:[~x;y;_f[y;x!y]]}</code></td>
+    <td><code>gcd:{:[~x;y;_f[y;x!y]]}</code></td>
   </tr>
   <tr>
     <td>LCM</td>
-    <td><code>{_ x*y%{:[~y;x;_f[y;x!y]]}[x;y]}</code></td>
+    <td><code>{_ x*y%gcd[x;y]}</code></td>
   </tr>
+  <tr>
+    <td>Magnitude</td>
+    <td><code>{_sqrt+/_sqr x}</code></td>
+  </tr>
+  <tr>
+    <td>Log base n</td>
+    <td><code>logn: {(_log x)%_log y}</code></td>
+  </tr>
+</table>
+
+h3. +Primality+
+
+<table>
+  <tr>
+    <td>Primes to n, exclusive</td>
+    <td><code>2_&{&/x!'2_!x}'!:</code></td>
+  </tr>
+  <tr>
+    <td>Primes to n, sieve</td>
+    <td><code>{2_&{:[x@y;x&@[1,-1_ z#(1_ y#1),0;y;:;1];x]}/[x#1;2_!__ceil_sqrt x;x]}</code></td>
+  </tr>
+  <tr>
+    <td>Primes to n, sieve (Arthur 1)</td>
+    <td><code>{:[x<4;,2;r,1_&~|/x#'~!:'r: _f[_ _ceil _sqrt x]]}</code></td>
+  </tr>
+  <tr>
+    <td>Is n a prime?</td>
+    <td><code>isp: {(x>1)&&/x!'2_!1+_sqrt x}</code></td>
+  </tr>
+  <tr>
+    <td>Next prime</td>
+    <td><code>{~isp x}{x+1}/</code></td>
+  </tr>
+  <tr>
+    <td>First n primes</td>
+    <td><code>prsn: {(x-1){:[isp n:x+1;n;_f n]}\2}</code></td>
+  </tr>
+  <tr>
+    <td>N'th prime</td>
+    <td><code>prn: {*|prsn x}</code></td>
+  </tr>
+  <tr>
+    <td>"Prime factors":http://dfns.dyalog.com/n_factors.htm</td>
+    <td>
+<pre>
+pfac:{
+  n:2,3+2*!.5*_sqrt x
+  d:n@&~x!'n
+  m:d@&~1<+/~d!\:/:d
+  p:,/{n:+/0=x!'y^1+!_ logn[x;y];n#y}[x;]'m
+  :[_n~p;x;_dv[p,_ x%*/p;1]]}
+</pre>
+    </td>
+  </tr>
+</table>
+
+h3. +Combinatorics+
+
+<table>
+  <tr>
+    <td>Pascal's triangle with n+1 rows</td>
+    <td><code>pasc: {x{+':0,x,0}\1}</code></td>
+  </tr>
+  <tr>
+    <td>Binomial</td>
+    <td>
+       <code>{[n;k]pasc[n][n;k]}</code><br />
+       <code>{[n;k]i:!k-1;_*/(n-i)%i+1}</code>
+    </td>
+  </tr>
+  <tr>
+    <td>Is x a permutation vector?</td>
+    <td><code>x~<<x</code></td>
+  </tr>
+  <tr>
+    <td>Random permutation of 0,...,n-1</td>
+    <td><code>-n?n</code></td>
+  </tr>
+  <tr>
+    <td>Random permutation of 0,...,n-1</td>
+    <td><code>n _draw -n</code></td>
+  </tr>
+  <tr>
+    <td>Nth permutation</td>
+    <td><code>nperm: {y@{{<:<:y,x}/|x}'+({a-!a:#x}y)_vs(@x),:/x}</code></td>
+  </tr>
+  <tr>
+    <td>Permutation index</td>
+    <td><code>{(a-!a:#x)_sv{+/x<*x}'(!#x)_\:x}</code></td>
+  </tr>
+  <tr>
+    <td>Permutations on n elements</td>
+    <td>
+      <code>perm: {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
+      <code>perm2: {{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code><br />
+      <code>perm3: {nperm[!*/1+!x;!x]}</code>
+    </td>
+  </tr>
+  <tr>
+    <td>Permutation cycles</td>
+    <td><code>{{={x[y]@<x[y]}[x]'!#x}(x\'!#x)}</code></td>
+  </tr>
+  <tr>
+    <td>Combinations, k out of n elements</td>
+    <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
+  </tr>
+  <tr>
+    <td>Combinations, k out of n elements, unsorted, unoptimized</td>
+    <td><code>{&:'y(?,/(1!)\'1,')/,&x-y}</code></td>
+  </tr>
+  <tr>
+    <td>Enumerate all values of length x in base y</td>
+    <td><code>{+(x#y)_vs!_ y^x}</code></td>
+  </tr>
+  <tr>
+    <td>Power set</td>
+    <td><code>{x@&:'+2_vs!_2^#x}</code></td>
+  </tr>
+</table>
+
+h3. +Statistics+
+
+<table>
   <tr>
     <td>Arithmetic mean</td>
     <td><code>am: {(+/x)%#x}</code></td>
@@ -159,10 +202,6 @@ h3. +Numerical+
   <tr>
     <td>Standard deviation</td>
     <td><code>{_sqrt sv x}</code></td>
-  </tr>
-  <tr>
-    <td>Magnitude</td>
-    <td><code>{_sqrt+/_sqr x}</code></td>
   </tr>
 </table>
 
@@ -199,10 +238,9 @@ h3. +Sorting+
     <td><code>x@>x</code></td>
   </tr>
   <tr>
-    <td>Unique</td>
+    <td>[[Unique|Range]]</td>
     <td>
       <code>{x[*:'=x]}</code><br/>
-      Built-in: <code>?x</code>
      </td>
   </tr>
   <tr>
@@ -211,13 +249,9 @@ h3. +Sorting+
   </tr>
 </table>
 
-h3. +Unsorted+
+h3. +Selections+
 
 <table>
-  <tr>
-    <td>Is x a permutation vector?</td>
-    <td><code>x~<<x</code></td>
-  </tr>
   <tr>
     <td>Overlapping infixes</td>
     <td><code>{:[y>#x;,x;x@(!y)+/:!(1-y)+#x]}</code></td>
@@ -235,12 +269,13 @@ h3. +Unsorted+
     <td><code>{x ./:/:f@-1_1_=+/'f:,/n,/:\:n:!#x}</code></td>
   </tr>
   <tr>
+</table>
+
+h3. +Unsorted+
+
+<table>
     <td>Frequency table (sorted)</td>
     <td><code>{b@<b:(x@*:'a),'#:'a:=x}</code></td>
-  </tr>
-  <tr>
-    <td>Power set</td>
-    <td><code>{x@&:'+2_vs!_2^#x}</code></td>
   </tr>
   <tr>
     <td>"Anagrams":https://gist.github.com/946920</td>
