@@ -131,8 +131,8 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>16</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>a:2;do[999;a:{x*:2;(*&x)_ x:((x>9),0)+0,x!/:10}a];+/a   /slower: !'</code></td>
+    <td>Kevin</td>
   </tr>
   <tr>
     <td>17</td>
