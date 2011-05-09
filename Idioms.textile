@@ -268,8 +268,33 @@ h3. +Selections+
     <td>Secondary diagonals</td>
     <td><code>{x ./:/:f@-1_1_=+/'f:,/n,/:\:n:!#x}</code></td>
   </tr>
-  <tr>
 </table>
+
+h3. +Strings+
+
+<table>
+  <tr>
+    <td>Delete leading blanks</td>
+    <td><code>dlb: {x@&|\~x=" "}</code></td>
+  </tr>
+  <tr>
+    <td>Delete trailing blanks</td>
+    <td><code>{|dlb@|x}</code></td>
+  </tr>
+  <tr>
+    <td>Delete multiple blanks</td>
+    <td><code>{x@&a|1_1!1,a:~x=" "}</code></td>
+  </tr>
+  <tr>
+    <td>Left justify</td>
+    <td><code>{(+/&\x=" ")!x}</code></td>
+  </tr>
+  <tr>
+    <td>Right justify</td>
+    <td><code>{(1-(x=" ")_sv 1)!x}</code></td>
+  </tr>
+</table>
+
 
 h3. +Unsorted+
 
