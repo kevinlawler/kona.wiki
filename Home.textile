@@ -37,6 +37,11 @@ h2. Links
 "A Shallow Introduction to the K Programming Language":http://www.kuro5hin.org/story/2002/11/14/22741/791
 "K on Rosetta Code":http://rosettacode.org/wiki/Category:K
 
+h2. Screencasts
+
+"Introduction to K":http://www.youtube.com/watch?v=bmiq47E5N-w   
+"MapReduce in K":http://www.youtube.com/watch?v=WBXsCeW9qfc
+
 h2. Helpful Commands
 
 table{border:1px solid black}.
