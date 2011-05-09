@@ -91,8 +91,10 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>12</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+      Brute force:<br />
+      <code>f:{1__ x*(x+1)%2};c:1;{x<500}{#{d:&~x!'!1+_sqrt x;d,_ x%|d}f c+:1}\1;f@c</code></td>
+    <td>hakank</td>
   </tr>
   <tr>
     <td>13</td>
