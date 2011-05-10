@@ -70,7 +70,7 @@ table{border:1px solid black}.
 | ?      | [[range]]     | function inverse/find/draw/deal/sample|
 | _      | floor (tolerant)| [[drop_cut]]   |
 | ,      | [[enlist|Enlist]] | join         |
-| #      | [[count|Count]] | [[take_reshape]] |
+| #      | [[count|Count]] | [[take_reshape|Take-reshape]] |
 | $      | format        | [[dollar]]   |
 | .      | dot/monadic   | dot index    |
 | :      | colon/monadic | colon/dyadic |
