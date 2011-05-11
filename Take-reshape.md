@@ -6,6 +6,8 @@
 3 4 5
   3 # 1
 1 1 1
+  10 # 1 2 3
+1 2 3 1 2 3 1 2 3 1
 </pre>
 <code>n m#x</code>: Reshape vector to matrix
 <pre>
