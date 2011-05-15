@@ -2,7 +2,7 @@ h2. Project Euler Code Golf
 
 "Project Euler Problems":http://projecteuler.net/
 Rule I.   If any Euler problem is unsolved and you solve it, you go on the board
-Rule II.  If you create a solution shorter than what's on the board, you take that place on the board
+Rule II.  If you create a solution shorter than what's on the board, you may take that place on the board
 Rule III. If you implement an agreed-upon change to the language, you get credit for all shortened solutions    
 
 <table>
