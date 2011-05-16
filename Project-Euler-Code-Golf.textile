@@ -233,8 +233,8 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>36</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>.f:{y~|y:x _vs y }; +/1+2*&{.f[2;x] & .f[10;x] }/:1+2*!5e5</code></td>
+    <td>Kevin</td>
   </tr>
   <tr>
     <td>37</td>
