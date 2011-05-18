@@ -30,6 +30,8 @@ h2. Pages
 
 h2. Links
 
+"hakank's K/Kona Page":http://www.hakank.org/k/
+
 "Whitney on K":http://archive.vector.org.uk/art10010830
 "No Stinking Loops":http://nsl.com/
 "K by example":http://vrabi.web.elte.hu/k/
