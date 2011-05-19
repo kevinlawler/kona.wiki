@@ -174,6 +174,11 @@ h3. +Combinatorics+
     <td>Power set</td>
     <td><code>{x@&:'+2_vs!_2^#x}</code></td>
   </tr>
+  <tr>
+    <td>Are all values in the array different?</td>
+    <td><code>{(#x)=#?x}</code></td>
+  </tr>
+
 </table>
 
 h3. +Statistics+
