@@ -328,7 +328,7 @@ h3. +Unsorted+
    </td>
   </tr>
   <tr>
-    <td>Perfect shuffle (for 2*n)</td>
+    <td>"Perfect shuffle":http://en.wikipedia.org/wiki/Perfect_shuffle (for 2*n)</td>
     <td><code>{{m:_((#x)%2);,/+(x[!m];x[m+!m])}\(!x*2)}</code></td>
   </tr>
 
