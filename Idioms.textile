@@ -43,9 +43,11 @@ h3. +Numerical+
   <tr>
     <td>Identity matrix</td>
     <td>
-       <code>{a=/:a:!x}</code><br />
-       <code>{(x,x)#1,x#0}</code><br />
-       <code>{(-!x)!\:1,(x-1)#0}</code>
+      <table>
+        <tr><td><code>{a=/:a:!x}</code></td></tr>
+        <tr><td><code>{(x,x)#1,x#0}</code></td></tr>
+        <tr><td><code>{(-!x)!\:1,(x-1)#0}</code></td></tr>
+      </table>
     </td>
   </tr>
   <tr>
@@ -149,9 +151,11 @@ h3. +Combinatorics+
   <tr>
     <td>Permutations on n elements</td>
     <td>
-      <code>perm: {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code><br />
-      <code>perm2: {{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code><br />
-      <code>perm3: {nperm[!*/1+!x;!x]}</code>
+      <table>
+        <tr><td><code>perm: {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}</code></td></tr>
+        <tr><td><code>perm2: {{x@<x}x{,/x(1!)\'x,'#*x}/,!0}</code></td></tr>
+        <tr><td><code>perm3: {nperm[!*/1+!x;!x]}</code></td></tr>
+      </table>
     </td>
   </tr>
   <tr>
@@ -328,8 +332,17 @@ h3. +Unsorted+
    </td>
   </tr>
   <tr>
+    <td>Perfect shuffle</td>
+    <td><code>{x@<>(#x)#1 0}</code></td>
+  </tr>
+  <tr>
     <td>"Perfect shuffle":http://en.wikipedia.org/wiki/Perfect_shuffle (for 2*n)</td>
-    <td><code>{{m:_((#x)%2);,/+(x[!m];x[m+!m])}\(!x*2)}</code></td>
+    <td>
+      <table>
+        <tr><td><code>{{m:_((#x)%2);,/+(x[!m];x[m+!m])}\(!x*2)}</code></td></tr>
+        <tr><td><code>{x@<>(#x)#1 0}\!:2*</code></td></tr>
+      </table>
+    </td>
   </tr>
 
 </table>
