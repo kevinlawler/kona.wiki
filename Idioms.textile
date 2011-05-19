@@ -322,4 +322,9 @@ h3. +Unsorted+
          <code>p@&{&/{(#x)=#?x}'(+;-).\:(x[i];i:!#x)}'(p:perm 8)</code><br />
    </td>
   </tr>
+  <tr>
+    <td>Perfect shuffle (for 2*n)</td>
+    <td><code>{{m:_((#x)%2);,/+(x[!m];x[m+!m])}\(!x*2)}</code></td>
+  </tr>
+
 </table>
