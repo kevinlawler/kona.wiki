@@ -24,7 +24,7 @@ h2. Pages
 | Strings:                   | [[Strings]]           |
 | Data and Execution:        | [[Data and Execution]]|
 | C Reference                | [[C Reference]]       |
-| Conway's Game of Life      | [[Conway's Game of Life]]|
+| Examples                   | [[Examples]]          |
 | Memory Management          | "Memory Management":https://groups.google.com/d/topic/kona-dev/fs5GoSBtF3Y/discussion |
 | Amend                      |  [[Amend]]            |
 
