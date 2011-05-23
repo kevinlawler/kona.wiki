@@ -11,9 +11,10 @@ Find the last element of a list.
 
 <h3>Solution</h3>
 <pre>
-last : *|:
-last2: {x@-1+#x}
+last : *|:           / reverse, take first
+last2: {x@-1+#x}     / index at length-1
 last3: {:[1=#x;x;_f 1_ x]}
+last4: {-1#x}        / take 1 from end
 </pre>
 
 <h2>Problem 2</h2>
