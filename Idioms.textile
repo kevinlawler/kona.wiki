@@ -348,4 +348,8 @@ h3. +Unsorted+
     <td>"Life":http://www.jsoftware.com/papers/eem/life.htm (Knuth's approach)</td>
     <td><code>{m:x;m:m+(1!'m)+-1!'m;m:m+(1!m)+-1!m;m:m+m-x;m _lin\:5 6 7}</code></td>
   </tr>
+  <tr>
+    <td>"One dimensional cellular automata":http://rosettacode.org/wiki/One-dimensional_cellular_automata (rule 104)</td>
+    <td><code>"_X"@{2=+/(0,x,0)@(!#x)+/:!3}\0 1 1 1 0 1 1 0 1 0 1 0 1 0 1 0 0 1 0 0</code></td>
+  </tr>
 </table>
