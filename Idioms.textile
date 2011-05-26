@@ -302,6 +302,22 @@ h3. +Strings+
     <td>Right justify</td>
     <td><code>{(1-(x=" ")_sv 1)!x}</code></td>
   </tr>
+  <tr>
+    <td>Lower Case Letters</td>
+    <td><code>lcase: _ci 97+!26</code></td>
+  </tr>
+  <tr>
+    <td>Upper Case Letters</td>
+    <td><code>ucase: _ci 65+!26</code></td>
+  </tr>
+  <tr>
+    <td>To Lower Case</td>
+    <td><code>{@[x;p;:;lcase@n@p:&26>n:ucase?/:x]}</code></td>
+  </tr>
+  <tr>
+    <td>To Upper Case</td>
+    <td><code>{@[x;p;:;ucase@n@p:&26>n:lcase?/:x]}</code></td>
+  </tr>
 </table>
 
 
