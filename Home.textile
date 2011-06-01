@@ -87,7 +87,7 @@ h2. Adverbs
 table{border:1px solid black}.
 |_=.Adverb |_=.Definition  |
 | /        | [[over|Over]] |
-| \        | scan          |
+| \        | [[scan|Scan]] |
 | '        | each          |
 | /:       | each right    |
 | \:       | each left     |
