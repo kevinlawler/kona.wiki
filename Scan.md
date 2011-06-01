@@ -53,7 +53,7 @@ Applies the function <code>f</code> to <code>x</code> while the expression <code
 
 <code>f\x f:dyad</code>
 
-Applies the dyadic function <code>f</code> to each of the prefixes of <code>x</code> giving a result with <code>#x</code> elements.<br />
+Applies the dyadic function <code>f</code> between the elements of each prefix of <code>x</code> giving a result with <code>#x</code> elements.<br />
 The prefixes of <code>x</code> are <code>n#x</code>, for <code>n</code> from <code>1</code> to <code>#x</code>: <code>{(1+!#x)#\:x}</code>
 
 <pre>
