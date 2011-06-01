@@ -85,13 +85,13 @@ table{border:1px solid black}.
 h2. Adverbs
 
 table{border:1px solid black}.
-|_=.Adverb |_=.Definition |
-| /        | over         |
-| \        | scan         |
-| '        | each         |
-| /:       | each right   |
-| \:       | each left    |
-| ':       | each pair    |
+|_=.Adverb |_=.Definition  |
+| /        | [[over|Over]] |
+| \        | scan          |
+| '        | each          |
+| /:       | each right    |
+| \:       | each left     |
+| ':       | each pair     |
 
 h2. Input/Output Verbs
 
