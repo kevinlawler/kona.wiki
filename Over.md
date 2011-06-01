@@ -11,10 +11,12 @@ Applies the function <code>f</code> to <code>x</code> until a fixed point is rea
 <pre>
   %[;2]/50
 0.0
-  {1+%x}/1    /golden ratio
+  {1+%x}/1                      / golden ratio
 1.618034
   _cos/1
 0.7390851
+  ,//(1;(2 3;(4 5;6);7 8);9)    / flatten
+1 2 3 4 5 6 7 8 9
 </pre>
 
 <h3><u>Apply n times</u></h3>
@@ -30,7 +32,7 @@ Applies the function <code>f</code> to <code>x</code> <code>n</code> times.
 8
   6 (10*)/1
 1000000
-  {x{x,+/-2#x}/!2} 5    / fibonacci
+  {x{x,+/-2#x}/!2} 5    / Fibonacci numbers
 0 1 1 2 3 5 8
 </pre>
 
