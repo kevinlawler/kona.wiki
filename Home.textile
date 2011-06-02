@@ -27,6 +27,7 @@ h2. Pages
 | Examples                   | [[Examples]]          |
 | Memory Management          | "Memory Management":https://groups.google.com/d/topic/kona-dev/fs5GoSBtF3Y/discussion |
 | Amend                      |  [[Amend]]            |
+| Random Lines of K          | "gist":https://gist.github.com/5ab0370262068118a854 |
 
 h2. Links
 
