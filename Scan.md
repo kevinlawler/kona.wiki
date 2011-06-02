@@ -20,7 +20,7 @@ Applies the function <code>f</code> to <code>x</code> collecting the result of e
 
 <h3><u>Trace n times</u></h3>
 
-<code>n f/x n:int</code>
+<code>n f\x n:int</code>
 
 Applies the function <code>f</code> to <code>x</code> <code>n</code> times collecting the result of each application.
 
