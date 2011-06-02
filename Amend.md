@@ -11,7 +11,19 @@ All ":" assignments are special instances of Amend. The correlations between col
     a[]:1      is  .[`a;_n;:;1]
     a[0]:1     is  .[`a;0;:;1] or .[`a;,0;:;1]
     a[0;1]+:2  is  .[`a;0 1;+;2]
-    
+
+Note, that .[a;1;:;10] doesn't change a, but .[`a;1;:;30] does:
+
+      a:1 2 3
+    1 2 3
+      .[a;1;:;10]
+    1 10 3
+      a
+    1 2 3
+      .[`a;1;:;30]
+    `a
+      a
+    1 30 3
 
 ### Tetradic Amend (At)
 
