@@ -7,7 +7,7 @@ All ":" assignments are special instances of Amend. The correlations between col
 
     a:1        is  .[`a;();:;1]
     a+:1       is  .[`a;();+;1]
-    a-:        is  .[`a;();-:]    /The first "-:" is "negate assign", the second "-:" is just monadic negate 
+    a-:        is  .[`a;();-:]    /The first "-:" is "negate assign", the second "-:" is negate (monadic)
     a[]:1      is  .[`a;_n;:;1]
     a[0]:1     is  .[`a;0;:;1] or .[`a;,0;:;1]
     a[0;1]+:2  is  .[`a;0 1;+;2]
