@@ -80,5 +80,5 @@ Applying a function using over on an empty list returns the identity element of 
 </pre>
 
 
-<h2>Over, Generalized</h2>
+<h2>Over (General)</h2>
 f/[x0;x1;x1;...;xn] or {x+y+z}/[a;b;c] or {[a;b;c;d] ...}/[e;f;g;h]
