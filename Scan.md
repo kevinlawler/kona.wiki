@@ -71,4 +71,4 @@ The prefixes of <code>x</code> are <code>n#x</code>, for <code>n</code> from <co
 
 <h2>Scan (General)</h2>
 
-<code>f\[x0;x1;...;xn]</code>
+<code>f\\[x0;x1;...;xn]</code>
