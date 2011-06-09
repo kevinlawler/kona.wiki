@@ -1,0 +1,12 @@
+  0$"123"  /parse as int
+123
+  0.0$"123.45678"  /parse as float
+123.45678
+  0.0$"123.456789999999"  /parse as float (note that default precision (\p) is set to 7)
+123.4568 
+  `$"zzz"  /convert string to symbol
+`zzz
+  d[`zzz]:1
+1
+  d[`$"zzz"]
+1
