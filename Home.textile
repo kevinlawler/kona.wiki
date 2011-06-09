@@ -55,33 +55,27 @@ table{border:1px solid black}.
 h2. Verbs
 
 table{border:1px solid black}.
-|_=.Verb |_=.Monadic     |_=. Dyadic    |
-| +      | [[flip|Flip]] | plus         |
-| -      | [[negate|Negate]] | minus        |
-| *      | [[first|First]] | times        |
-| %      | reciprocal    | divide       |
-| &#124; | reverse       | [[max_or]]       |
-| &amp;  | [[where]]      | [[min_and]]      |
-| ^      | shape         | power        |
-| !      | [[enumerate|Enumerate]]  | [[rotate_mod]]   |
-| <      | [[grade up|Grade up]] | less_than         |
-| >      | [[grade down|Grade down]] | greater_than     |
-| =      | [[group]]     | [[equals]]       |
-| ~      | [[not/attribute|not_attribute]] | [[match]]        |
-| @      | [[atom]]          | [[at index]]     |
-| ?      | [[range]]     | function inverse/find/draw/deal/sample|
-| _      | floor (tolerant)| [[drop_cut]]   |
-| ,      | [[enlist|Enlist]] | join         |
-| #      | [[count|Count]] | [[take_reshape|Take-reshape]] |
-| $      | [[format|Format]]        | [[dollar]]   |
-| .      | dot/monadic   | dot index    |
-| :      | colon/monadic | colon/dyadic |
-
-table{border:1px solid black}.
-|_=.Verb |_=.Triadic         |_=.Tetradic       |
-| ?      |  invert-guess     |                  |
-| @      |  [[amend]]/trap   |   [[amend]]      |
-| .      |  [[amend]]/trap   |   [[amend]]      |
+|_=.Verb |_=.Monadic     |_=. Dyadic    |_=.Triadic         |_=.Tetradic       |
+| +      | [[flip|Flip]] | plus         |||
+| -      | [[negate|Negate]] | minus        |||
+| *      | [[first|First]] | times        |||
+| %      | reciprocal    | divide       |||
+| &#124; | reverse       | [[max_or]]       |||
+| &amp;  | [[where]]      | [[min_and]]      |||
+| ^      | shape         | power        |||
+| !      | [[enumerate|Enumerate]]  | [[rotate_mod]]   |||
+| <      | [[grade up|Grade up]] | less_than         |||
+| >      | [[grade down|Grade down]] | greater_than     |||
+| =      | [[group]]     | [[equals]]       |||
+| ~      | [[not/attribute|not_attribute]] | [[match]]        |||
+| @      | [[atom]]          | [[at index]]     |  [[amend]]/trap   |   [[amend]]      |
+| ?      | [[range]]     | function inverse/find/draw/deal/sample|  invert-guess     |                  |
+| _      | floor (tolerant)| [[drop_cut]]   |||
+| ,      | [[enlist|Enlist]] | join         |||
+| #      | [[count|Count]] | [[take_reshape|Take-reshape]] |||
+| $      | [[format|Format]]        | [[dollar]]   |||
+| .      | dot/monadic   | dot index    |  [[amend]]/trap   |   [[amend]]      |
+| :      | colon/monadic | colon/dyadic |||
 
 h2. Adverbs
 
