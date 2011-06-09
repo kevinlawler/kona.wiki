@@ -73,7 +73,7 @@ table{border:1px solid black}.
 | _      | floor (tolerant)| [[drop_cut]]   |
 | ,      | [[enlist|Enlist]] | join         |
 | #      | [[count|Count]] | [[take_reshape|Take-reshape]] |
-| $      | format        | [[dollar]]   |
+| $      | [[format|Format]]        | [[dollar]]   |
 | .      | dot/monadic   | dot index    |
 | :      | colon/monadic | colon/dyadic |
 
