@@ -18,3 +18,12 @@ Some examples may make this clearer:
   sparse 10 2 35 1 8 1 9   / 10 0s, 2 1s, 35 0s, 1 1, 8 0s, 1 1, 9 0s
 0 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0
 </pre>
+One way to look at verb & is by using the following histogram example:
+<pre>
+  h:1 2 3 2 1  /we throw 9 balls into 5 boxes: 1 ball fell in box 0 etc
+1 2 3 2 1
+  &h  /we tag each ball with the box number (starting with 0) and line them up
+0 1 1 2 2 2 3 3 4
+  #:'=0 1 1 2 2 2 3 3 4  /put them back into boxes
+1 2 3 2 1
+</pre>
