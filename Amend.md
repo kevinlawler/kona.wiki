@@ -127,5 +127,14 @@ Lists of symbols work analogously for nested dictionaries. You can also mix inte
 ### Triadic Amend (Dot)
 
 Analogous to Triadic Amend At. A third argument of ":" signifies Error Trap.
- 
 
+### Dot vs. At
+
+      m:(1 2;3 4)
+    (1 2
+     3 4)
+      m . 1 0  /note that Dot drills down into lower levels
+    3
+      m @ 1 0  /while At scans the top level
+    (3 4
+     1 2)
