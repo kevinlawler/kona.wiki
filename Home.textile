@@ -38,11 +38,19 @@ h2. Links
 "K as a Prototyping Language":http://www.cs.nyu.edu/courses/fall02/G22.3033-007/kintro.html
 "A Shallow Introduction to the K Programming Language":http://www.kuro5hin.org/story/2002/11/14/22741/791
 "K on Rosetta Code":http://rosettacode.org/wiki/Category:K
+"Kx Corporate Website":http://kx.com
 
 h2. Screencasts
 
 "Introduction to K":http://www.youtube.com/watch?v=bmiq47E5N-w   
 "MapReduce in K":http://www.youtube.com/watch?v=WBXsCeW9qfc
+
+h2. Off-site user groups
+
+"LinkedIn Group: [Kx] Technology Network":http://www.linkedin.com/groups?gid=773547
+"LinkedIn Group: KDB+/Q User Group":http://www.linkedin.com/groups?gid=155872
+"LinkedIn Group: Kx/KDB+ Networking Forum":http://www.linkedin.com/groups?gid=83825
+"Kx's KDB+ Personal Developers Google Group":https://groups.google.com/forum/#!forum/personal-kdbplus
 
 h2. Helpful Commands
 
