@@ -39,6 +39,8 @@ h2. Links
 "A Shallow Introduction to the K Programming Language":http://www.kuro5hin.org/story/2002/11/14/22741/791
 "K on Rosetta Code":http://rosettacode.org/wiki/Category:K
 "Kx Corporate Website":http://kx.com
+"Gordon Baker's Q site":http://gbkr.com/subjects/q/
+"Milan Ondrus's KDB+ site":http://homepage.hispeed.ch/milano/
 
 h2. Screencasts
 
