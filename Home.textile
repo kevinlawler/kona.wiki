@@ -49,9 +49,9 @@ h2. Screencasts
 
 h2. Off-site user groups
 
-"LinkedIn Group: [Kx] Technology Network":http://www.linkedin.com/groups?gid=773547
+"LinkedIn Group: [Kx] Technology Network (Jobs)":http://www.linkedin.com/groups?gid=773547
 "LinkedIn Group: KDB+/Q User Group":http://www.linkedin.com/groups?gid=155872
-"LinkedIn Group: Kx/KDB+ Networking Forum":http://www.linkedin.com/groups?gid=83825
+"LinkedIn Group: Kx/KDB+ Networking Forum (Jobs)":http://www.linkedin.com/groups?gid=83825
 "Kx's KDB+ Personal Developers Google Group":https://groups.google.com/forum/#!forum/personal-kdbplus
 
 h2. Helpful Commands
