@@ -7,7 +7,7 @@ The eachpair adverb <code>':</code> applies its verb to each adjacent pair of el
 2 4 8
   -': 100 10 1
 -90 -9
-  %': 1 10 1000 1e6
+  %': 1 10 1000 1e6 /divide each pair, or "ratios"
 10 100 1000.0
 </pre>
 
