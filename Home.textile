@@ -142,7 +142,7 @@ h3. Constants
 table{border:1px solid black; text-align: center}.
 |_.Name |_.Definition                             |
 |_T     | [current UTC Julian day count]+[fraction complete] |
-|_a     |                                         |
+|_a     | program argument vector (argv)          |
 |_d     | K-Tree path / current working dictionary|
 |_f     | anonymous reference to current function |
 |_h     | host name                               |
