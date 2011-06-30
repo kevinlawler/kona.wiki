@@ -97,7 +97,7 @@ table{border:1px solid black}.
 | '        | each          |
 | /:       | each right    |
 | \:       | each left     |
-| ':       | each pair     |
+| ':       | [[eachpair|Eachpair]]|
 
 h2. Input/Output Verbs
 
