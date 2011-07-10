@@ -1,9 +1,9 @@
-h2. Verbs
+h3. Verbs
 
-h2. Derived verbs
+h3. Derived verbs
 
-h2. Functions with implicit arguments
+h3. Functions with implicit arguments
 
-h2. Functions with explicit arguments
+h3. Functions with explicit arguments
 
-h2. Projections
+h3. Projections
