@@ -27,7 +27,7 @@ h3. +Numerical+
   </tr>
   <tr>
     <td>Positive divisors of n, inclusive</td>
-    <td><code>{&~x!'!1+x}</code></td>
+    <td><code>{&~x!!1+x}</code></td>
   </tr>
   <tr>
     <td>Positive divisors of n, inclusive (faster)</td>
