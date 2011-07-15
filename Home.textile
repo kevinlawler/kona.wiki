@@ -43,6 +43,7 @@ h2. Links
 "Gordon Baker's Q site":http://gbkr.com/subjects/q/
 "Milan Ondrus's KDB+ site":http://homepage.hispeed.ch/milano/
 "Introduction to K":http://www.math.bas.bg/bantchev/place/k.html
+"kdbfaq blog":http://www.kdbfaq.com/
 
 h2. Screencasts
 
