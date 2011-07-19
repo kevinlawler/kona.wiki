@@ -47,6 +47,7 @@ h2. Links
 "kdbfaq blog":http://www.kdbfaq.com/
 "K 2.0 Reference Card [PDF]":http://www.kx.com/technical/contribs/mikep/ReferenceCard.PDF
 "FinnAPL Idioms":http://kx.com/technical/contribs/eugene/kidioms.html
+"kdb faq on thalesians":http://www.thalesians.com/finance/index.php/Knowledge_Base/Databases/Kdb
 
 h2. Screencasts
 
