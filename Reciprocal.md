@@ -4,7 +4,7 @@ The reciprocal is not a self-inverse function on integer arguments because it al
 <pre>
   %2
 0.5
-  %!5
+  % 0 1 2 3 4
 0i 1 0.5 0.3333333 0.25
   %%2
 2.0
