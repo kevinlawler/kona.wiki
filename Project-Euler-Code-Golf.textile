@@ -233,7 +233,11 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>36</td>
-    <td><code>+/&{&/{y~|y:x _vs y}'[2 10;x]}'!1e6</code></td>
+    <td>
+      <code>+/&{&/{y~|y:x _vs y}'[2 10;x]}'!1e6</code><br />
+      Faster:<br />
+      <code>p:{&{x~|x}'x@y};+/n@p[2_vs]n:p[$:;!1e6]</code>
+    </td>
     <td>Kevin</td>
   </tr>
   <tr>
@@ -410,8 +414,8 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>71</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>{a:2;c:5;while[~x<c+7;a+:3;c+:7];a}1e6</code></td>
+    <td>isawdrones</td>
   </tr>
   <tr>
     <td>72</td>
