@@ -145,7 +145,7 @@ b:$`ten`eleven`twelve,($`thir`four`fif`six`seven`eigh`nine),\:"teen"
 c:($`twen`thir`for`fif`six`seven`eigh`nine),\:"ty"
 g:a,b,c,/c,/:\:a
 h:a,\:"hundred"    
-i:g,h,,/h,/:\:"and",/:g
+i:g,h,/h,/:\:"and",/:g
 z:+/#:'i,,"onethousand"
 `0:$z           
 </pre>
