@@ -138,8 +138,19 @@ a?|/a:{C:-1 1,(x-2)#0
   </tr>
   <tr>
     <td>17</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+<pre>
+a:$`one`two`three`four`five`six`seven`eight`nine
+b:$`ten`eleven`twelve,($`thir`four`fif`six`seven`eigh`nine),\:"teen"   
+c:($`twen`thir`for`fif`six`seven`eigh`nine),\:"ty"
+g:a,b,c,/c,/:\:a
+h:a,\:"hundred"    
+i:g,h,,/h,/:\:"and",/:g
+z:+/#:'i,,"onethousand"
+`0:$z           
+</pre>
+    </td>
+    <td>Kevin</td>
   </tr>
   <tr>
     <td>18</td>
