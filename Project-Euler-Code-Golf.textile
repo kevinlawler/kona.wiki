@@ -146,7 +146,7 @@ c:($`twen`thir`for`fif`six`seven`eigh`nine),\:"ty"
 g:a,b,c,/c,/:\:a
 h:a,\:"hundred"    
 i:g,h,/h,/:\:"and",/:g
-z:+/#:'$i,`onethousand
+z:#,/$i,`onethousand
 `0:$z           
 </pre>
     </td>
