@@ -141,13 +141,12 @@ a?|/a:{C:-1 1,(x-2)#0
     <td>
 <pre>
 a:$`one`two`three`four`five`six`seven`eight`nine
-b:$`ten`eleven`twelve,($`thir`four`fif`six`seven`eigh`nine),\:"teen"   
-c:($`twen`thir`for`fif`six`seven`eigh`nine),\:"ty"
+b:$`ten`eleven`twelve,($`thir`four,v:`fif`six`seven`eigh`nine),\:"teen"  
+c:($`twen`thir`for,v),\:"ty"
 g:a,b,c,/c,/:\:a
 h:a,\:"hundred"    
 i:g,h,/h,/:\:"and",/:g
 z:#,/$i,`onethousand
-`0:$z           
 </pre>
     </td>
     <td>Kevin</td>
