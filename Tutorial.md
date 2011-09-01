@@ -131,7 +131,7 @@ The four basic arithmetic operations work also with vectors. Let's examine all t
  0 2 4
 ```
 
-As you can see, expressions may be (and must sometimes be) wrapped in parentheses. Why did an error occur? Remember, [[Data-and-Execution|right to left]]:
+As you can see, expressions may be (and must sometimes be) wrapped in parentheses. Why did an error occur? Remember, [right to left](Data-and-Execution):
 
 ```
    !3			/ generate a list
@@ -147,10 +147,10 @@ As you can see, expressions may be (and must sometimes be) wrapped in parenthese
 This is a quiz to ensure you understand the K language.
 
 * +, -, *, % - arithmetics 
-* [[Enumerate|! - enumerate]]
+* [! - enumerate](Enumerate)
 * | - reverse
 * ~ - invert
-* [[Negate|- - negate]]
+* [- - negate](Negate)
 * ? or _draw - randomizer
 
 
