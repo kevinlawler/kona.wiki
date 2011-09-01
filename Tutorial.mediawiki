@@ -1,4 +1,4 @@
-A quick and very basic tour of Kona.
+A quick and very basic tour of Kona. tst
 
 === 1. Vector ===
 Write some numbers in a row and you create a vector
