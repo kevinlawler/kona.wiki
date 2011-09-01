@@ -1,55 +1,82 @@
 A quick and very basic tour of Kona.
 
-=== 1. Vector ===
+### 1. Vector
 Write some numbers in a row and you create a vector
 
-<pre><nowiki>   14 5 6
- 14 5 6</nowiki></pre>
+```
+   14 5 6
+ 14 5 6
+```
 
 
 You can also create a vector with the comma ("join") operator
+
+```
    2, 3, 4
  2 3 4
+```
 
 A one-element integer vector is made like this
 
+```
     ,2
   ,2
+```
 
-=== 2. Vector generation ===
-You can create a vector like 0 1 2 3 4 ... using an exclamation point ("enumerate")
+### 2. Vector generation
+You can create a vector like `0 1 2 3 4` ... using an exclamation point ("enumerate")
+
+```
    !10
  0 1 2 3 4 5 6 7 8 9
+```
 
 Use ? ("draw") to create a random vector. Creates n numbers &lt; m
+
+```
    4 ? 10
  7 2 9 0
-=== 3. Vector modification ===
+```
+
+### 3. Vector modification
 Let's examine the control flow in K. Programs are interpreted row by row, right to left. That means the order of the operators counts, but perhaps not in the way you would expect.
+
+```
    2+2*2
  6
    2*2+2
  8
+```
 
 It is very easy to reverse a vector:
+
+```
    |!10
  9 8 7 6 5 4 3 2 1 0
+```
 
-As you can see, the first command was !10 and it created 10 integers. Then it was reversed by a vertical line. There are a lot of one-symbol vector modification commands. I'll some of the simplest ones.
+As you can see, the first command was `!10` and it created 10 integers. Then it was reversed by a vertical line. There are a lot of one-symbol vector modification commands. I'll some of the simplest ones.
 
 Minus sign ("negate"):
+
+```
    -!10
  0 -1 -2 -3 -4 -5 -6 -7 -8 -9
+```
 
 Invert logically:
+
+```
    randomNumbers: 10 ? 2
  1 1 0 1 1 1 0 0 0 1
    ~ randomNumbers
  0 0 1 0 0 0 1 1 1 0
+```
 
 Logic is really simple - >1 True, 0 False.
-=== 4. Arithmetic ===
+### 4. Arithmetic
 
+```
    2 + 2
  4
    3 * 3
@@ -58,21 +85,27 @@ Logic is really simple - >1 True, 0 False.
  2.25
    1 - 3
  -2
+```
 
 Spaces are not necessary. Also, you can change the priority of operations by using parentheses:
+
+```
    2*2+2
  8
    (2*2)+2
  6
-=== 5. Vector arithmetics ===
+```
+
+### 5. Vector arithmetics
 The four basic arithmetic operations work also with vectors. Let's examine all the possible combinations:
 
-# singleone  - singleone
-# singleone  - vector (Kona also allows vector - singleone)
-# vector - vector (length must be the same!!!)
+1. singleone  - singleone
+2. singleone  - vector (Kona also allows vector - singleone)
+3. vector - vector (length must be the same!!!)
 
-==== SingleOne - Vector examples ====
+#### SingleOne - Vector examples
 
+```
    -5 - 1 2 3 4 5
  -6 -7 -8 -9 -10
    10 * !10	/ multiply each element by 10
@@ -83,9 +116,11 @@ The four basic arithmetic operations work also with vectors. Let's examine all t
  0 0 0 0 0 0 0 0 0 10
    10 * ~(-5 + |!10) / and so on...
  0 0 0 0 10 0 0 0 0 0
+```
 
-==== Vector-Vector examples ====
+#### Vector-Vector examples
 
+```
    1 2 3 + 3 2 0
  4 4 3
    1 2 3 + !3
@@ -94,16 +129,20 @@ The four basic arithmetic operations work also with vectors. Let's examine all t
  domain error
    (!3) + !3
  0 2 4
+```
 
 As you can see, expressions may be (and must sometimes be) wrapped in parentheses. Why did an error occur? Remember, [[Data-and-Execution|right to left]]:
+
+```
    !3			/ generate a list
  0 1 2
    3 + 0 1 2		/ simple addition
  3 4 5
    ! 3 4 5		/ but we cannot enumerate a vector!
  domain error
+```
 
-=== Summary ===
+### Summary
 
 This is a quiz to ensure you understand the K language.
 
@@ -116,10 +155,11 @@ This is a quiz to ensure you understand the K language.
 
 
 (An arithmetic progression is an incrementing sequence like 0,1,2,3,... )
-# Clear (make zero) first, third, fifth and 7-th numbers of arithmetic progression (size 10) using a logic mask.
-# Create arithmetic progression with a starting number -5 and step 4.
-# Add an arithmetic progression to the reverse of itself. You've got a series of the same numbers. Can you use that method to create a vector of 21 sevens? Can you do the same using one of the special cases of the ? or _draw randomizer? :)
-# a bit more complex...
-## create vector (named 'myRandom') of random non-zero integers (ten is enough)
-## clear (make zero) the third element of vector "myRandom"
-## write 100000 on that cleared place
+
+1. Clear (make zero) first, third, fifth and 7-th numbers of arithmetic progression (size 10) using a logic mask.
+2. Create arithmetic progression with a starting number -5 and step 4.
+3. Add an arithmetic progression to the reverse of itself. You've got a series of the same numbers. Can you use that method to create a vector of 21 sevens? Can you do the same using one of the special cases of the ? or _draw randomizer? :)
+4. a bit more complex...
+ 1. create vector (named 'myRandom') of random non-zero integers (ten is enough)
+ 2. clear (make zero) the third element of vector "myRandom"
+ 3. write 100000 on that cleared place
