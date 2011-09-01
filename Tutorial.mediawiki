@@ -3,8 +3,8 @@ A quick and very basic tour of Kona.
 === 1. Vector ===
 Write some numbers in a row and you create a vector
 
-```   14 5 6
- 14 5 6```
+<pre><nowiki>   14 5 6
+ 14 5 6</nowiki></pre>
 
 
 You can also create a vector with the comma ("join") operator
