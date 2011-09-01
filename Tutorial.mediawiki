@@ -10,8 +10,10 @@ You can also create a vector with the comma ("join") operator
  2 3 4
 
 A one-element integer vector is made like this
-   ,2
- ,2
+
+    ,2
+  ,2
+
 === 2. Vector generation ===
 You can create a vector like 0 1 2 3 4 ... using an exclamation point ("enumerate")
    !10
