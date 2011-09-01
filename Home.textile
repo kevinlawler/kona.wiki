@@ -16,7 +16,7 @@ Until the traffic warrants otherwise it is fine to talk about user issues on the
 
 h2. Pages
 
-| Tutorial                   | [[Tutorial]]<br />[[Verbs-Classification]]          |
+| Tutorial                   | "Intro Screencast":http://www.youtube.com/watch?v=bmiq47E5N-w <br/> [[Tutorial]]<br />[[Verbs-Classification]]          |
 | Project Euler Code Golf:   | [[Project Euler Code Golf]]|
 | Project Coding Guidelines: | [[Coding Guidelines]] |
 | List of idioms:            | [[Idioms]]            |
@@ -35,6 +35,7 @@ h2. Links
 "hakank's K/Kona Page":http://www.hakank.org/k/
 "Whitney on K":http://archive.vector.org.uk/art10010830
 "No Stinking Loops":http://nsl.com/
+"Remarks on Style":http://nsl.com/papers/style.pdf
 "K by example":http://vrabi.web.elte.hu/k/
 "K as a Prototyping Language":http://www.cs.nyu.edu/courses/fall02/G22.3033-007/kintro.html
 "A Shallow Introduction to the K Programming Language":http://www.kuro5hin.org/story/2002/11/14/22741/791
