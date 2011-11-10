@@ -163,8 +163,17 @@ z:#,/$i,`onethousand
   </tr>
   <tr>
     <td>20</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td>
+<pre>
+xx: 1+til 100;
+uc:{[x;y] tO:last[x]+y;aO:tO mod 10;bO:`int$(tO-aO) % 10;(-1_x),aO,bO}/[enlist 0;];
+pp:{[x;y] mO:max count each rO:rO{[x;y] (y#0),x}'til count rO: y */: x;
+          uc sum {[x;y] x,(y-count x)#0}[;mO] each rO };
+lst:{[x] {parse x,"i"} each x} each reverse each string each xx
+sum {[x;y] pp[x;y]}/[lst]
+</pre>
+    </td>
+    <td>kuentang</td>
   </tr>
   <tr>
     <td>21</td>
