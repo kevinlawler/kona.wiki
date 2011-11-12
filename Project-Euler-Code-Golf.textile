@@ -324,8 +324,16 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
   </tr>
   <tr>
     <td>48</td>
-    <td><code>?</code></td>
-    <td>?</td>
+        <td>
+        <code>uc:{[x;y] tO:last[x]+y;aO:tO mod 10;bO:`int$(tO-aO) % 10;(-1_x),aO,bO}/[enlist 0;];</code><br />
+        <code>plus:{[x;y] mO:max count @/:(x;y) ;m:uc (x,(mO-count x)#0) 
+              + (y,(mO-count y)#0);?[0=last m ;-1_m;m]};</code>
+        <code>pp:{[x;y] mO:max count each rO:rO{[x;y] (y#0),x}'til count rO: y */: x;
+    m:uc sum {[x;y] x,(y-count x)#0}[;mO] each rO ; ?[0=last m ;-1_m;m]}; </code>
+        <code>lst:{[x;y] ll:{parse x,"i"} each reverse string y;plus[x;{[x;y]tmp:pp[x;y]; ?[10>=count tmp;tmp;10#tmp] }/[y#enlist ll]]}/[enlist[0];1+til 1000]; </code>
+        <code> reverse 10#last lst</code>
+        </td>
+    <td>kuentang</td>
   </tr>
   <tr>
     <td>49</td>
