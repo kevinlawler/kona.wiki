@@ -22,6 +22,11 @@ h3. +Numerical+
     <td><code>{:[x<2;1;_f[x-1]+_f[x-2]]}</code></td>
   </tr>
   <tr>
+    <td>Recursive Fibonacci (memoized)</td>
+    <td><code>{c::.();{v:c[a:`$$x];:[x<3;1;:[_n~v;c[a]:_f[x-1]+_f[x-2];v]]}x}</code></td>
+  </tr>
+
+  <tr>
     <td>"Maximum subsequence sum":http://www.cs.bell-labs.com/cm/cs/pearls/maxsum.c</td>
     <td><code>|/0(0|+)\</code></td>
   </tr>
