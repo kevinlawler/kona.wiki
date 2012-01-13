@@ -48,7 +48,7 @@ You read K left-to-right, but K executes right-to-left. K executes strictly righ
     2*3+4   /14 not 10
 ```
 
-More precisely, K executes "left-of-right," meaning that operations can be though of as functions composed in the following way. If x is data, and g and f are functions, then "gfx" is interpreted g(f(x)).
+More precisely, K executes "left-of-right," meaning that operations can be thought of as functions composed in the following way. If x is data, and g and f are functions, then "gfx" is interpreted g(f(x)).
 
 ```
     -|!4
