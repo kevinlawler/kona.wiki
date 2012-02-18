@@ -208,8 +208,8 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
   </tr>
   <tr>
     <td>26</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>1+*>#:'{[n] {r:(10**|x)!*x; w:x?r; :[w=#x;x,r;(*x),w _ x]}/(n,1)}'1+!999</code></td>
+    <td>"adamschmideg":http://github.com/adamschmideg</td>
   </tr>
   <tr>
     <td>27</td>
