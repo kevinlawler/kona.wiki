@@ -31,6 +31,7 @@ Find the last but one element of a list.
 butlast : {(|x)@1}
 butlast2: {x@-2+#x}
 butlast3: {:[2=#x;*x;_f 1_ x]}
+butlast4: *-2!
 </pre>
 
 <h2>Problem 3</h2>
