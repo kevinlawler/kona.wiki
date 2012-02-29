@@ -274,7 +274,8 @@ Do not use any predefined predicates.
 <h3>Solution</h3>
 <pre>
 split : {(y#x;y _ x)}
-split2: {(x@!y;x@y+!(#x)-y)}
+split2: {(0,y)_ x}
+split3: {(x@!y;x@y+!(#x)-y)}
 </pre>
 
 <h2>Problem 18</h2>
