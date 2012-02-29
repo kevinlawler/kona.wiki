@@ -16,7 +16,7 @@ Until the traffic warrants otherwise it is fine to talk about user issues on the
 
 h2. Pages
 
-| Tutorial                   | "Intro Screencast":http://www.youtube.com/watch?v=bmiq47E5N-w <br/> [[Tutorial]]<br />[[Verbs-Classification]]          |
+| Tutorial                   | "Intro Screencast":http://www.youtube.com/watch?v=bmiq47E5N-w <br/>[[K 99: Ninety Nine K Problems]] <br /> [[Tutorial]]<br />[[Verbs-Classification]]          |
 | Project Euler Code Golf:   | [[Project Euler Code Golf]]|
 | Project Coding Guidelines: | [[Coding Guidelines]] |
 | List of idioms:            | [[Idioms]]            |
