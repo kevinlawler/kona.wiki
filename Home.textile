@@ -149,7 +149,7 @@ h3. Constants
 
 table{border:1px solid black; text-align: center}.
 |_.Name |_.Definition                             |
-|_T     | [current UTC Julian day count]+[fraction complete] |
+|_T     | [current UTC Julian day count]+[fraction complete] (K epoch is 2035-01-01T00:00:00)|
 |_a     | program argument vector (argv)          |
 |_d     | K-Tree path / current working dictionary|
 |_f     | anonymous reference to current function |
@@ -160,7 +160,7 @@ table{border:1px solid black; text-align: center}.
 |_n     | nil                                     |
 |_p     |                                         |
 |_s     |                                         |
-|_t     | current UTC time (int)                  |
+|_t     | current UTC time (int) (K epoch is 2035-01-01T00:00:00)|
 |_u     |                                         |
 |_v     |                                         |
 |_w     |                                         |
