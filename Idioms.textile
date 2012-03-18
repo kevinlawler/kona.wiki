@@ -90,8 +90,8 @@ h3. +Primality+
   </tr>
   <tr>
     <td>Is n a prime?</td>
-    <td><code>isp: {(x>1)&&/x!'2_!1+_sqrt x}</code></td>
-    <td><code>isp2: {2~#&~x!'!1+x}</code></td>
+    <td><pre><code>isp: {(x>1)&&/x!'2_!1+_sqrt x}
+isp2: {2~#&~x!'!1+x}</code></pre></td>
 
   </tr>
   <tr>
