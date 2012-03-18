@@ -484,3 +484,20 @@ Sorting a list of lists according to length frequency of sublists.
 <pre>
 lfsort: {x@,/f@&lt;f:=#:'x}
 </pre>
+
+
+
+
+<h2>Problem 29 (2.01)</h2>
+Determine whether a given integer number is prime.
+
+<h3>Example</h3>
+<pre>
+  isprime ' 0 1 2 4 5
+0 0 1 0 1
+</pre>
+
+<h3>Solution</h3>
+<pre>
+isprime: {2~#&~x!'!1+x}
+</pre>
