@@ -46,6 +46,10 @@ h3. +Numerical+
     <td><code>(1<){:[x!2;1+3*x;_ x%2]}\</code></td>
   </tr>
   <tr>
+    <td>Collatz sequence ("shorter":http://golf.shinh.org/p.rb?Collatz+Problem#K)</td>
+    <td><code>(1<){_.5*x+(x!2)*2+5*x}\</code></td>
+  </tr>
+  <tr>
     <td>Identity matrix</td>
     <td>
       <table>
