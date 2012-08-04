@@ -45,7 +45,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
     <td>5</td>
     <td>
       Euclid's algorithm:<br />
-      <code>_{x*y%{:[~y;x;_f[y;x!y]]}[x;y]}/1+!20</code>
+      <code>{x*y%{:[y;_f[y]x!y;x]}[x]y}/1+!20</code>
     </td>
     <td>isawdrones</td>
   </tr>
