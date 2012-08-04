@@ -165,12 +165,14 @@ z:#,/$i,`onethousand
     <td>20</td>
     <td>
 <pre>
+<code>
 xx: 1+til 100;
 uc:{[x;y] tO:last[x]+y;aO:tO mod 10;bO:`int$(tO-aO) % 10;(-1_x),aO,bO}/[enlist 0;];
 pp:{[x;y] mO:max count each rO:rO{[x;y] (y#0),x}'til count rO: y */: x;
           uc sum {[x;y] x,(y-count x)#0}[;mO] each rO };
 lst:{[x] {parse x,"i"} each x} each reverse each string each xx
 sum {[x;y] pp[x;y]}/[lst]
+</code>
 </pre>
     </td>
     <td>kuentang</td>
@@ -197,12 +199,13 @@ sum {[x;y] pp[x;y]}/[lst]
   </tr>
   <tr>
     <td>25</td>
-    <td><pre>
+    <td><pre><code>
 xx: 1+til 100;
 uc:{[x;y] tO:last[x]+y;aO:tO mod 10;bO:`int$(tO-aO) % 10;(-1_x),aO,bO}/[enlist 0;];
 plus:{[x;y] mO:max count @/:(x;y) ;m:uc (x,(mO-count x)#0) 
     + (y,(mO-count y)#0);?[0=last m ;-1_m;m]};
 count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;enlist 1)]
+</code>
 </pre></td>
     <td>kuentang</td>
   </tr>
@@ -325,13 +328,14 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
   <tr>
     <td>48</td>
         <td>
-        <code>uc:{[x;y] tO:last[x]+y;aO:tO mod 10;bO:`int$(tO-aO) % 10;(-1_x),aO,bO}/[enlist 0;];</code><br />
-        <code>plus:{[x;y] mO:max count @/:(x;y) ;m:uc (x,(mO-count x)#0) 
-              + (y,(mO-count y)#0);?[0=last m ;-1_m;m]};</code>
-        <code>pp:{[x;y] mO:max count each rO:rO{[x;y] (y#0),x}'til count rO: y */: x;
-    m:uc sum {[x;y] x,(y-count x)#0}[;mO] each rO ; ?[0=last m ;-1_m;m]}; </code>
-        <code>lst:{[x;y] ll:{parse x,"i"} each reverse string y;plus[x;{[x;y]tmp:pp[x;y]; ?[10>=count tmp;tmp;10#tmp] }/[y#enlist ll]]}/[enlist[0];1+til 1000]; </code>
-        <code> reverse 10#last lst</code>
+<pre><code>uc:{[x;y] tO:last[x]+y;aO:tO mod 10;bO:`int$(tO-aO) % 10;(-1_x),aO,bO}/[enlist 0;];
+plus:{[x;y] mO:max count @/:(x;y) ;m:uc (x,(mO-count x)#0) 
++ (y,(mO-count y)#0);?[0=last m ;-1_m;m]};
+pp:{[x;y] mO:max count each rO:rO{[x;y] (y#0),x}'til count rO: y */: x;
+m:uc sum {[x;y] x,(y-count x)#0}[;mO] each rO ; ?[0=last m ;-1_m;m]};
+lst:{[x;y] ll:{parse x,"i"} each reverse string y;
+plus[x;{[x;y]tmp:pp[x;y]; ?[10>=count tmp;tmp;10#tmp] }/[y#enlist ll]]}/[enlist[0];1+til 1000];
+reverse 10#last lst</code></pre>
         </td>
     <td>kuentang</td>
   </tr>
@@ -537,13 +541,14 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
   </tr>
   <tr>
     <td>89</td>
-    <td>A general solution with roman-arabic and arabic-roman number conversion<br><code>r:"IVXLCDM"</code><br>
-<code>i:(!4)#\:0;i:(i,,0 1),(1,/:i),,0 2</code><br>
-<code>ar:{d:10_vs x;,/d{r@(i+y)@x}'|(#d)#2*!4}</code><br>
-<code>d:.+(`$/:r;*\1,6#5 2)</code><br>
-<code>ra:{n:d[`$/:x];+/n*1-2*>':n,0}</code><br>
-<code>answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"  / "M" hack, because ar fails above 4000
-</code><br></td>
+    <td>A general solution with roman-arabic and arabic-roman number conversion<br><pre><code>r:"IVXLCDM"
+i:(!4)#\:0;i:(i,,0 1),(1,/:i),,0 2
+ar:{d:10_vs x;,/d{r@(i+y)@x}'|(#d)#2*!4}
+d:.+(`$/:r;*\1,6#5 2)
+ra:{n:d[`$/:x];+/n*1-2*>':n,0}
+answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"
+/ "M" hack, because ar fails above 4000
+</code></pre></td>
     <td><a href="http://github.com/adamschmideg">adamschmideg</a></td>
   </tr>
   <tr>
