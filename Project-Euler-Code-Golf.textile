@@ -125,7 +125,7 @@ a?|/a:{C:-1 1,(x-2)#0
     <td>15</td>
     <td>
       <table>
-        <tr><td><code>{x{+':0,x,0}/1}[40]@20</code></td></tr>
+        <tr><td><code>(40{1+':x,0}/1)20</code></td></tr>
         <tr><td><code>_*/(-2+4*x)%x:1+!20</code> - implementing formulae \(C_{2n}^n\)</td></tr>
       </table>
     </td>
