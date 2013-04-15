@@ -158,7 +158,7 @@ z:#,/$i,`onethousand
   </tr>
   <tr>
     <td>19</td>
-    <td><code>+/{(&/"01"=-2#$_dj x)&6=x!7}'from+!-((from:_(_jd 19010101))-(_jd 20001231))</code></td>
+    <td><code>+/{(&/"01"=-2#$_dj x)&6=-x!7}'from+!-((from:_(_jd 19010101))-(_jd 20001231))</code></td>
     <td>hakank</td>
   </tr>
   <tr>
