@@ -187,7 +187,7 @@ h3. +Combinatorics+
   </tr>
   <tr>
     <td>Bitstrings of length x</td>
-    <td><code>{+(x#2)_vs!_ 2^x}</code></td>
+    <td><code>{(x#2)_vs!_ 2^x}</code></td>
   </tr>
   <tr>
     <td>Power set</td>
