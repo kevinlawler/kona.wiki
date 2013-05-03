@@ -347,10 +347,6 @@ h3. +Unsorted+
     <td><code>{x g@&1<#:'g:={x@<x}'x}</code></td>
   </tr>
   <tr>
-    <td>Quine</td>
-    <td><code>5:</code><br/>Symetrical<br/><code>::5::</code></td>
-  </tr>
-  <tr>
     <td>Rot 13</td>
     <td><code>{a:+65 97+\:2 13#!26;_ci@[!256;a;:;|a]_ic x}</code></td>
   </tr>
