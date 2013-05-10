@@ -29,6 +29,7 @@ h2. Pages
 | Amend                      |  [[Amend]]            |
 | Random Lines of K          | "gist":https://gist.github.com/5ab0370262068118a854 |
 | Verbs, Functions, Projections | [[Functions]]       |
+| Replicating SQL functionality | [[Replicating SQL functionality]] |
 
 h2. Links
 
