@@ -30,6 +30,7 @@ h2. Pages
 | Random Lines of K          | "gist":https://gist.github.com/5ab0370262068118a854 |
 | Verbs, Functions, Projections | [[Functions]]       |
 | Replicating SQL functionality | [[Replicating SQL functionality]] |
+| shared library             | [[shared library]] |
 
 h2. Links
 
