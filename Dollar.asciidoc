@@ -9,7 +9,7 @@
   $12345   / convert to string if no target domain is specified.
 "12345"
   $`abc
-"12345"
+"abc"
   d[`zzz]:1
 1
   d[`$"zzz"]
