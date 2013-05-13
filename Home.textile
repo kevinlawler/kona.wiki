@@ -114,7 +114,7 @@ h2. Input/Output Verbs
 table{border:1px solid black}.
 |_=.Verb |_=.Monadic                                |_=.Dyadic              |
 |/2. 0:  | read text file.                          | write text file       |
-| read from stdin until EOF (empty symbol).         |                       |
+| read from stdin until EOF (empty symbol).         | write to stdout if first param is an empty symbol ( `0:stuff_to_print )                      |
 | 1:     | read binary file (mmapped)               | write binary file     |
 | 2:     | read binary file (copied to memory)      | dll function call     |
 | 3:     | open handle/close handle                 | asynchronous send     |
