@@ -13,5 +13,5 @@ OSX   - rlwrap ./k
  b:`"<full path>/shared.so" 2: (`myadd,2);
  b[2;3]
 5
-
+Note: the backtick "\`" doesn't show up in wiki page, but they are absolutely essential before the single quote in shared lib path and also before the function name.
 If you are having trouble with loading, try specifying full path of shared library.
