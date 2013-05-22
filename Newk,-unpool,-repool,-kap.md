@@ -1,3 +1,6 @@
+Basics of memory management :
+https://groups.google.com/forum/#!topic/kona-dev/fs5GoSBtF3Y/discussion
+
 Q1. The C memory functions (newK/unpool/repool/kap) are to be called from your C code of functions that you dynamically load into the ./k interpreter.
    Are those *same* functions called by the compiled interpreter code when it interprets interactive K scripts.
 
@@ -34,3 +37,7 @@ A3. It is used to grow a vector of scalar type by adding another vector to it.
    If so, it will reallocate the result vector from a larger lane.
 
    Otherwise, it will just copy the data of vector y into the unused part of the block of the current lane.
+
+
+Advanced memory management issues discussed in #162
+https://github.com/kevinlawler/kona/issues/162
