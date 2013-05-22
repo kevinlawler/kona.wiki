@@ -28,9 +28,9 @@ Q3. what is kap, kapn ?
 
 A3. It is used to grow a vector of scalar type by adding another vector to it.
 
-    - kap (K x, K y) adds vector y to vector x
+    - kap (K* a, V v) adds vector v to vector a
 
-    - kapn(K x, K y, int n) adds n elements of vector y to vector x
+    - kapn(K* a, V v, I n) adds n elements of vector v to vector a
 
    It works by computing checking if the amount of space used by the vector y, when added to the space used by vector x, will exceed the slack in the lane when x was originally allocated.
 
