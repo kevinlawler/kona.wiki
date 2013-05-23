@@ -32,6 +32,7 @@ h2. Pages
 | Replicating SQL functionality | [[Replicating SQL functionality]] |
 | shared library             | [[shared library]] |
 | more Memory management     | [[newK, unpool, repool, kap]] |
+| csv loading                | [[csv loading and dictionary]] |
 
 h2. Links
 
