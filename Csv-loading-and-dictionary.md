@@ -48,7 +48,7 @@ A2. creating a dict needs a vector of symbols (col header h) and list of vectors
   Open question - can table allow you to have heterogenous column where second element would be vector of K pointers????
 
 3. Viewed as a picture, 3 col 4 row dict is:
-
+<pre>
    d (5,3)
      |
      |---------> list element 1: col1 (t=0,n=2)
@@ -65,4 +65,4 @@ A2. creating a dict needs a vector of symbols (col header h) and list of vectors
      |    |
      |    |--> header (t=4, n=1)     `age
      |    |--> values (t=-1, n=4)    (32 25 42 23 )
-  
+  </pre>
