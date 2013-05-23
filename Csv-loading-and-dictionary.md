@@ -6,7 +6,7 @@ A1. The csv loader returns K list Z containing 2 elements :
 
        - c the cols, as a list of vectors of possibly different types, but the same size
 
-   The caller can make a dictionary out of this using operator "!" (also check desc above)
+   The caller can make a dictionary out of this using operator "!" 
 
     d: h!c
 
