@@ -54,7 +54,7 @@ A2. creating a dict needs a vector of symbols (col header h) and list of vectors
      |---------> list element 1: col1 (t=0,n=2)
      |    |
      |    |--> header (t=4, n=1)     `name
-     |    |--> values (t=-4, n=4)    (\`Dent\`Beeblebrox\`Superman\`Prefect)
+     |    |--> values (t=-4, n=4)    ( \`Dent\`Beeblebrox\`Superman\`Prefect)
      |
      |---------> list element 2: col2 (t=0,n=2)
      |    |
