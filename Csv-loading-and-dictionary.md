@@ -1,4 +1,5 @@
 1. what does csv loader return
+
 A. The csv loader returns K list Z containing 2 elements :
        - h the header which is a vector of symbols (i.e. its K type is -4)
        - c the cols, as a list of vectors of possibly different types, but the same size
@@ -6,6 +7,7 @@ A. The csv loader returns K list Z containing 2 elements :
     d: h!c
 
 2. how do I create a dict and what type is it
+
 A. creating a dict needs a vector of symbols (col header h) and list of vectors (the column data)
     h: `name`elo`age								  / vector of 3 col headers
     c: (`Dent`Beeblebrox`Superman`Prefect;  1100 1600 3000 1800;  32 35 42 23)    / list of 3 vectors, each size 4
@@ -26,6 +28,7 @@ A. creating a dict needs a vector of symbols (col header h) and list of vectors 
   Open question - can table allow you to have heterogenous column where second element would be vector of K pointers????
 
 3. Viewed as a picture, 3 col 4 row dict is:
+
    d (5,3)
      |
      |---------> list element 1: col1 (t=0,n=2)
