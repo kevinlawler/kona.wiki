@@ -97,7 +97,7 @@ table{border:1px solid black}.
 | ,      | [[enlist|Enlist]] | join         |||
 | #      | [[count|Count]] | [[take_reshape|Take-reshape]] |||
 | $      | [[format|Format]]        | [[dollar]]   |||
-| .      | dot/monadic/[[make/unmake|https://github.com/kevinlawler/kona/wiki/Dictionaries]  | dot index    |  [[amend]]/trap   |   [[amend]]      |
+| .      | dot/monadic/[[make/unmake|Dictionaries]  | dot index    |  [[amend]]/trap   |   [[amend]]      |
 | :      | colon/monadic | colon/dyadic |||
 
 h2. Adverbs
