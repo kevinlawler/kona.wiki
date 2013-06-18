@@ -9,6 +9,18 @@
 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14
 </pre>
 
+<code>!x x:int_vector</code> is odometer.
+
+<pre>
+  !2 3
+(0 0
+ 0 1
+ 0 2
+ 1 0
+ 1 1
+ 1 2)
+</pre>
+
 <code>!x x:char</code> enumerates the _files_ in the directory x: the output from "ls (x)".
 
 <pre>
