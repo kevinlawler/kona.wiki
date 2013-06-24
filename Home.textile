@@ -23,6 +23,7 @@ h2. Pages
 | Dictionaries:              | [[Dictionaries]]      |
 | Strings:                   | [[Strings]]           |
 | Data and Execution:        | [[Data and Execution]]|
+| Primitive Operations       | [[Primitive Operations]]|
 | C Reference                | [[C Reference]]       |
 | Examples                   | [[Examples]]          |
 | Memory Management          | "Memory Management":https://groups.google.com/d/topic/kona-dev/fs5GoSBtF3Y/discussion |
