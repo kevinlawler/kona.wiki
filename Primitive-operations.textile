@@ -1,6 +1,7 @@
 <pre>
 <code>
 //Older version with modulo, GCC vectors, no macro expansion, for reference
+//Modulo is very slow but easily handles differing sizes in {atom, vector} X {atom, vector}
 
 typedef I veci __attribute__ ((vector_size (16)));
 
