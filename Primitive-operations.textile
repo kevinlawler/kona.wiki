@@ -32,7 +32,7 @@ K plus(K a, K b) //compare plus() to times() or minus()
 }
 
 
-//Newer version without modulo, without GCC vectors
+//Newer version without modulo, without GCC vectors. Macros are used to simplify replacing modulo.
 //Macro expanded: gcc -x c -E - < va.c
 K plus(K a, K b)
 {
