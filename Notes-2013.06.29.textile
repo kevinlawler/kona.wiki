@@ -1,4 +1,4 @@
-See: https://github.com/kevinlawler/kona/wiki/Primitive-operations
+See: [[Primitive Operations]]
 
 <pre>
 <code>
