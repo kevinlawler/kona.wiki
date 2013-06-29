@@ -1,3 +1,5 @@
+See: https://github.com/kevinlawler/kona/wiki/Primitive-operations
+
 <pre>
 <code>
 Register Machine
