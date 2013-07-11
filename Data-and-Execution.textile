@@ -16,7 +16,7 @@ h3. Type 7
 Verbs, functions, and other executable forms of data are stored with type 7. All type 7's have the same fixed size, TYPE_SEVEN_SIZE. The **n** field is instead used to store the subtype. The type 7 array is a series of void pointers to the following elements. 
 
 ```c
-enum TYPE_SEVEN_MEMBERS {CONTEXT,CODE,LOCALS,PARAMS,CONJ,TYPE_SEVEN_SIZE};
+enum TYPE_SEVEN_MEMBERS {CONTEXT,DEPTH,CODE,LOCALS,PARAMS,CONJ,CACHE_WD,CACHE_TREE,TYPE_SEVEN_SIZE};
 ```
 
 table{border:1px solid black}.
