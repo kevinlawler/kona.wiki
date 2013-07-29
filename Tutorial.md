@@ -55,7 +55,7 @@ It is very easy to reverse a vector:
  9 8 7 6 5 4 3 2 1 0
 ```
 
-As you can see, the first command was `!10` and it created 10 integers. Then it was reversed by a vertical line. There are a lot of one-symbol vector modification commands. I'll some of the simplest ones.
+As you can see, the first command was `!10` and it created 10 integers. Then it was reversed by a vertical line. There are a lot of one-symbol vector modification commands. I'll show you some of the simplest ones.
 
 Minus sign ("negate"):
 
