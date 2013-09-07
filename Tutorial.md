@@ -125,21 +125,43 @@ The four basic arithmetic operations work also with vectors. Let's examine all t
  4 4 3
    1 2 3 + !3
  1 3 5
-   !3 + !3
- domain error
+   !3 + !2
+ (0 0
+  0 1
+  0 2
+  0 3
+  1 0
+  1 1
+  1 2
+  1 3
+  2 0
+  2 1
+  2 2
+  2 3)
    (!3) + !3
  0 2 4
 ```
 
-As you can see, expressions may be (and must sometimes be) wrapped in parentheses. Why did an error occur? Remember, [right to left](Data-and-Execution):
+As you can see, expressions may be (and must sometimes be) wrapped in parentheses. Remember, [right to left](Data-and-Execution):
 
 ```
-   !3			/ generate a list
- 0 1 2
-   3 + 0 1 2		/ simple addition
- 3 4 5
-   ! 3 4 5		/ but we cannot enumerate a vector!
- domain error
+   !2			/ generate a list
+ 0 1
+   3 + 0 1		/ simple addition
+ 3 4
+   ! 3 4		/ enumerate a vector!
+ (0 0			/ result is a vector of permutations of the numbers in the original
+  0 1
+  0 2
+  0 3
+  1 0
+  1 1
+  1 2
+  1 3
+  2 0
+  2 1
+  2 2
+  2 3)
 ```
 
 ### Summary
