@@ -82,7 +82,7 @@ Logic is really simple - >1 True, 0 False.
    3 * 3
  9
    9 % 4 / huh, that's division!
- 2.25
+ 2
    1 - 3
  -2
 ```
