@@ -6,7 +6,7 @@ If you want to contribute but need help choosing something to work on there is a
 
 h2. Questions about Kona
 
-If you do not find the information you are looking for about Kona on the web, one great place to ask is on either our Kona User or Kona Project Developer list (see below). These are open discussion lists without topic restrictions.
+If you do not find the information you are looking for about Kona on the web, two great places to ask are on either our Kona User or Kona Project Developer list (see below). These are open discussion lists without topic restrictions.
 
 Please do not cold email individual maintainers with questions that would be suitable for the discussion list. All the maintainers will see your question on the discussion lists. The discussion list may also give you more and faster information by giving more people a chance to answer. Answering questions on the mailing list also lets us keep an archive to refer to people with similar questions in the future.
  
