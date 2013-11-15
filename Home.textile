@@ -4,6 +4,12 @@ You can add anything you want to the wiki. Don't worry about making it publicati
 
 If you want to contribute but need help choosing something to work on there is always the "issue list":https://github.com/kevinlawler/kona/issues which is full of things that need improvement. Anyone may work on issues from the list.
 
+h2. Questions about Kona
+
+If you do not find the information you are looking for about Kona on the web, one great places to ask is on either our Kona User or Kona Project Developer list (see below). These are open discussion lists without topic restrictions.
+
+Please do not cold email individual maintainers with questions that would be suitable for the discussion list. All the maintainers will see your question on the discussion lists. The discussion list may also give you more and faster information by giving more people a chance to answer. Answering questions on the mailing list also lets us keep an archive to refer to people with similar questions in the future.
+ 
 h2. Discussion Lists
 
 There are two discussion lists: kona-dev and kona-user. The dev/user divide is designed to split discussion between development on K and development with K.
