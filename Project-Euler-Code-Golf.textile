@@ -236,7 +236,7 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
   </tr>
   <tr>
     <td>31</td>
-    <td><pre><code>s:{+/{(y _ x),y#0}[x]'y*!:_ceil(#x)%y+0.0}
+    <td><pre><code>s:{+/{(y _ x),y#0}[x]'y*!_ceil(#x)%y+0.0}
 e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
     <td>paul7</td>
   </tr>
