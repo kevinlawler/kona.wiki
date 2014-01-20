@@ -79,6 +79,12 @@ Applying a function using over on an empty list returns the identity element of 
 1
 </pre>
 
+In the case of <code>x f/ y</code> the <code>x</code> is the initial value, i.e.:
+
+<pre>
+  2+/!6
+17
+</pre>
 
 <h2>Over (General)</h2>
 f/[x0;x1;x1;...;xn] or {x+y+z}/[a;b;c] or {[a;b;c;d] ...}/[e;f;g;h]
