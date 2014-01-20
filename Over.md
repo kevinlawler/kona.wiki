@@ -79,7 +79,7 @@ Applying a function using over on an empty list returns the identity element of 
 1
 </pre>
 
-In the case of <code>x f/ y</code> the <code>x</code> is the initial value, i.e.:
+In the case of <code>x f/y</code> the <code>x</code> is the initial value, i.e.:
 
 <pre>
   2+/!6
