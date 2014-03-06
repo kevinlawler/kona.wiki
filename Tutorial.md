@@ -73,7 +73,10 @@ Invert logically:
  0 0 1 0 0 0 1 1 1 0
 ```
 
-Logic is really simple - >1 True, 0 False.
+For integers x, the logic is:  
+*  ~x returns 0 when x is non-zero
+*  ~x returns 1 when x is zero
+
 ### 4. Arithmetic
 
 ```
