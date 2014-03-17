@@ -61,6 +61,7 @@ h2. Links
 "FinnAPL Idioms":http://kx.com/technical/contribs/eugene/kidioms.html
 "kdb faq on thalesians":http://www.thalesians.com/finance/index.php/Knowledge_Base/Databases/Kdb
 "Q for Mortals Book on Amazon":http://www.amazon.com/Q-Mortals-Tutorial-Programming/dp/1434829014/
+"Bulgarian Academy of Sciences":http://www.math.bas.bg/bantchev/place/k.html
 
 h2. Screencasts
 
