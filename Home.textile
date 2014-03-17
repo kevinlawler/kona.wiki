@@ -65,7 +65,7 @@ h2. Links
 "K User Manual":http://web.archive.org/web/20041022042401/http://www.kx.com/technical/documents/kusrlite.pdf
 "K Reference Manual":http://web.archive.org/web/20050504070651/http://www.kx.com/technical/documents/kreflite.pdf
 "A+":http://www.aplusdev.org/
-"J language":http://jsoftware.com/
+"J":http://jsoftware.com/
 
 h2. Screencasts
 
