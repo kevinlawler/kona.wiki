@@ -66,10 +66,6 @@ h2. Links
 "K Reference Manual":http://web.archive.org/web/20050504070651/http://www.kx.com/technical/documents/kreflite.pdf
 "A+":http://www.aplusdev.org/
 "J":http://jsoftware.com/
-"Evaluation version of k2.8 for Linux":"www.cs.nyu.edu/cs/faculty/shasha/papers/klinux"
-"Evaluation version of k2.8 for Windows (.exe)":"http://cs.nyu.edu/cs/faculty/shasha/papers/k.exe"
-"Evaluation version of k2.8 for Windows (.dll)":"http://cs.nyu.edu/cs/faculty/shasha/papers/k20.dll"
-"Evaluation version of k2.8 (db.kr)":"http://cs.nyu.edu/cs/faculty/shasha/papers/db.kr"
 
 h2. Screencasts
 
