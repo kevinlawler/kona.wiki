@@ -3,8 +3,16 @@ The files d.h and d.c can help with building sample shared library
 Linux users need to build an additional target k_dyn and use ./k_dyn for loading shared libs.
 OSX users can use ./k
 
-sample command to build the shared lib
->gcc -fPIC -shared d.c -o shared.so
+sample commands :
+
+For `so` on OSX try
+
+`gcc -m64 -flat_namespace -undefined suppress -shared d.c  -o shared.so`
+
+For `dylib` on OSX try
+
+`gcc -m64 -flat_namespace -undefined suppress -dynamiclib file.c -o`
+file.dylib 
 
 invoke the k shell
 Linux - rlwrap ./k_dyn
