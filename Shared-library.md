@@ -11,8 +11,7 @@ For `so` on OSX try
 
 For `dylib` on OSX try
 
-`gcc -m64 -flat_namespace -undefined suppress -dynamiclib file.c -o`
-file.dylib 
+`gcc -m64 -flat_namespace -undefined suppress -dynamiclib file.c -o file.dylib`
 
 invoke the k shell
 Linux - rlwrap ./k_dyn
