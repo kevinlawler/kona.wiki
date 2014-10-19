@@ -1,4 +1,5 @@
 A quick and very basic tour of Kona.
+(The User and Reference Manuals for K 2.0 from Kx Systems are at "Links" on the wiki.)
 
 ### 1. Vector
 Write some numbers in a row and you create a vector
