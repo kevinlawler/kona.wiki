@@ -61,8 +61,8 @@ h2. Links
 "FinnAPL Idioms":http://kx.com/technical/contribs/eugene/kidioms.html
 "kdb faq on thalesians":http://www.thalesians.com/finance/index.php/Knowledge_Base/Databases/Kdb
 "Q for Mortals Book on Amazon":http://www.amazon.com/Q-Mortals-Tutorial-Programming/dp/1434829014/
-"K User Manual":http://web.archive.org/web/20041022042401/http://www.kx.com/technical/documents/kusrlite.pdf
-"K Reference Manual":http://web.archive.org/web/20050504070651/http://www.kx.com/technical/documents/kreflite.pdf
+"K 2.0 User Manual":http://web.archive.org/web/20041022042401/http://www.kx.com/technical/documents/kusrlite.pdf
+"K 2.0 Reference Manual":http://web.archive.org/web/20050504070651/http://www.kx.com/technical/documents/kreflite.pdf
 "A+":http://www.aplusdev.org/
 "J":http://jsoftware.com/
 
