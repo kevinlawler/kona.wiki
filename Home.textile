@@ -65,6 +65,7 @@ h2. Links
 "K 2.0 Reference Manual":http://web.archive.org/web/20050504070651/http://www.kx.com/technical/documents/kreflite.pdf
 "A+":http://www.aplusdev.org/
 "J":http://jsoftware.com/
+"kOS":http://archive.vector.org.uk/art10501320
 
 h2. Screencasts
 
