@@ -2,7 +2,7 @@ Given a boolean matrix, identify regions which are orthogonally connected.
 
 	col:  {x*(^x)#1+!*/^x}                   / give each 1 a unique id
 	ab:   {e:{(0,)'x};+(e(+e x))}            / add a border of zeroes
-	rb:   {x 1+!:'-1+^x}                     / remove the border of zeroes
+	rb:   {(1_)'1_ x}                        / remove the border of zeroes
 	adj:  {(,x),(-1 1!'\:x),(-1 1)!\:x}      / adjacent cells
 	mrg:  {(~~x)*|/adj x}                    / merge neighboring ids
 	rc:   {l:0,,/x;g:=l;l[g]:!#g;(^x)#1_ l}  / renumber ids in order of appearance
@@ -110,7 +110,7 @@ Finding a cell's neighbors can be accomplished by rolling the original matrix ve
 	
 	  ab: {e:{(0,)'x};+(e(+e x))}
 
-While we're at it, let's write the corresponding procedure to remove this padding. Again, there are many ways to go about this. A simple way is to perform matrix compression by creating lists of the indices of the rows and columns we want to retain from the original matrix. These lists should start at one and have magnitudes one less than the shape of the matrix.
+While we're at it, let's write the corresponding procedure to remove this padding. Again, there are many ways to go about this. One way is to perform matrix compression by creating lists of the indices of the rows and columns we want to retain from the original matrix. These lists should start at one and have magnitudes one less than the shape of the matrix.
 
 	  t
 	(0 0 0 0
@@ -140,6 +140,34 @@ While we're at it, let's write the corresponding procedure to remove this paddin
 	 5 5 5)
 	
 	  rb: {x 1+!:'-1+^x}
+
+A simpler approach is to use the drop operator, first on the entire matrix to remove the first row and then to each element of the matrix to remove the first column.
+
+	  t
+	(0 0 0 0
+	 0 5 5 5
+	 0 5 5 5
+	 0 5 5 5
+	 0 5 5 5)
+	
+	  1_ t
+	(0 5 5 5
+	 0 5 5 5
+	 0 5 5 5
+	 0 5 5 5)
+	
+	  (1_)'t
+	(0 0 0
+	 5 5 5
+	 5 5 5
+	 5 5 5
+	 5 5 5)
+	
+	  (1_)'1_ t
+	(5 5 5
+	 5 5 5
+	 5 5 5
+	 5 5 5)
 
 Finding the neighbors of each color is straightforward. Create a list of vertically shifted matrices, horizontally shifted matrices and the original matrix. Simple modifications to this routine could include diagonal neighbors if desired.
 
