@@ -5,7 +5,7 @@ Given a boolean matrix, identify regions which are orthogonally connected.
 	rb:   {(1_)'1_ x}                        / remove the border of zeroes
 	adj:  {(,x),(-1 1!'\:x),(-1 1)!\:x}      / adjacent cells
 	mrg:  {(~~x)*|/adj x}                    / merge neighboring ids
-	rc:   {l:0,,/x;g:=l;l[g]:!#g;(^x)#1_ l}  / renumber ids in order of appearance
+	rc:   {l:0,,/x;g:=l;l[g]:!#g;(^x)#1_ l}  / renumber ids sequentially
 	isl:  {rc rb(mrg/col ab x)}              / find islands
 
 For example,
@@ -77,7 +77,7 @@ To assign colors to nonzero cells, we reshape an enumeration to match the matrix
 
 Finding a cell's neighbors can be accomplished by rolling the original matrix vertically and horizontally. To ensure that this process does not count opposing edges as neighbors we will first pad the grid with a row and column of 0. There are a number of ways to do this. One approach is catenating 0 onto each row, and doing this twice, flipping the matrix each time.
 
-		  3 2#!6
+	  4 3#5
 	(5 5 5
 	 5 5 5
 	 5 5 5
