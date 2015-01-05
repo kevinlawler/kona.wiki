@@ -189,8 +189,10 @@ sum {[x;y] pp[x;y]}/[lst]
   </tr>
   <tr>
     <td>23</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>l:28123;n:l#1 / (l)imit, (n)ot sum of abundant
+{n[x@&l>x]:0}'a+/:a:1_&{x<+/{?1,d,x%d:c@&~x!'c:1+1_!_sqrt x} x}'!l / (a)bundant
++/&n</code></td>
+    <td>inrick</td>
   </tr>
   <tr>
     <td>24</td>
