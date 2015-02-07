@@ -2,6 +2,16 @@ h2. Idioms
 
 Anyone may add idioms to the list.
 
+h3. +Basic+
+
+<table>
+  <tr>
+    <td>Swap Variable Values</td>
+    <td><code>x[2 5]:x[5 2]</code></td>
+  </tr>
+</table>
+
+
 h3. +Numerical+
 
 <table>
