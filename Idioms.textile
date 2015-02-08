@@ -11,6 +11,10 @@ h3. +Basic+
         <code>p:2 5; x[p]:x@|p</code>
     </td>
   </tr>
+  <tr>
+    <td>Coerce Atom or Array to Array</td>
+    <td><code>(),x</code></td>
+  </tr>
 </table>
 
 
