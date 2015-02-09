@@ -12,7 +12,7 @@ h3. +Basic+
     </td>
   </tr>
   <tr>
-    <td>Coerce Atom or Array to Array</td>
+    <td>Coerce Array</td>
     <td><code>(),x</code></td>
   </tr>
 </table>
