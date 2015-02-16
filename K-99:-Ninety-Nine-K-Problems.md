@@ -193,6 +193,7 @@ Decode a run-length encoded list.
 <h3>Solution</h3>
 <pre>
 decodemod: ,/{:[2=#x;(*x)#x@1;x]}'
+decodemod2: ,/{:[@x;x;#/x]}'
 </pre>
 
 <h2>Problem 13</h2>
