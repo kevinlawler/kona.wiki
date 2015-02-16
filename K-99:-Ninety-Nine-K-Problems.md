@@ -141,7 +141,6 @@ Pack consecutive duplicates of list elements into sublists.
 <h3>Solution</h3>
 <pre>
 pack: {(&1,~=':x)_ x}
-pack2: {x@=x}    / = is built-in "group" operator
 </pre>
 
 <h2>Problem 10</h2>
