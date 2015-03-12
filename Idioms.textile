@@ -91,6 +91,23 @@ h3. +Numerical+
     <td>Log base n</td>
     <td><code>logn: {(_log x)%_log y}</code></td>
   </tr>
+  <tr>
+    <td>Vector Dot Product</td>
+    <td>
+      <table>
+        <tr><td><code>_dot</code></td></tr>
+        <tr><td><code>dot: {+/x*y}</code></td></tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td>3-Vector Cross Product</td>
+    <td><code>cross: {m:{*/x@'y}[(x;y)];{m[x]-m[|x]}'(1 2;2 0;0 1)}</code></td>
+  </tr>
+  <tr>
+    <td>Unit Vector</td>
+    <td><code>unit: {x%\:_sqrt x _dot x}</code></td>
+  </tr>
 </table>
 
 h3. +Primality+
