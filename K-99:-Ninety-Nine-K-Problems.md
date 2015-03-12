@@ -501,3 +501,126 @@ Determine whether a given integer number is prime.
 <pre>
 isprime: {2~#&~x!'!1+x}
 </pre>
+
+<h2>Problem 30 (2.02) (incomplete)</h2>
+Determine the prime factors of a given positive integer.
+
+<h3>Example</h3>
+<pre>
+  primefactors 315
+3 3 5 7
+</pre>
+
+<h3>Solution</h3>
+<pre>
+(incomplete)
+</pre>
+
+<h2>Problem 31 (2.03) (incomplete)</h2>
+Construct a list containing the prime factors and their multiplicity.
+
+<h3>Example</h3>
+<pre>
+  primefactorsm 315
+(3 2
+ 5 1
+ 7 1)
+</pre>
+
+<h3>Solution</h3>
+<pre>
+(incomplete)
+</pre>
+
+<h2>Problem 32 (2.04) (incomplete)</h2>
+Given a range of integers by its lower and upper limit, construct a list of all prime numbers in that range.
+
+<h3>Example</h3>
+<pre>
+  primes[2;25]
+2 3 5 7 11 13 17 19 23
+</pre>
+
+<h3>Solution</h3>
+<pre>
+(incomplete)
+</pre>
+
+<h2>Problem 33 (2.05) (incomplete)</h2>
+Goldbach's conjecture says that every positive even number greater than 2 is the sum of two prime numbers. Example: 28 = 5 + 23. It is one of the most famous facts in number theory that has not been proved to be correct in the general case. Find the two prime numbers that sum up to a given even integer.
+
+<h3>Example</h3>
+<pre>
+  goldbach 28
+5 23
+</pre>
+
+<h3>Solution</h3>
+<pre>
+(incomplete)
+</pre>
+
+<h2>Problem 34 (2.06) (incomplete)</h2>
+Given a range of integers by its lower and upper limit, print a list of all even numbers and their Goldbach composition.
+
+<h3>Example</h3>
+<pre>
+  goldbachc[9;20]
+(10 3 7
+ 12 5 7
+ 14 3 11
+ 16 3 13
+ 18 5 13
+ 20 3 17)
+</pre>
+
+<h3>Solution</h3>
+<pre>
+(incomplete)
+</pre>
+
+<h2>Problem 35 (2.07)</h2>
+Determine the greatest common divisor of two positive integer numbers.
+
+<h3>Example</h3>
+<pre>
+  gcd[36;63]
+9
+</pre>
+
+<h3>Solution</h3>
+<pre>
+gcd: {:[y;_f[y;x!y];x]}
+</pre>
+
+<h2>Problem 36 (2.08)</h2>
+Determine whether two positive integer numbers are coprime.
+Two numbers are coprime if their greatest common divisor equals 1.
+
+<h3>Example</h3>
+<pre>
+  coprime[35;64]
+1
+  coprime[35;63]
+0
+</pre>
+
+<h3>Solution</h3>
+<pre>
+coprime: {1=gcd[x;y]}
+</pre>
+
+<h2>Problem 37 (2.09)</h2>
+Calculate Euler's totient function phi(m).
+Euler's so-called totient function phi(m) is defined as the number of positive integers r (1 <= r < m) that are coprime to m.
+
+<h3>Example</h3>
+<pre>
+  phi 10
+4
+</pre>
+
+<h3>Solution</h3>
+<pre>
+phi: {+/coprime[x]'!x}
+</pre>
