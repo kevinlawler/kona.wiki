@@ -624,3 +624,33 @@ Euler's so-called totient function phi(m) is defined as the number of positive i
 <pre>
 phi: {+/coprime[x]'!x}
 </pre>
+
+<h2>Problem 38 (2.10)</h2>
+Calculate Euler's totient function phi(m)(2).
+If the list of the prime factors of a number m is known in the form of problem 2.03 then the function phi(m) can be efficiently calculated as follows: Let [[m1,p1],[m2,p2],[m3,p3],...] be the list of prime factors (and their multiplicities) of a given number m. Then phi(m) can be calculated with the following formula:
+
+<pre>
+phi(m) = (p1 - 1) * p1^(m1 - 1) * (p2 - 1) * p2^(m2 - 1) * (p3 - 1) * p3^(m3 - 1) * ...
+</pre>
+
+<h3>Example</h3>
+<pre>
+  phi2 10
+4
+</pre>
+
+<h3>Solution</h3>
+<pre>
+phi2: {*/{(y-1)*y^x-1}.'multiplicity x};
+</pre>
+
+<h2>Problem 39 (2.11)</h2>
+Compare the two methods of calculating Euler's totient function.
+
+<h3>Example</h3>
+<pre>
+  \t phi 10090
+806
+  \t phi2 10090
+7
+</pre>
