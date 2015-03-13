@@ -502,7 +502,7 @@ Determine whether a given integer number is prime.
 isprime: {2~#&~x!'!1+x}
 </pre>
 
-<h2>Problem 30 (2.02) (incomplete)</h2>
+<h2>Problem 30 (2.02)</h2>
 Determine the prime factors of a given positive integer.
 
 <h3>Example</h3>
@@ -513,26 +513,26 @@ Determine the prime factors of a given positive integer.
 
 <h3>Solution</h3>
 <pre>
-(incomplete)
+primefactors: {{y%x}':({x>1}{x%*{1_ &~(x!)'!1+x}x}\x)}
 </pre>
 
-<h2>Problem 31 (2.03) (incomplete)</h2>
+<h2>Problem 31 (2.03)</h2>
 Construct a list containing the prime factors and their multiplicity.
 
 <h3>Example</h3>
 <pre>
-  primefactorsm 315
-(3 2
- 5 1
- 7 1)
+  multiplicity 315
+(2 3
+ 1 5
+ 1 7)
 </pre>
 
 <h3>Solution</h3>
 <pre>
-(incomplete)
+multiplicity: {encode primefactors x}
 </pre>
 
-<h2>Problem 32 (2.04) (incomplete)</h2>
+<h2>Problem 32 (2.04)</h2>
 Given a range of integers by its lower and upper limit, construct a list of all prime numbers in that range.
 
 <h3>Example</h3>
@@ -543,7 +543,7 @@ Given a range of integers by its lower and upper limit, construct a list of all 
 
 <h3>Solution</h3>
 <pre>
-(incomplete)
+primes: {x+&isprime'x+!1+y-x}
 </pre>
 
 <h2>Problem 33 (2.05) (incomplete)</h2>
