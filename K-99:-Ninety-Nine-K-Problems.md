@@ -546,7 +546,7 @@ Given a range of integers by its lower and upper limit, construct a list of all 
 primes: {x+&isprime'x+!1+y-x}
 </pre>
 
-<h2>Problem 33 (2.05) (incomplete)</h2>
+<h2>Problem 33 (2.05)</h2>
 Goldbach's conjecture says that every positive even number greater than 2 is the sum of two prime numbers. Example: 28 = 5 + 23. It is one of the most famous facts in number theory that has not been proved to be correct in the general case. Find the two prime numbers that sum up to a given even integer.
 
 <h3>Example</h3>
@@ -557,10 +557,11 @@ Goldbach's conjecture says that every positive even number greater than 2 is the
 
 <h3>Solution</h3>
 <pre>
-(incomplete)
+ppairs:   {,/t,/:\:t:primes[2;x]}
+goldbach: {*t@&{x=+/y}[x]'t:ppairs[x]}
 </pre>
 
-<h2>Problem 34 (2.06) (incomplete)</h2>
+<h2>Problem 34 (2.06)</h2>
 Given a range of integers by its lower and upper limit, print a list of all even numbers and their Goldbach composition.
 
 <h3>Example</h3>
@@ -576,7 +577,8 @@ Given a range of integers by its lower and upper limit, print a list of all even
 
 <h3>Solution</h3>
 <pre>
-(incomplete)
+evens:     {2*((x+1)%2)+!(1+y-x)%2}
+goldbachc: {{x,goldbach x}'evens[x;y]}
 </pre>
 
 <h2>Problem 35 (2.07)</h2>
