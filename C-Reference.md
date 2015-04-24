@@ -252,12 +252,10 @@ For the macros DO2 and DO3 the variable <code>i</code> is replaced by <code>j</c
     <td><code>struct k0 *k[1]</code></td>
     <td>Pointer to object's data. It is array to allow<br/>"bracket" indexing, like here:<br/>
 
-```
-K z=newK(0,3); U(z)
+<code>K z=newK(0,3); U(z)
 kK(z)[0]=Ki(10);
 kK(z)[1]=Kf(1.1);
-kK(z)[2]=_n();
-```
+kK(z)[2]=_n();</code>
 
 </td>
   </tr>
