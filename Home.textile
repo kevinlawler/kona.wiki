@@ -35,7 +35,6 @@ h2. Pages
 | Memory Management          | "Memory Management":https://groups.google.com/d/topic/kona-dev/fs5GoSBtF3Y/discussion |
 | Amend                      |  [[Amend]]            |
 | Random Lines of K          | "gist":https://gist.github.com/5ab0370262068118a854 |
-| Verbs, Functions, Projections | [[Functions]]       |
 | Replicating SQL functionality | [[Replicating SQL functionality]] |
 | shared library             | [[shared library]] |
 | more Memory management     | [[newK, unpool, repool, kap]] |
