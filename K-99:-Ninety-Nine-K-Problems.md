@@ -359,6 +359,7 @@ Create a list containing all integers within a given range.
 <h3>Solution</h3>
 <pre>
 range: {x+:[0>y-x;-1;1]*!1+_abs y-x}
+range: {:[x>y;|y+!x-y-1;x+!y-x-1]}
 </pre>
 
 <h2>Problem 23</h2>
