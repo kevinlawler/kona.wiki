@@ -267,7 +267,7 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
     <td>
       <code>+/&{&/{y~|y:x _vs y}'[2 10;x]}'!1e6</code><br />
       Faster:<br />
-      <code>p:{&{x~|x}'x@y};+/n@p[2_vs]n:p[$:;!1e6]</code>
+      <code>p:{&{x~|x}'x@y};+/n@p[2_vsx]n:p[$:;!1e6]</code>
     </td>
     <td>Kevin</td>
   </tr>
