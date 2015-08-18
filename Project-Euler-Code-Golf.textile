@@ -29,7 +29,9 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>3</td>
-    <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!1+_sqrt x})600851475143</td>
+    <td><code>|/d@&&/'2_'f'd:&~(f:{x!'!1+_sqrt x})600851475143</code><br />
+    Works for this case, but not in general.  Returns 3 for largest factor of 15.<br />
+    </td>
     <td>isawdrones</td>
   </tr>
   <tr>
