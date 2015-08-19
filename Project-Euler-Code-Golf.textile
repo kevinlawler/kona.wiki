@@ -48,7 +48,9 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
     <td>
       Euclid's algorithm:<br />
       <code>{x*y%{:[y;_f[y]x!y;x]}[x]y}/1+!20</code><br />
-      This solution works in Kona, but not in k2.8 or k3.2<bf />
+      Above solution works in Kona, but not in k2.8 or k3.2<br />
+      <code>{x*y%{:[_ y;_f[y]x!y;x]}[x]y}/1+!20</code><br />
+      This solution works in Kona, k2.8 and k3.2<bf />
     </td>
     <td>isawdrones</td>
   </tr>
