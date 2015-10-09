@@ -207,6 +207,10 @@ h3. +Combinatorics+
     <td><code>{{={x[y]@<x[y]}[x]'!#x}(x\'!#x)}</code></td>
   </tr>
   <tr>
+    <td>All permutations of <code>x</code> with the length <code>y</code></td>
+    <td><code>permlen:{x@v@&((y;1)~^=:)'v:!y##x}</code></td>
+  </tr>
+  <tr>
     <td>Combinations, k out of n elements</td>
     <td><code>{{x@<x}@&:'k(?,/(1!)\'r,')/,(r:k=y)=&x-k:y&x-y}</code></td>
   </tr>
