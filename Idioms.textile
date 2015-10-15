@@ -309,6 +309,12 @@ h3. +Sorting+
      </td>
   </tr>
   <tr>
+    <td>Non-unique elements</td>
+    <td>
+      <code>{x@&1<#:'=x}</code><br/>
+     </td>
+  </tr>
+  <tr>
     <td>Quicksort</td>
     <td><code>{f:*x@1?#x;:[0=#x;x;,/(_f x@&x<f;x@&x=f;_f x@&x>f)]}</code></td>
   </tr>
