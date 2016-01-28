@@ -62,6 +62,7 @@ h2. Links
 "Q for Mortals Book on Amazon":http://www.amazon.com/Q-Mortals-Tutorial-Programming/dp/1434829014/
 "K 2.0 User Manual":http://web.archive.org/web/20041022042401/http://www.kx.com/technical/documents/kusrlite.pdf
 "K 2.0 Reference Manual":http://web.archive.org/web/20050504070651/http://www.kx.com/technical/documents/kreflite.pdf
+"K 2.0 C-K Interface Manual":http://web.archive.org/web/20060214100753/http://www.kx.com/technical/documents/cki.pdf
 "A+":http://www.aplusdev.org/
 "J":http://jsoftware.com/
 "kOS":http://archive.vector.org.uk/art10501320
