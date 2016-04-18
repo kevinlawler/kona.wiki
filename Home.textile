@@ -136,7 +136,7 @@ table{border:1px solid black}.
 | 5:     | printed representation                   | append to binary file |
 | 6:     | read raw byte string                     | write raw byte string |
 
-h2. Control Flow
+h2. Control Flow / Conditionals
 
 table{border:1px solid black}.
 |_=.Name |_=.Use                                                          |_=.Example                              |
