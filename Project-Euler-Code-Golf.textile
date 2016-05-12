@@ -264,11 +264,11 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
   </tr>
   <tr>
     <td>35</td>
-    <td><code>
-      p:{&/ 2_ x!' !1+_ _sqrt x} <br/>
-      q:{*/ p' 0$(1!)\ $x} <br/>
-      #2_ v@&q' v:!1000000
-    </code></td>
+    <td>
+      <code>p:{&/ 2_ x!' !1+_ _sqrt x} </code> <br/>
+      <code>q:{*/ p' 0$(1!)\ $x} </code> <br/>
+      <code>#2_ v@&q' v:!1000000 </code>
+    </td>
     <td>?</td>
   </tr>
   <tr>
