@@ -255,13 +255,15 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
   <tr>
     <td>33</td>
     <td>
-      <code>f:{x@&~|/'x=\:y}</code>
-      <code>g:{0$(f[$x;$y];f[$y;$x])}</code></br>
-      <code>check:{(1=&/#:'$a)&(b<1)&(b:x%y)=%/a:g[x;y]}</code></br>
-      <code>combos:{,/x,/:\:x}</code></br>
-      <code>v:a@&~0=(a:10+!90)!10</code></br>
-      <code>g .' a@&check .' a:combos[v]</code></br>
-      <code>/do the remaining simplification by hand</code>
+      <pre><code>
+        f:{x@&~|/'x=\:y}
+        g:{0$(f[$x;$y];f[$y;$x])}
+        check:{(1=&/#:'$a)&(b<1)&(b:x%y)=%/a:g[x;y]}
+        combos:{,/x,/:\:x}
+        v:a@&~0=(a:10+!90)!10
+        g .' a@&check .' a:combos[v]
+        /do the remaining simplification by hand
+      </pre></code>
     </td>
   </tr>
   <tr>
