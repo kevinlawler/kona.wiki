@@ -250,7 +250,7 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
   <tr>
     <td>32</td>
     <td><code>+/?,/,/'(!10000;!1000){r*"123456789"~{x@<x}@,/$x,y,r:x*y}/:\:'(1+!9;11+!89)</code></td>
-    <td>?</td>
+    <td>nrapport</td>
   </tr>
   <tr>
     <td>33</td>
@@ -260,11 +260,12 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
         g:{0$(f[$x;$y];f[$y;$x])}
         check:{(1=&/#:'$a)&(b<1)&(b:x%y)=%/a:g[x;y]}
         combos:{,/x,/:\:x}
-        v:a@&~0=(a:10+!90)!10
+        v:a@&~0=(a:10 + ! 90)!10
         g .' a@&check .' a:combos[v]
         /do the remaining simplification by hand
       </pre></code>
     </td>
+    <td>nrapport</td>
   </tr>
   <tr>
     <td>34</td>
@@ -278,7 +279,7 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
       <code>q:{*/ p' 0$(1!)\ $x} </code> <br/>
       <code>#2_ v@&q' v:!1000000 </code>
     </td>
-    <td>?</td>
+    <td>nrapport</td>
   </tr>
   <tr>
     <td>36</td>
@@ -297,6 +298,7 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
   <tr>
     <td>38</td>
     <td><code>0$,/$*|v@&{(,/$1+!9)~a@<a:,/$x}'v:(9e3+!_1e3)*\:1 2</code></td>
+    <td>nrapport</td>
   </tr>
   <tr>
     <td>39</td>
