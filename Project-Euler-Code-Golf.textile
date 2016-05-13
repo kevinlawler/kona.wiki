@@ -63,8 +63,10 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
     <td>7</td>
     <td><code>p:{:[x<4;,2;r,1_&~|/x#'~!:'r: _f[_ _ceil _sqrt x]]}</code>
         <code>b:2;while[1e4>#a:p b*:2];a[10000]</code>
+        Slower alternative:</br>
+        <code>p:{&/2_ x!'!x};n:{*a@&p'a:1_ x+!x};f:{i:2;do[x;i:n i];i}[10000]</code>
     </td>
-    <td>isawdrones</td>
+    <td>isawdrones, nrapport</td>
   </tr>
   <tr>
     <td>8</td>
