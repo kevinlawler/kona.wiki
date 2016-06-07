@@ -135,6 +135,26 @@ Function-local variables are also stored internally using dictionaries.
 
 A dictionary is the type 5 datatype.
 
+To remove the item at index "i" from a dictionary "d", you can use the function in the following example.
+(A better method may exist.)
+
+<pre>
+<code> 
+  dic:.((`a;1);(`b;2 3);(`c;"abcde"))
+
+  dic
+.((`a;1;)
+  (`b
+   2 3
+   )
+  (`c;"abcde";))
+
+  {[d;i] .+(((!d) _dv (!d)i); d[] _dv d[] i)}[dic;1]
+.((`a;1;)
+  (`c;"abcde";))
+</code>
+</pre> 
+
 Todo: attributes
 
  
