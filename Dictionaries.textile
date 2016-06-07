@@ -148,7 +148,7 @@ To remove entry "e" from a dictionary "d", you can use the function in the follo
    )
   (`c;"abcde";))
 
-  {[d;e] f:(!d) _dv e; .+(f; d[f])}[dic;`b]
+  {[d;e] k:(!d) _dv e; .+(k; d[k])}[dic;`b]
 .((`a;1;)
   (`c;"abcde";))
 </code>
