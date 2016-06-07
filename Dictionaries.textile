@@ -135,8 +135,7 @@ Function-local variables are also stored internally using dictionaries.
 
 A dictionary is the type 5 datatype.
 
-To remove the item at index "i" from a dictionary "d", you can use the function in the following example.
-(A better method may exist.)
+To remove endtry "e" from a dictionary "d", you can use the function in the following example.
 
 <pre>
 <code> 
@@ -149,7 +148,7 @@ To remove the item at index "i" from a dictionary "d", you can use the function 
    )
   (`c;"abcde";))
 
-  {[d;i] .+(((!d) _dv (!d)i); d[] _dv d[] i)}[dic;1]
+  {[d;e] f:(!d) _dv e; .+(f; d[f])}[dic;`b]
 .((`a;1;)
   (`c;"abcde";))
 </code>
