@@ -148,7 +148,7 @@ To remove an entry "e" from a dictionary "d", you can use the function in the fo
    )
   (`c;"abcde";))
 
-  {[d;e] k:(!d) _dv e; .+(k; d[k])}[dic;`b]
+  {[d;e] .+(k;d[k:(!d) _dv e])}[dic;`b]
 .((`a;1;)
   (`c;"abcde";))
 </code>
