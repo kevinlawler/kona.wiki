@@ -135,7 +135,7 @@ Function-local variables are also stored internally using dictionaries.
 
 A dictionary is the type 5 datatype.
 
-To remove an entry "b" from a dictionary "d", you can use the function in the following example.
+To remove an entry "e" from a dictionary "d", you can use the function in the following example.
 
 <pre>
 <code> 
