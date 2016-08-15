@@ -229,7 +229,7 @@ For the macros DO2 and DO3 the variable <code>i</code> is replaced by <code>j</c
 
 <h3>Definition</h3>
 
-<code>typedef struct k0{I c,t,n;struct k0 *k[1];}*K;</code>
+<code>typedef struct k0{I c,t,n;struct k0 *k[1];} *K;</code>
 
 <table>
   <tr>
