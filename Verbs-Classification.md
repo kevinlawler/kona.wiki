@@ -18,7 +18,7 @@ K Console - Enter \ for help
 35
 ```
 
-Yeah, it's too simple, I agree )) But wait! Despite verbs are similar to operators, they have some distinctions:
+Yeah, it's too simple, I agree 😄 . But wait! While verbs are similar to operators, they have some distinctions:
 
 + verbs in K have one-symbol length! Here is full list: `~!@#$%^&*-_=+|.<>`. Every symbol has it's own meaning. The one difficulty is to remember all purposes... 
 + verbs can be used in two modes — prefix and infix. Prefix usage is called "monadic", infix — "dyadic". One verb can have different meanings in monadic and dyadic usages.
