@@ -57,7 +57,7 @@ Indices may be repeated.
 Tetradic Amend generalizes in the following way. If the expression is represented as @[x;i;f;y], then i represents a list of arbitrary shape. Arguments i and y must look similar in shape, specifically, they must be conformable. Amend will update x at each value of i using the value of y corresponding to the current position in i. So
 
       @[20 30 40;(0;1 2;(0 1;0 0));-;(10;20 30;(40 50;60 70))]
-    -160 -40 -10
+    -160 -40 10
 
 The Tetradic verbs work fine with the general cases of the each, over, and scan adverbs.
 
