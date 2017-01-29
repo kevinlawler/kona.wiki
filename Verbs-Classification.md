@@ -20,7 +20,7 @@ K Console - Enter \ for help
 
 Yeah, it's too simple, I agree 😄 . But wait! While verbs are similar to operators, they have some distinctions:
 
-+ verbs in K have one-symbol length! Here is full list: `~!@#$%^&*-_=+|.<>`. Every symbol has it's own meaning. The one difficulty is to remember all purposes... 
++ verbs in K have one-symbol length! Here is the full list: `~!@#$%^&*-_=+|.<>`. Every symbol has its own meaning. The one difficulty is to remember all purposes…
 + verbs can be used in two modes — prefix and infix. Prefix usage is called "monadic", infix — "dyadic". One verb can have different meanings in monadic and dyadic usages.
 + though syntax seems complicated, semantic is rudimentary when you know the **classification**. Almost all verbs can be divided into 4 groups by method of **data modification**:
   * Generative verbs — they create data
