@@ -227,8 +227,8 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
     <td>27</td>
     <td>
 <pre>
-I have a solution in A+.
-It's reasonably fast (900 ms), but visually clunky, and the APL characters won't display here.
+I have a solution in A+.  It's reasonably fast (900 ms), 
+but visually clunky, and the APL characters won't display here.
 A remarkably elegant solution in J (from Oleg Kobchenko):
 
    pr=: 1: = #@q:"0
