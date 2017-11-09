@@ -225,7 +225,19 @@ count {[x] a:-2#x; x,enlist plus[a 0; a 1]}/[{[x] 1000>count last x};(enlist 1;e
   </tr>
   <tr>
     <td>27</td>
-    <td><code>?</code></td>
+    <td>
+<pre>
+I have a solution in A+, but it's clunky.
+There is a remarkably elegant solution in J (from Oleg Kobchenko):
+
+   pr=: 1: = #@q:"0
+   pc=: 4 : '(>:^:((pr@((x,y,1)&p.)) :: 0:))^:_] 1'
+   ($ #: (i. >./)@,)(p:i.168)pc"0/i:999
+163 938
+   (p:163)*938{i:999 
+_59231
+</pre>
+    </td>
     <td>?</td>
   </tr>
   <tr>
