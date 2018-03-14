@@ -10,7 +10,9 @@ The unusual appearance is a side effect of writing C as concisely as possible. T
 
 Kona is an exercise in using the coding style of Arthur Whitney.  Ostensibly, Arthur uses C, but actually he uses the C preprocessor to create his own language.
 
-Take a look at https://github.com/tavmem/buddy/blob/master/a/b.c  This file has 2 versions of the “buddy space allocation” system. The first version was written by Arthur and consists of 11 lines. The second version was Morgan Stanley’s baseline version written in traditional, well documented C and consists of almost 750 lines of code.
+Take a look at https://github.com/tavmem/buddy/blob/master/a/b.c
+
+This file has 2 versions of the “buddy space allocation” system. The first version was written by Arthur and consists of 11 lines. The second version was Morgan Stanley’s baseline version written in traditional, well documented C and consists of almost 750 lines of code.
 
 h3. Tests
 
