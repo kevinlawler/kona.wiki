@@ -8,7 +8,7 @@ h3. "This is a very unusual style of C"
 
 The unusual appearance is a side effect of writing C as concisely as possible. There are great benefits to writing code in this way. Someone familiar with the style can read and comprehend the code much faster than they could with traditional code. Brevity creates a discipline that reduces bugs. Some of the benefits will not be apparent until you try it. Some of the downsides of the style are inaccessibility and a steep learning curve.
 
-Kona is an exercise in using the coding style of Arthur Whitney.  Ostensibly, Arthur uses C, but actually he uses the C preprocessor to create his own very terse language.
+Kona is an exercise in using the coding style of Arthur Whitney.  Ostensibly Arthur uses C, but actually he uses the C preprocessor to create his own very terse language.
 
 Take a look at https://github.com/tavmem/buddy/blob/master/a/b.c
 
