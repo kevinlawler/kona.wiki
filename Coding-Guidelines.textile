@@ -12,7 +12,7 @@ Kona is an exercise in using the coding style of Arthur Whitney.  Ostensibly Art
 
 https://github.com/tavmem/buddy/blob/master/a/b.c
 
-This file has 2 versions of the “buddy space allocation” system. The first version was written by Arthur and consists of 11 lines. The second version was Morgan Stanley’s baseline version written in traditional, well documented C and consists of almost 750 lines of code.
+This file has 2 versions of the “buddy space allocation” system. The first version was written by Arthur and consists of 11 lines. The second version was Morgan Stanley’s baseline version (back in 1992) written in traditional, well documented C and consists of almost 750 lines of code.
 
 h3. Tests
 
