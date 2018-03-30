@@ -32,10 +32,10 @@ You can create a vector like `0 1 2 3 4` ... using an exclamation point ("enumer
  0 1 2 3 4 5 6 7 8 9
 ```
 
-Use ? ("draw") to create a random vector. Creates n numbers &lt; m
+Use _draw to create a random vector. Creates n numbers &lt; m
 
 ```
-   4 ? 10
+   4 _draw 10
  7 2 9 0
 ```
 
