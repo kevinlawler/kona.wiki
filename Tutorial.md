@@ -68,7 +68,7 @@ Minus sign ("negate"):
 Invert logically:
 
 ```
-   randomNumbers: 10 ? 2
+   randomNumbers: 10 _draw 2
  1 1 0 1 1 1 0 0 0 1
    ~ randomNumbers
  0 0 1 0 0 0 1 1 1 0
