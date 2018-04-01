@@ -177,7 +177,7 @@ This is a quiz to ensure you understand the K language.
 * | - reverse
 * ~ - invert
 * [- - negate](Negate)
-* ? or _draw - randomizer
+* _draw - randomizer
 
 
 (An arithmetic progression is an incrementing sequence like 0,1,2,3,... )
