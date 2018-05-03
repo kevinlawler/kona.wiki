@@ -346,7 +346,10 @@ h3. +Strings+
 <table>
   <tr>
     <td>Delete leading blanks</td>
-    <td><code>dlb: {x@&|\~x=" "}</code></td>
+    <table>
+    <tr><td><code>dlb: {x@&|\~x=" "}</code></td></tr>
+    <tr><td><code>dlb: {(+/&\" "=x)_ x}</code></td></tr>
+    </table>
   </tr>
   <tr>
     <td>Delete trailing blanks</td>
