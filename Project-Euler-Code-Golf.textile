@@ -66,11 +66,12 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
          Alternative:</br>
          
         <code>p:2;i:3;while[10001>#p;if[{&/x!'p} i;p,:i];i+:1];*|p</code>
+
         i+2 cuts computation time in half and still arrives at the correct answer. 
         removed 3 characters from the previous shortest. 
         <code>p:2;i:3;while[10001>#p;:[&/i!'p;p,:i];i+:2];*|p</code>
     </td>
-    <td>isawdrones, nrapport</td>
+    <td>isawdrones, nrapport, carkat</td>
   </tr>
   <tr>
     <td>8</td>
