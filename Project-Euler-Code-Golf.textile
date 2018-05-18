@@ -323,11 +323,11 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
   <tr>
     <td>39</td>
     <td><code>
-        r is all permutations
-        f eliminates tuples with 0
-        t is all triangles
-        a is all triangles grouped by perimeter
-        take the first perimiter ordered by count of triangles
+        r is all permutations<br />
+        f eliminates tuples with 0<br />
+        t is all triangles<br />
+        a is all triangles grouped by perimeter<br />
+        take the first perimiter ordered by count of triangles<br />
         abc:{c:_sqrt(x^2)+y^2;x,y,:[c=(_ c);_ c;0]}
         {**a[>#:'a:t[&~1=#:'t:{f:r[&3=+/'~0='r:{abc/',/x,/:\:x}x;];{x,f[&{x=+/y}[x]'f]}'x}x]]}(!1000)
     </code></td>
