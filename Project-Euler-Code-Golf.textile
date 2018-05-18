@@ -329,12 +329,8 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
       a is all triangles grouped by perimeter<br />
       take the first perimiter ordered by count of triangles<br />
         
-    <code>
-    abc:{c:_sqrt(x^2)+y^2;x,y,:[c=(_ c);_ c;0]}
-    </code><br/>
-    <code>
-    {**a[>#:'a:t[&~1=#:'t:{f:r[&3=+/'~0='r:{abc/',/x,/:\:x}x;];{x,f[&{x=+/y}[x]'f]}'x}x]]}(!1000)
-    </code></td>
+    <code>abc:{c:_sqrt(x^2)+y^2;x,y,:[c=(_ c);_ c;0]}</code><br/>
+    <code>{**a[>#:'a:t[&~1=#:'t:{f:r[&3=+/'~0='r:{abc/',/x,/:\:x}x;];{x,f[&{x=+/y}[x]'f]}'x}x]]}(!1000)</code></td>
     <td>carkat</td>
   </tr>
   <tr>
