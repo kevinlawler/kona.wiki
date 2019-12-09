@@ -52,7 +52,7 @@ h2. Links
 "Kx Corporate Website":http://kx.com
 "Kx K Examples":http://www.kx.com/a/k/examples/
 "Gordon Baker's Q site":http://gbkr.com/subjects/q/
-"Milan Ondrus's KDB+ site":http://homepage.hispeed.ch/milano/
+"Milan Ondrus's KDB+ site":http://milan-o.org/
 "Introduction to K":http://www.math.bas.bg/bantchev/place/k.html
 "kdbfaq blog":http://www.kdbfaq.com/
 "K 2.0 Reference Card [PDF]":http://www.kx.com/technical/contribs/mikep/ReferenceCard.PDF
