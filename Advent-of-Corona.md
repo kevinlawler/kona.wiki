@@ -8,3 +8,10 @@ f: { a: ~0,(1 _ x)>(-1 _ x)
      |/(1 _ c)-(-1 _ c) }
 f(. (0: "/home/tom/kona/input") 0)
 ```
+Problem 1, Phase 2
+```
+g: { a: x[<x]
+     b: a[&((1 _ a)>(-1 _ a)),1]
+     ^b[&((1 _ b)-(-1 _ b)),1] }
+g(. (0: "/home/tom/kona/input") 0)
+```
