@@ -10,10 +10,10 @@ f(. (0: "/home/tom/kona/input") 0)
 ```
 Problem 1, Phase 2
 ```
-g: { a: x[<x]
+f: { a: x[<x]
      b: a[&((1 _ a)>(-1 _ a)),1]
      ^b[&((1 _ b)-(-1 _ b)),1] }
-g(. (0: "/home/tom/kona/input") 0)
+f(. (0: "/home/tom/kona/input") 0)
 ```
 Problem 2, Phase 1
 ```
