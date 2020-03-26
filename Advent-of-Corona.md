@@ -35,19 +35,19 @@ Problem 3, Phase 1
 ```
 Locations of Vaccines ... for shortest path (Solution was found by visual inspection.)
 
-  101+&"C"=,/  -1 _ 1 _ 0: "/home/tom/kona/map"
+  98+&"C"=,/  -1 _ 1 _ 0: "/home/tom/kona/map"
 ```
 Problem 3, Phase 2
 ```
 Locations of Home, Up, Down, Left, Right ... for shortest path
 
-  101+&"H"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Home
+  98+&"H"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Home
   
-  101+&"U"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Up
+  98+&"U"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Up
   
-  101+&"D"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Down
+  98+&"D"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Down
   
-  101+&"L"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Left
+  98+&"L"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Left
   
-  101+&"R"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Right
+  98+&"R"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"     /Right
 ```
