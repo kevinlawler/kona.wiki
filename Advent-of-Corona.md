@@ -34,12 +34,14 @@ r[,5 5 5 5 5 0 1]
 Problem 3, Phase 1
 ```
 Locations of Vaccines ... for shortest path
+
   101+&"C"=,/  -1 _ 1 _ 0: "/home/tom/kona/map"
 386 2510 2794 3135 6396 6619 6968 6992 7980 8327 8553
 ```
 Problem 3, Phase 2
 ```
 Locations of Home, Up, Down, Left, Right ... for shortest path
+
   101+&"H"=,/  -1 _ 1 _ 0: "/home/tom/kona/map2"
 389 2513 2797 3138 6399 6622 6971 6995 7983 8330 8556
   
