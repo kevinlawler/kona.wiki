@@ -35,7 +35,7 @@ Problem 3, Phase 1
 ```
 Locations of Vaccines ... for shortest path (Solution was found by visual inspection.)
 
-  98+&"C"=,/  -1 _ 1 _ 0: "/home/tom/kona/map"
+  101+&"C"=,/  -1 _ 1 _ 0: "/home/tom/kona/map"
 ```
 Problem 3, Phase 2
 ```
