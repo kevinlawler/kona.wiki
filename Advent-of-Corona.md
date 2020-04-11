@@ -1,7 +1,6 @@
 ```
 https://adventofcorona.hackersatupc.org
-(Solutions have already been published at 
-https://www.reddit.com/r/adventofcorona/comments/ )
+(Solutions have already been published)
 ```
 
 Problem 1, Phase 1
