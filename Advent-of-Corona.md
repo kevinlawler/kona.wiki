@@ -55,11 +55,9 @@ while[ 0<#q;
        curr:q[0]; q:1 _ q;  dist:d[curr[0];curr[1]];  val:m[curr[0];curr[1]];
        if[ val="H"; \ dist ];  i:0;
        next:deltas; if[val _in "DULR"; next:deltas,jumps[&"DULR"=val]; ];
-       do[ #next;
-           n:curr+next[i]; 
+       do[ #next;  n:curr+next[i];  i+:1; 
            if[ (n[0]>-1) & (n[0]<100) & (n[1]>-1) & (n[1]<100);
                if[ (~m[n[0];n[1]]="X") & (d[n[0];n[1]]=0);
-                   d[n[0];n[1]]:dist+1;  q:q,,n; ] ]
-           i+:1; ] ]
+                   d[n[0];n[1]]:dist+1;  q:q,,n; ] ] ] ]
 ```     
 
