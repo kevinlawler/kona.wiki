@@ -44,5 +44,22 @@ while[ 0<#q;
                      if[ (~m[n[0];n[1]]="X") & (d[n[0];n[1]]=0);
                          d[n[0];n[1]]:dist+1;  q:q,,n; ] ] ] ]
 ```
-     
+Problem 3, Phase 2
+```
+i: &"I"= m: ,/ 1 _ -1 _ 0: "/home/tom/corona/input3b"
+m[i[&i>99]-100]:"X";  m[i[&i<9900]+100]:"X";
+m[i[&(i!100)> 0]-1]:"X";  m[i[&(i!100)<99]+1]:"X";
+m:100 100#m;  jumps:(-3 0;3 0;0 -3;0 3);
+d:100 100 # 0;  deltas:(-1, 0; 1, 0; 0, -1; 0, 1);  q:,43 32;
+while[ 0<#q;
+       curr:q[0]; q:1 _ q;  dist:d[curr[0];curr[1]];  val:m[curr[0];curr[1]];
+       if[ val="H"; \ dist ];  i:0;
+       next:deltas; if[val _in "DULR"; next:deltas,,jumps[(&"DULR"=val)[0]]; ];
+       do[ #next;
+           n:curr+next[i]; 
+           if[ (n[0]>-1) & (n[0]<100) & (n[1]>-1) & (n[1]<100);
+               if[ (~m[n[0];n[1]]="X") & (d[n[0];n[1]]=0);
+                   d[n[0];n[1]]:dist+1;  q:q,,n; ] ]
+           i+:1; ] ]
+```     
 
