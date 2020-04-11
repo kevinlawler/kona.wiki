@@ -38,11 +38,11 @@ m[i[&(i!100)> 0]-1]:"X";  m[i[&(i!100)<99]+1]:"X";
 m:100 100#m;  d:100 100 # 0;  deltas:(-1, 0; 1, 0; 0, -1; 0, 1);  q:,12 42;
 while[ 0<#q;
        curr:q[0];  q:1 _ q;  dist:d[curr[0];curr[1]];  val:m[curr[0];curr[1]];
-       if[ val="C"; \ dist ];
-       i:0;  do[ 4;  n:curr+deltas[i];  i+:1; 
-                 if[ (n[0]>-1) & (n[0]<100) & (n[1]>-1) & (n[1]<100);
-                     if[ (~m[n[0];n[1]]="X") & (d[n[0];n[1]]=0);
-                         d[n[0];n[1]]:dist+1;  q:q,,n; ] ] ] ]
+       if[ val="C"; \ dist ];  i:0;
+       do[ 4;  n:curr+deltas[i];  i+:1; 
+           if[ (n[0]>-1) & (n[0]<100) & (n[1]>-1) & (n[1]<100);
+               if[ (~m[n[0];n[1]]="X") & (d[n[0];n[1]]=0);
+                   d[n[0];n[1]]:dist+1;  q:q,,n; ] ] ] ]
 ```
 Problem 3, Phase 2
 ```
