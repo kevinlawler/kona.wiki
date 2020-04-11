@@ -54,7 +54,7 @@ d:100 100 # 0;  deltas:(-1, 0; 1, 0; 0, -1; 0, 1);  q:,43 32;
 while[ 0<#q;
        curr:q[0]; q:1 _ q;  dist:d[curr[0];curr[1]];  val:m[curr[0];curr[1]];
        if[ val="H"; \ dist ];  i:0;
-       next:deltas; if[val _in "DULR"; next:deltas,,jumps[(&"DULR"=val)[0]]; ];
+       next:deltas; if[val _in "DULR"; next:deltas,jumps[&"DULR"=val]; ];
        do[ #next;
            n:curr+next[i]; 
            if[ (n[0]>-1) & (n[0]<100) & (n[1]>-1) & (n[1]<100);
