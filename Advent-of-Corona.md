@@ -48,8 +48,8 @@ Problem 3, Phase 2
 i: &"I"= m: ,/ 1 _ -1 _ 0: "/home/tom/corona/input3b"
 m[i[&i>99]-100]:"X";  m[i[&i<9900]+100]:"X";
 m[i[&(i!100)> 0]-1]:"X";  m[i[&(i!100)<99]+1]:"X";
-m:100 100#m;  jumps:(-3 0;3 0;0 -3;0 3);
-d:100 100 # 0;  deltas:(-1, 0; 1, 0; 0, -1; 0, 1);  q:,43 32;
+m:100 100#m;  d:100 100 # 0;  jumps:(-3 0;3 0;0 -3;0 3);
+deltas:(-1, 0; 1, 0; 0, -1; 0, 1);  q:,43 32;
 while[ 0<#q;
        curr:q[0];  q:1 _ q;  dist:d[curr[0];curr[1]];  val:m[curr[0];curr[1]];
        if[ val="H"; \ dist ];  i:0;
