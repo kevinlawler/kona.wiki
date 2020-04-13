@@ -57,4 +57,18 @@ while[ 0<#q;
                if[ (~m[n[0];n[1]]="X") & (d[n[0];n[1]]=0);
                    d[n[0];n[1]]:dist+1;  q:q,,n; ] ] ] ]
 ```     
+Problem 4
+```
+Cipher Text
+VVVQBRCAAQKACMASCUI,KMAWAMOCYI
+
+Key
+CORONAONAISNOTAJOKESTAYATHOME
+
+Plain Text
+THECORONAISNOTAJOKE,STAYATHOME
+
+Answer
+The Corona is not a joke, stay at home.
+```
 
