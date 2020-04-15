@@ -67,7 +67,7 @@ CORONAONAISNOTAJOKESTAYATHOME
 ```
 Problem 5a
 ```  
-n: . (1 _ 0: "/home/tom/corona/input4a")[0]
+n: . (1 _ 0: "/home/tom/corona/input4")[0]
 v: (-1 _ ~(n,101)>101,n) & 1 _ ~(101,n)>n,101
 i:(-1+&v),1+&v;  j:i[&v[i]=0];  v[j]:2;
 v[& (-1 _ 0,v=2) & v=0]:3; v[& (1 _ (v=2),0) & v=0]:3;
