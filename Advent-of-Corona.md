@@ -66,8 +66,7 @@ Key
 CORONAONAISNOTAJOKESTAYATHOME
 ```
 Problem 5a
-```
-  GNU nano 4.3                                                                                                         f.k                                                                                                          Modified  
+```  
 n: . (1 _ 0: "/home/tom/corona/input4a")[0]
 v: (-1 _ ~(n,101)>101,n) & 1 _ ~(101,n)>n,101
 i:(-1+&v),1+&v;  j:i[&v[i]=0];  v[j]:2;
