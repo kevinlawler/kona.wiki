@@ -65,4 +65,25 @@ VVVQBRCAAQKACMASCUI,KMAWAMOCYI
 Key
 CORONAONAISNOTAJOKESTAYATHOME
 ```
+Problem 5a
+```
+  GNU nano 4.3                                                                                                         f.k                                                                                                          Modified  
+n: . (1 _ 0: "/home/tom/corona/input4a")[0]
+v: (-1 _ ~(n,101)>101,n) & 1 _ ~(101,n)>n,101
+i:(-1+&v),1+&v;  j:i[&v[i]=0];  v[j]:2;
+v[& (-1 _ 0,v=2) & v=0]:3; v[& (1 _ (v=2),0) & v=0]:3;
+v[-1 + & (v=3) & (-1!2=v) & n<-1!n]:4
+v[ 1 + & (v=3) & ( 1!2=v) & n< 1!n]:4; 	v[998 999]:4 5;
+i:&v=0;  v[i]:4;  v[i[& n[i-1]>n[i]]-1]:5;
+i:&v=0;  j:i[&v[i-1]=3];  v[j]:4;  v[&v=0]:5;
+j: & (3=v) & 3=1!v;
+i: j[& n[j+1]<n[j]];  v[i]:4;
+i: j[& n[j+1]>n[j]];  v[i+1]:4;
+v[ 1 + & (v=4) & ( 1!3=v) & n< 1!n]:5
+i: j[& n[j+2]>n[j+1]];  v[i+2]:5;
+i: j[& n[j-1]>n[j]];  v[i-1]:5;
+v[ 1 + & (v=5) & ( 1!4=v) & n<1!n ]:6
+i:&(2=v) & 2=1!v;  j:i[&n[i]>n[i+1]];  v[j]:3;  j:i[&n[i]<n[i+1]];  v[j+1]:3;
+:+/v
+```
 
