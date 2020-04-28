@@ -116,9 +116,8 @@ i: &(2=v) & 2=1!v;  j:i[&n[i]>n[i+1]];  v[j]:3;  j:i[&n[i]<n[i+1]];  v[j+1]:3;
 Problem 14a
 ```
 s: * 0: "/home/tom/corona/input14a"
-ss:#s;  c:0;  k: 1;
+ss:#s;  c:0;  k:1;
 while[ k<ss-1
-       \ k,c
        i:0;  j:ss-k;  jj:!j;
        while[ i<(ss+2)-((ss+1)-k)
               t:s[i+jj]
@@ -134,8 +133,7 @@ while[ k<ss-1
                                ]
                              n:n+1 ] ] ]
               i:i+1 ]
-       k:k+1 ]
-: k,c
+       \ k,c; k:k+1; ]
 
 ```
 Problem 14b
