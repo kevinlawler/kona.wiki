@@ -138,7 +138,7 @@ while[ k<ss-1
 ```
 Problem 14b
 ```
-: * 0: "/home/tom/corona/input14b"
+s: * 0: "/home/tom/corona/input14b"
 ss:#s; 	c:0;  d:0;  k: 1;
 while[ k<ss-1
        if[ c>1000000007
@@ -158,8 +158,6 @@ while[ k<ss-1
                                  c:c+1 ]
                              n:n+1 ] ] ]
               i:i+1 ]
-       k:k+1 ]
-: k,d,c
-\\
+       \ k,d,c;  k:k+1; ]
 
 ```
