@@ -113,6 +113,51 @@ i: &(2=v) & 2=1!v;  j:i[&n[i]>n[i+1]];  v[j]:3;  j:i[&n[i]<n[i+1]];  v[j+1]:3;
 (-2 _ "[",/($v),\:", "),"]"
 
 ```
+Problem 13
+```
+Where I've gotten to with Problem 13:
+This routine will generate the list s which contains the number of entries not divisible by 7 
+in the first 1337 rows
+
+s: 1337 # 0;  s[0 1]:1 2;  v:2 2#0 1;
+i:2
+while[ i<1337
+  v:(v,,0 0) + ((,0 0),v)
+  j:&v[;1]>1000000008;  v[j;0]:v[j;0]+1;  v[j;1]:v[j;1]!1000000008;
+  t: +/0<v[;1]!7
+  s[i]:t
+  i+:1 ]
+  
+Note that
+  +/s
+199920 	       	      /	the sum	is correct
+  +/s[!343]
+21952  	       	      /	the sum	of the first 343 elements
+  +/s[343+!343]
+43904  	       	      /	the sum of the 2nd 343 elements, which is 2*21952
+  +/s[(2*343)+!343]
+65856  	       	      /	the sum of the 3rd 343 elements, which is 3*21952
+  1337. % 343
+3.897959       	      /	number of partitions of	size 343
+  1337!343
+308   	       	      / number of elements in last partial partition
+  +/ 4 * 308 # s      
+68208  	       	      /	the sum of 4 times the first 308 elements
+  +/ 21952 43904 65856 68208
+199920 	       	      /	we get the correct result     
+
+Let z:1337
+Then putting this into a one-liner
+  (+/ (+/s[!343]) * 1 + ! z % 343) + +/ (1+ z % 343) * (z ! 343)#s
+199920 	       	     / we get the correct ressut
+
+Let z:133701337
+We get
+  (+/ (+/s[!343]) * 1 + ! z % 343) + +/ (1+ z % 343) * (z ! 343)#s
+1667739070939200
+
+But this is the	wrong answer, so, there must be something missing.
+```
 Problem 14a
 ```
 s: * 0: "/home/tom/corona/input14a"
