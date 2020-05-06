@@ -116,8 +116,8 @@ i: &(2=v) & 2=1!v;  j:i[&n[i]>n[i+1]];  v[j]:3;  j:i[&n[i]<n[i+1]];  v[j+1]:3;
 Problem 13
 ```
 Where I've gotten to with Problem 13:
-This routine will generate the list s which contains the number of entries not divisible by 7 
-in the first 1337 rows
+This routine will generate the list s which contains the number of entries 
+not divisible by 7 in the first 1337 rows
 
 s: 1337 # 0;  s[0 1]:1 2;  v:2 2#0 1;
 i:2
