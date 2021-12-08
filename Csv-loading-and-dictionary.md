@@ -1,4 +1,5 @@
-___[Is this really about csv loading?  Where is the csv loading function?]___
+___[Is this really about csv loading?  Where is the csv loading function? [This](https://code.kx.com/q/ref/file-text/) isn’t available in Kona (yet?)]___
+
 
 Q1. what does csv loader return
 
