@@ -110,6 +110,15 @@ h3. +Numerical+
   </tr>
 </table>
 
+h3. +Matrices+
+
+<table>
+  <tr>
+    <td>Transpose</td>
+    <td><code>{x@''!#x@0}</code></td>
+  </tr>
+</table>
+
 h3. +Primality+
 
 <table>
