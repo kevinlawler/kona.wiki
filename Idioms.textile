@@ -1,6 +1,6 @@
 h2. Idioms
 
-Anyone may add idioms to the list.
+Anyone may add idioms to the list.  See also <a href="http://vrabi.web.elte.hu/k/kbyeg.k">K by example</a>.
 
 h3. +Basic+
 
@@ -107,15 +107,6 @@ h3. +Numerical+
   <tr>
     <td>Unit Vector</td>
     <td><code>unit: {x%\:_sqrt x _dot x}</code></td>
-  </tr>
-</table>
-
-h3. +Matrices+
-
-<table>
-  <tr>
-    <td>Transpose</td>
-    <td><code>{x@''!#x@0}</code></td>
   </tr>
 </table>
 
