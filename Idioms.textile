@@ -238,7 +238,10 @@ h3. +Combinatorics+
     <td>Are all values in the array different?</td>
     <td><code>{(#x)=#?x}</code></td>
   </tr>
-
+  <tr>
+    <td>Sliding window</td>
+    <td><code>{(!1+y-x)+\:!x}</code></td>
+  </tr>
 </table>
 
 h3. +Statistics+
