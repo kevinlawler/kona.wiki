@@ -103,7 +103,7 @@ table{border:1px solid black}.
 | =      | [[group]]     | [[equals]]       |||
 | ~      | [[not/attribute|not_attribute]] | [[match]]        |||
 | @      | [[atom]]          | [[at index]]     |  [[amend]]/trap   |   [[amend]]      |
-| ?      | [[range]]     | function inverse/find/draw/deal/sample|  invert-guess     |                  |
+| ?      | [[range]]     | function inverse/find|  invert-guess     |                  |
 | _      | floor (tolerant)| [[drop_cut]]   |||
 | ,      | [[enlist|Enlist]] | join         |||
 | #      | [[count|Count]] | [[take_reshape|Take-reshape]] |||
