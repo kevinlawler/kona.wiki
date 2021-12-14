@@ -34,7 +34,6 @@ Almost all the features and all K verbs have analogues in other languages, but o
 
 +	`!` monadic  — enumerate
 +	`#` dyadic `n#m`  — fill
-+	`?` dyadic `n?m`, `-n?m` — random/deal
 
 ### Modification — make modification of enumeration, do not change length
 
