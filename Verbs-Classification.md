@@ -59,7 +59,6 @@ Almost all the features and all K verbs have analogues in other languages, but o
 +	`<` monadic    — grade up
 +	`>` monadic    — grade down
 +	`?` monadic    — unique
-+	`?` diadic `n?y` — n random from y
 +	`,` dyadic     — join
 +	`_` dyadic     — cut lower/reshape
 +	`#` dyadic `n#y`  — fill by list
