@@ -178,10 +178,6 @@ h3. +Combinatorics+
   </tr>
   <tr>
     <td>Random permutation of 0,...,n-1</td>
-    <td><code>-n?n</code></td>
-  </tr>
-  <tr>
-    <td>Random permutation of 0,...,n-1</td>
     <td><code>n _draw -n</code></td>
   </tr>
   <tr>
