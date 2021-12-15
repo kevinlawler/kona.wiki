@@ -402,7 +402,7 @@ Generate a random permutation of the elements of a list.
 
 <h3>Solution</h3>
 <pre>
-rndperm: {x@(-l)?l:#x}
+rndperm:{x@l _draw -l:#x}
 </pre>
 
 <h2>Problem 26</h2>
