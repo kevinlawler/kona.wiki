@@ -374,7 +374,6 @@ Extract a given number of randomly selected elements from a list.
 <h3>Solution</h3>
 <pre>
   rndselect:{x@y _draw -#x}
-"bac"
 </pre>
 
 <h2>Problem 24</h2>
