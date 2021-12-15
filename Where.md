@@ -27,3 +27,16 @@ One way to look at verb & is by using the following histogram example:
   #:'=0 1 1 2 2 2 3 3 4  /put them back into boxes
 1 2 3 2 1
 </pre>
+
+Note though that this relies on there being at least one ball in each bucket.
+
+<pre>
+  h:1 2 3 2 1
+  (h;#:'=&h)
+(1 2 3 2 1
+ 1 2 3 2 1)
+  h:0 2 3 2 1
+  (h;#:'=&h)
+(0 2 3 2 1
+ 2 3 2 1)
+</pre>
