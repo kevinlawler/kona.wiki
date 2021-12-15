@@ -373,7 +373,8 @@ Extract a given number of randomly selected elements from a list.
 
 <h3>Solution</h3>
 <pre>
-rndselect: {(y{p:1 _draw c:(#:x[0]);i:c#1;i[p]:0;(x[0][&i];x[1],*x[0]@p)}/(x;""))[1]}
+  rndselect:{x@y _draw -#x}
+"bac"
 </pre>
 
 <h2>Problem 24</h2>
