@@ -224,7 +224,7 @@ table{border:1px solid black}.
 |_binl   | search for several elements          |
 |_di     | delete element at index              |
 |_dot    | dot product                          |
-|_draw   | draw x random numbers from 0 to y-1. Negative y indicates without replacement |
+|_draw   | draw x random numbers from 0 to y-1, negative y indicates without replacement |
 |_dv     | delete value                         |
 |_dvl    | delete several values                |
 |_in     | true if x is in y                    |
