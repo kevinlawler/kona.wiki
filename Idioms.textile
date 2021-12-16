@@ -15,6 +15,10 @@ h3. +Basic+
     <td>Coerce Array</td>
     <td><code>(),x</code></td>
   </tr>
+  <tr>
+    <td>Fill to length</td>
+    <td>{@[y#z;!#x;:;x]}</td>
+  </tr>
 </table>
 
 
