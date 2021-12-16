@@ -17,7 +17,7 @@ h3. +Basic+
   </tr>
   <tr>
     <td>Fill to length</td>
-    <td>{@[y#z;!#x;:;x]}</td>
+    <td><code>{@[y#z;!#x;:;x]}</code></td>
   </tr>
 </table>
 
