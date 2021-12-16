@@ -267,6 +267,10 @@ h3. +Statistics+
     <td>Standard deviation</td>
     <td><code>{_sqrt sv x}</code></td>
   </tr>
+  <tr>
+    <td>Histogram</td>
+    <td><code>{c:w@*:'=w:x;@[(1+|/c)#0;c;:;(#:'=w)]}</code></td>
+  </tr>
 </table>
 
 h3. +Dates+
