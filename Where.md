@@ -40,3 +40,12 @@ Note though that this relies on there being at least one ball in each bucket.
 (0 2 3 2 1
  2 3 2 1)
 </pre>
+
+Here is a more complete histogram.
+<pre>
+  h:0 2 3 2 1
+  hist:{c:w@*:'=w:x;@[(1+|/c)#0;c;:;(#:'=w)]}
+  (h;hist@&:h)
+(0 2 3 2 1
+ 0 2 3 2 1)
+</pre>
