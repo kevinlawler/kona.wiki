@@ -41,7 +41,7 @@ Note though that this relies on there being at least one ball in each bucket.
  2 3 2 1)
 </pre>
 
-Here is a more complete histogram than <code>#:'</code>
+Here is a more complete histogram than <code>#:'=</code>.  Note that we
 <pre>
   h:0 2 3 2 1
   hist:{c:x@*:'=x;@[&1+|/c;c;:;(#:'=x)]}
