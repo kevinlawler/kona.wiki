@@ -116,14 +116,6 @@ h3. +Numerical+
     <td>Unit Vector</td>
     <td><code>unit: {x%\:_sqrt x _dot x}</code></td>
   </tr>
-  <tr>
-    <td>Convert to base digits</td>
-    <td><code>vs: {{*|{~0=*x}{(*x%y;(*x!y),*|x)}[;x]/y}[x;(y;())]}</code></td>
-  </tr>
-  <tr>
-    <td>Convert from base digits</td>
-    <td><code>sv: {:[0=#y;0;{z+x*y}[x]/y]}</code></td>
-  </tr>
 </table>
 
 h3. +Primality+
