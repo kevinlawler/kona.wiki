@@ -16,8 +16,12 @@ h3. +Basic+
     <td><code>(),x</code></td>
   </tr>
   <tr>
-    <td>Fill to length</td>
-    <td><code>{@[y#z;!#x;:;x]}</code></td>
+    <td>Fill (right) to length</td>
+    <td><code>fr: {@[y#z;!#x;:;x]}</code></td>
+  </tr>
+  <tr>
+    <td>Fill (left) to length</td>
+    <td><code>fl: {(#x)!@[y#z;!#x;:;x]}</code></td>
   </tr>
 </table>
 
