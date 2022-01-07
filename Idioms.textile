@@ -118,7 +118,7 @@ h3. +Numerical+
   </tr>
   <tr>
     <td>Convert to base digits</td>
-    <td><code>vs: {{*|{~0=*x}{(*x%y;(*x!y),*|x)}[;y]/x}[(y;());x]}</code></td>
+    <td><code>vs: {{*|{~0=*x}{(*x%y;(*x!y),*|x)}[;x]/y}[x;(y;())]}</code></td>
   </tr>
   <tr>
     <td>Convert from base digits</td>
