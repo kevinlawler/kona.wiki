@@ -85,7 +85,10 @@ h3. +Numerical+
   </tr>
   <tr>
     <td>GCD</td>
-    <td><code>gcd:{:[~x;y;_f[y;x!y]]}</code></td>
+    <td>
+      <code>gcd:{:[~x;y;_f[y;x!y]]}</code>
+      <code>gcd:{*{0<*|x}{(*|x;(*x)!*|x)}/(x;y)}</code>
+    </td>
   </tr>
   <tr>
     <td>LCM</td>
