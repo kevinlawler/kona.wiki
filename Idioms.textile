@@ -87,7 +87,7 @@ h3. +Numerical+
     <td>GCD</td>
     <td>
       <code>gcd:{:[~x;y;_f[y;x!y]]}</code>
-      <code>gcd:{*{0<*|x}{{(y;x!y)}.(x)}/(x;y)}</code>
+      <code>gcd:{*{0<x 1}{{(y;x!y)}.(x)}/(x;y)}</code>
     </td>
   </tr>
   <tr>
