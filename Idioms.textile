@@ -112,8 +112,15 @@ h3. +Numerical+
     </td>
   </tr>
   <tr>
+    <td>3x3 matrix determinant</td>
+    <td><code>dt33:{-/{+/(*)/(!).'+(y*!3;x)}[x]'1 -1}</code></td>
+  </tr>
+  <tr>
     <td>3-Vector Cross Product</td>
-    <td><code>cross: {m:{*/x@'y}[(x;y)];{m[x]-m[|x]}'(1 2;2 0;0 1)}</code></td>
+    <td>
+      <code>cross: {m:{*/x@'y}[(x;y)];{m[x]-m[|x]}'(1 2;2 0;0 1)}</code><br/>
+      <code>cross: {-/{(*)/(!).'+(y*1+!2;x)}[x]'1 -1}</code>
+    </td>
   </tr>
   <tr>
     <td>Unit Vector</td>
