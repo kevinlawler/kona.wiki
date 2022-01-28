@@ -118,7 +118,7 @@ h3. +Numerical+
   <tr>
     <td>3-Vector Cross Product</td>
     <td>
-      <code>cross: {{-/{(*)/(!).'+(y*1+!2;x)}[x]'1 -1}{2 3#x,y}[x;y]}</code>
+      <code>cross: {{-/{(*)/(!).'+(y*1+!2;x)}[x]'1 -1}2 3#x,y}</code>
     </td>
   </tr>
   <tr>
