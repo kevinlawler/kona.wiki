@@ -44,7 +44,7 @@ Note though that this relies on there being at least one ball in each bucket.
 Here is a more complete histogram than <code>#:'=</code>.
 <pre>
   h:0 2 3 2 1
-  hist:{k:x@*:’g:=x;@[&1+|/k;k;:;(#:'g)]}
+  hist:{k:x@*:'g:=x;@[&1+|/k;k;:;(#:'g)]}
   (h;hist@&h)
 (0 2 3 2 1
  0 2 3 2 1)
