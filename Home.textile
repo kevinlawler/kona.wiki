@@ -1,4 +1,4 @@
-Wiki editors are welcome. Anyone logged in GitHub user can edit. You do not need anyone's permission to edit the wiki.
+Wiki editors are welcome. Anyone logged in as a GitHub user can edit. You do not need anyone's permission to edit the wiki.
 
 You can add anything you want to the wiki. Don't worry about making it publication quality, just add it. You can even add informal notes you've taken. In fact, we'd appreciate it. If you're not sure where to put something create a new page and link to it from the main page. 
 
