@@ -159,7 +159,8 @@ Run-length encoding of a list.
 
 <h3>Solution</h3>
 <pre>
-encode: {(#:'a),'*:'a:pack x}
+encode : {(#:;*:)@\:/:pack x}
+encode2: {(#:'a),'*:'a:pack x}
 </pre>
 
 <h2>Problem 11</h2>
