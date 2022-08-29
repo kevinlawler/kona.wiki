@@ -323,7 +323,7 @@ h3. +Sorting+
     <td><code>x@>x</code></td>
   </tr>
   <tr>
-    <td>[[Unique|Range]]</td>
+    <td>[[Unique]]</td>
     <td>
       <code>{x[*:'=x]}</code><br/>
      </td>
