@@ -55,7 +55,7 @@ h2. Links
 "Milan Ondrus's KDB+ site":http://milan-o.org/
 "Introduction to K":http://www.math.bas.bg/bantchev/place/k.html
 "kdbfaq blog":http://www.kdbfaq.com/
-"K 2.0 Reference Card [PDF]":http://www.kx.com/technical/contribs/mikep/ReferenceCard.PDF
+"K 2.0 Reference Card [PDF]":https://web.archive.org/web/20110928085740/http://www.kx.com/technical/contribs/mikep/ReferenceCard.PDF
 "FinnAPL Idioms":http://kx.com/technical/contribs/eugene/kidioms.html
 "kdb faq on thalesians":http://www.thalesians.com/finance/index.php/Knowledge_Base/Databases/Kdb
 "Q for Mortals Book on Amazon":http://www.amazon.com/Q-Mortals-Tutorial-Programming/dp/1434829014/
