@@ -1,5 +1,17 @@
 ___[Is this really about csv loading?  Where is the csv loading function?___
 
+Q0. How do you load a delimited text file?
+
+A0. Here is the documentation from `\:` related to loading delimited text, which includes CSV:
+
+```
+Load delimited text file (no column names):
+(types;delim)0:`f
+Load delimited text file (with column names):
+(types;,delim)0:`f
+c 1-byte char, b 1-byte int, s 2-byte int, i 4-byte int, f 4-byte float,
+d 8-byte double, " " 1-byte skip, I int, F float, C string, S string (sym), DTZMm Y?
+```
 
 Q1. what does csv loader return
 
