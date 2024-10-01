@@ -572,8 +572,10 @@ reverse 10#last lst</code></pre>
   </tr>
   <tr>
     <td>85</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>r:{{{[x;y] x*y*(x+1)*(y+1)*%4}\:[x;x]}[1+!x]}
+a:r 1000;b:,/ a;l:b@&b>1990000;l:l@&l<2010000;l:_abs l-2e6; 
+i:(b?(2e6-(&/l)))&(b?(2e6+(&/l)));(1+i!(#a))*(1+_floor i%(#a))</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>86</td>
