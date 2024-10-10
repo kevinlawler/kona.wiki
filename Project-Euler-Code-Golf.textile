@@ -665,6 +665,14 @@ answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"
     <td><code>?</code></td>
     <td>?</td>
   </tr>
+<tr>
+    <td>119</td>
+    <td><code>\p 0
+i : (? ,/ (!70) ^/: (!10)); 
+f : {|/ x=(+/. 1_(,/" ",'$x))^!10}; f 512;
+i : i * f' i; i : i @& 0 < i; i : 9_{x@<x}i; i@29</code></td>
+    <td>BonucciAndrea</td>
+  </tr>
 
 
 </table>
