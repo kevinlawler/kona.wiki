@@ -193,7 +193,6 @@ sum {[x;y] pp[x;y]}/[lst]
     <td>21</td>
     <td><code>f:{d:&~x!'!1+_sqrt x;d,_1_ x%d};+/&{(~&/x=b)&x~*|b:2{+/f x}\x}'!1e4</code></td>
     <td>isawdrones</td>
-<td>
 Code above not working for some reason; below is another solution (longer):
 <code>d: {+/(!1+_ceil x%2)*(0=x!/:!1+_ceil x%2)};d 284;n : !10000;a:d' n</code>
 <code>b:d' a</code>
