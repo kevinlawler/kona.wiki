@@ -403,8 +403,11 @@ reverse 10#last lst</code></pre>
   </tr>
   <tr>
     <td>49</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>p : {&/x!/:2_!x};p 0;
+perm:{?({. x}'x@{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}@#x)*(p'{. x}'x@{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}@#x)};
+b : {x,(x+3330), x+6660}' 100_!3340; a : perm' $100_!3340
+c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>50</td>
