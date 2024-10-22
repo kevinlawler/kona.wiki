@@ -421,8 +421,8 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   </tr>
   <tr>
     <td>52</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>*1_?(!2e5)*{a::{{x@<x}'${x*'1+!6}x}x;6=+/{(a@x)~(a@0)}'!6}'!2e5</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>53</td>
