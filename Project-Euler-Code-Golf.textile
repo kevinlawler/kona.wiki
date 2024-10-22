@@ -476,7 +476,7 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   </tr>
   <tr>
     <td>63</td>
-    <td><code>1+/,/{[x]{[x;y]y=(#$(x^y))}'[x;!20]}'!10</code></td>
+    <td><code>1+/,/{[x]{[x;y]y=(#$(x^y))}'[x;!20]}'!20</code></td>
     <td>BonucciAndrea</td>
   </tr>
   <tr>
