@@ -665,8 +665,8 @@ answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"
   </tr>
   <tr>
     <td>99</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>t:0:"base_exp.txt";n:+{{. x}'","\(t@x)}'!#t;a:f[n@0;n@1];a?(|/a)</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>100</td>
