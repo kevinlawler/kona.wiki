@@ -365,8 +365,10 @@ b : {+/ {[x]({[y]. 3#y!1_ $x}'!7)!'pr}x}' a;
   </tr>
   <tr>
     <td>44</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>\p 0;
+t:{(x*((3*x)-1))*%2};a:t'1_!25e2;
+*1_?,/{{((a+x)_lin a)*((a-x)_lin a)*(_abs(a-x))}'x}a</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>45</td>
