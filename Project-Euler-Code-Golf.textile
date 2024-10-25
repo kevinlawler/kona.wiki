@@ -56,8 +56,8 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>6</td>
-    <td><code>{_(_sqr+/a)-+/a*a}1+!100</code></td>
-    <td>isawdrones</td>
+    <td><code>({x*x}'+/!_101)-(+/{x*x}'!_101)</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>7</td>
