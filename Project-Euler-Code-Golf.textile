@@ -254,8 +254,8 @@ _59231
   </tr>
   <tr>
     <td>29</td>
-    <td><code>#?,/p^/:p:2+!99</code></td>
-    <td>silentbicycle</td>
+    <td><code>{#(?,/x^/:x)}2_!101</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>30</td>
