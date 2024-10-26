@@ -415,7 +415,7 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   </tr>
   <tr>
     <td>50</td>
-    <td><code>?</code></td>
+    <td><code></code></td>
     <td>?</td>
   </tr>
   <tr>
@@ -440,8 +440,8 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   </tr>
   <tr>
     <td>55</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>50+/0={a::x;i::0;while[(0=(x=.|$x))*(i<50);a,:x:{_abs(x+.|$x)}x;i+:1];-1+#a}'!1e4</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>56</td>
