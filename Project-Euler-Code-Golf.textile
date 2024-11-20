@@ -460,8 +460,11 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   </tr>
   <tr>
     <td>59</td>
-    <td><code>?</code></td>
-    <td>?</td>
+    <td><code>p:,/_ic j:(485 3#(_ci . ","/0 : "kona/0059.txt"))
+a:{x@>x}(?{((+/p=p[x]),p[x])}'!#p);k: _ic (1!_ci {a[x][1]+32}'!3)
+xor:{[x;y]{a::2 _vs x;b::2 _vs y;while[(#b)<(#a);b:0,b];2 _sv (~(a=b))}[|/(x,y);&/(x,y)]}
++/,/{xor'[(_ic j[x]);k]}'!#j</code></td>
+    <td>BonucciAndrea</td>
   </tr>
   <tr>
     <td>60</td>
