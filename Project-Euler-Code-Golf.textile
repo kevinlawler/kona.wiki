@@ -56,7 +56,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   </tr>
   <tr>
     <td>6</td>
-    <td><code>({x*x}'+/!_101)-(+/{x*x}'!_101)</code></td>
+    <td><code>{((+/!x)^2)-+/(!x)^2}101</code></td>
     <td>BonucciAndrea</td>
   </tr>
   <tr>
