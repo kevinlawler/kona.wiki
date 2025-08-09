@@ -688,6 +688,11 @@ f : {|/ x=(+/. 1_(,/" ",'$x))^!10}; f 512;
 i : i * f' i; i : i @& 0 < i; i : 9_{x@<x}i; i@29</code></td>
     <td>BonucciAndrea</td>
   </tr>
-
+<tr>
+    <td>206</td>
+    <td><code>f:{s:.,/" ",'$x;m:~(#s)#1 0;s:s _di(((!#$s)*m)_dv0);.,//" "\'$s}
+{while[~+/a:1234567890=f'*/2 2#(b:((2#x)-50 90));x-:100];+/a*b}1389026620</code></td>
+    <td>BonucciAndrea</td>
+  </tr>
 
 </table>
