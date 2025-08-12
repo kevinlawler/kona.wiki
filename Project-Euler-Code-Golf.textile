@@ -57,7 +57,7 @@ Rule III. If you implement an agreed-upon change to the language, you get credit
   <tr>
     <td>6</td>
     <td><code>{((+/!x)^2)-+/(!x)^2}101</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>7</td>
@@ -196,7 +196,7 @@ Code above not working for some reason; below is another solution (longer):
 <code>d: {+/(!1+_ceil x%2)*(0=x!/:!1+_ceil x%2)};d 284;n : !10000;a:d' n
 b:d' a
 j:n*(b=n);j:j@&1<j;j:j@&0<_sqr j-d' j;+/j</code></td>
-<td>BonucciAndrea&isawdrones</td>
+<td>"BonucciAndrea":https://andreabonucci.com &isawdrones</td>
   </tr>
   <tr>
     <td>22</td>
@@ -255,7 +255,7 @@ _59231
   <tr>
     <td>29</td>
     <td><code>{#(?,/x^/:x)}2_!101</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>30</td>
