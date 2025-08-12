@@ -316,7 +316,7 @@ e31:{*s/[(x#0),1;1 2 5 10 20 50 100 200]}</code></pre></td>
     <td><code>p:{:[x<4;,2;r,1_&{@[x#1;y*!:'-_-x%y;:;0]}[x]r:_f@-_-_ceil(1+(x%2))]}@_1e6;g:5_?p*{(#$p@x)=+/($p@x)_lin"123579"}' !#p
 f:{a::(#$x)#x;(2*(#a))=((+/({(x=2)+(x>1)*(&/{x!/:2_!1+_ceil_sqrt x}x)}'{. x}'{|(|$a@x)[!1+x]}'!#$x))+(+/({(x=2)+(x>1)*(&/{x!/:2_!1+_ceil_sqrt x}x)}'{. x}'{($a@x)[!1+x]}'!#$x)))}
 (+/g*(f' g))</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>38</td>
@@ -339,14 +339,14 @@ f:{a::(#$x)#x;(2*(#a))=((+/({(x=2)+(x>1)*(&/{x!/:2_!1+_ceil_sqrt x}x)}'{. x}'{|(
   <tr>
     <td>40</td>
     <td><code>*/ . 1_(,/" ",'((,/ $ !2e5)@_10^!7))</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>41</td>
     <td><code>prime : {&/x!/:2_!(_ceil _sqrt x)}; prime 7654321;
 p : {:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}; perm : {x@p@#x}
 a : {. x}' perm "7654321"; |/ a*(prime' a)</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>42</td>
@@ -361,19 +361,19 @@ a : {. x}' perm "7654321"; |/ a*(prime' a)</code></td>
 perm : {x@p@#x}; a : {. x}' perm "9876543210";
 b : {+/ {[x]({[y]. 3#y!1_ $x}'!7)!'pr}x}' a;
 +/ a*(b=0)</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>44</td>
     <td><code>\p 0;
 t:{(x*((3*x)-1))*%2};a:t'1_!25e2;
 *1_?,/{{((a+x)_lin a)*((a-x)_lin a)*(_abs(a-x))}'x}a</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>45</td>
     <td><code>*|{x@&x _lin y}/({x*((3*x)-1)*%2};{x*((2*x)-1)})@\:!_4e4</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>46</td>
@@ -389,7 +389,7 @@ t:{(x*((3*x)-1))*%2};a:t'1_!25e2;
     <td><code>p : {1_?{x@<x}({&/{x!/:2_!x}x}'2_!x)*2_!x}1000
 f : {+/0=x!'p};f 0;ss:{z[&y[z+\:!#x]~\:x]};
 *ss["4444";,/$f'!15e4;&((1-#"4444")_,/$f'!15e4)=*"4444"]-2</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>48</td>
@@ -411,7 +411,7 @@ reverse 10#last lst</code></pre>
 perm:{?({. x}'x@{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}@#x)*(p'{. x}'x@{:[1<x;,/(>:'(x,x)#1,x#0)[;0,'1+_f x-1];,!x]}@#x)};
 b : {x,(x+3330), x+6660}' 100_!3340; a : perm' $100_!3340
 c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>50</td>
@@ -426,7 +426,7 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   <tr>
     <td>52</td>
     <td><code>*1_?(!2e5)*{a::{{x@<x}'${x*'1+!6}x}x;6=+/{(a@x)~(a@0)}'!6}'!2e5</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>53</td>
@@ -441,7 +441,7 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
   <tr>
     <td>55</td>
     <td><code>50+/0={a::x;i::0;while[(0=(x=.|$x))*(i<50);a,:x:{_abs(x+.|$x)}x;i+:1];-1+#a}'!1e4</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>56</td>
@@ -464,7 +464,7 @@ c:{4= #?(((a@x) _lin (b@x)) * (a@x))}'!3240; .,/ $ b@(,/ 2_ ?c*!3240)</code></td
 a:{x@>x}(?{((+/p=p[x]),p[x])}'!#p);k: _ic (1!_ci {a[x][1]+32}'!3)
 xor:{[x;y]{a::2 _vs x;b::2 _vs y;while[(#b)<(#a);b:0,b];2 _sv (~(a=b))}[|/(x,y);&/(x,y)]}
 +/,/{xor'[(_ic j[x]);k]}'!#j</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>60</td>
@@ -484,7 +484,7 @@ xor:{[x;y]{a::2 _vs x;b::2 _vs y;while[(#b)<(#a);b:0,b];2 _sv (~(a=b))}[|/(x,y);
   <tr>
     <td>63</td>
     <td><code>1+/,/{[x]{[x;y]y=(#$(x^y))}'[x;!20]}'!20</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>64</td>
@@ -596,7 +596,7 @@ xor:{[x;y]{a::2 _vs x;b::2 _vs y;while[(#b)<(#a);b:0,b];2 _sv (~(a=b))}[|/(x,y);
     <td><code>r:{{{[x;y] x*y*(x+1)*(y+1)*%4}\:[x;x]}[1+!x]}
 a:r 1000;b:,/ a;l:b@&b>1990000;l:l@&l<2010000;l:_abs l-2e6; 
 i:(b?(2e6-(&/l)))&(b?(2e6+(&/l)));(1+i!(#a))*(1+_floor i%(#a))</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>86</td>
@@ -663,7 +663,7 @@ answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"
   <tr>
     <td>97</td>
     <td><code>{a:28433;do[x;a:(a*2)!1e10];a+1}7830457</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>98</td>
@@ -673,7 +673,7 @@ answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"
   <tr>
     <td>99</td>
     <td><code>t:0:"base_exp.txt";n:+{{. x}'","\(t@x)}'!#t;a:f[n@0;n@1];a?(|/a)</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
   <tr>
     <td>100</td>
@@ -686,17 +686,17 @@ answer:+/{r:-1_ x;r::["M"=*r;1_ r;r];(#r)-#ar ra r}/:0:"roman.txt"
 i : (? ,/ (!70) ^/: (!10)); 
 f : {|/ x=(+/. 1_(,/" ",'$x))^!10}; f 512;
 i : i * f' i; i : i @& 0 < i; i : 9_{x@<x}i; i@29</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
 <tr>
     <td>206</td>
     <td><code>f:{s:.,/" ",'$x;m:~(#s)#1 0;s:s _di(((!#$s)*m)_dv0);.,//" "\'$s}
 {while[~+/a:1234567890=f'*/2 2#(b:((2#x)-50 90));x-:100];+/a*b}1389026620</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
 <tr>
     <td>301</td>
     <td><code>|/{x{x,+/-2#x}/!2}31</code></td>
-    <td>BonucciAndrea</td>
+    <td>"BonucciAndrea":https://andreabonucci.com</td>
   </tr>
 </table>
