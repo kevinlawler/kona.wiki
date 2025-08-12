@@ -694,5 +694,9 @@ i : i * f' i; i : i @& 0 < i; i : 9_{x@<x}i; i@29</code></td>
 {while[~+/a:1234567890=f'*/2 2#(b:((2#x)-50 90));x-:100];+/a*b}1389026620</code></td>
     <td>BonucciAndrea</td>
   </tr>
-
+<tr>
+    <td>301</td>
+    <td><code>|/{x{x,+/-2#x}/!2}31</code></td>
+    <td>BonucciAndrea</td>
+  </tr>
 </table>
